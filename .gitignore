@@ -1,0 +1,10 @@
+# Secrets. Never upload these files. .env.example has no key, so it can be uploaded.
+.env
+.env.*
+!.env.example
+
+# Files that each computer makes for itself
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

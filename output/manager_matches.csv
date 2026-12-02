@@ -1,0 +1,720 @@
+employee_id,manager_name_raw,match_case,manager_employee_id,reason
+O-01001,Manufacturing Operations Leadership,needs_llm,,The whole text does not match any rule
+O-01002,Sam,needs_llm,,The whole text does not match any rule
+O-01003,William Bowman,name,P-01016,The whole text is one person's full name
+O-01005,"Ethan Adams, Quality Manager",name_title,P-01018,The whole text is one person's full name and title
+O-01006,,blank,,There is no manager text
+O-01007,,blank,,There is no manager text
+O-01008,William Bowman,name,P-01016,The whole text is one person's full name
+O-01009,William Bowman,name,P-01016,The whole text is one person's full name
+O-01010,"William Bowman, Plant Manager",name_title,P-01016,The whole text is one person's full name and title
+O-01011,William Bowman,name,P-01016,The whole text is one person's full name
+O-01012,"William Bowman, Plant Manager",name_title,P-01016,The whole text is one person's full name and title
+O-01013,William Bowman,name,P-01016,The whole text is one person's full name
+O-01015,,blank,,There is no manager text
+O-01016,William Bowman,name,P-01016,The whole text is one person's full name
+O-01017,Supply Chain Leadership,needs_llm,,The whole text does not match any rule
+O-01018,"William Bowman, Plant Manager",name_title,P-01016,The whole text is one person's full name and title
+O-01019,,blank,,There is no manager text
+O-01020,,blank,,There is no manager text
+O-01024,Robert Wolfe,name,P-01006,The whole text is one person's full name
+O-01026,William Bowman,name,P-01016,The whole text is one person's full name
+O-01027,Thomas Sloan-Hughes transferred into Manufacturing Operations last year and now runs day-to-day production under William Bowman's oversight at the Findlay facility.,needs_llm,,The whole text does not match any rule
+O-01029,,blank,,There is no manager text
+P-01001,,blank,,There is no manager text
+P-01002,Alexander Hill,name,P-01001,The whole text is one person's full name
+P-01003,,blank,,There is no manager text
+P-01004,Alexander Hill,name,P-01001,The whole text is one person's full name
+P-01005,,blank,,There is no manager text
+P-01006,Alexander Hill,name,P-01001,The whole text is one person's full name
+P-01008,Manufacturing Operations Leadership,needs_llm,,The whole text does not match any rule
+P-01009,,blank,,There is no manager text
+P-01010,"Alexander Hill, CEO",name_title,P-01001,The whole text is one person's full name and title
+P-01011,Alexander Hill,name,P-01001,The whole text is one person's full name
+P-01012,Alexander Hill,name,P-01001,The whole text is one person's full name
+P-01013,VP Manufacturing,title,P-01002,Only one person has this title
+P-01014,Director of Manufacturing Engineering,title,P-01003,Only one person has this title
+P-01015,Connie Lawrence,name,P-01005,The whole text is one person's full name
+P-01016,Noah Rhodes,name,P-01002,The whole text is one person's full name
+P-01018,Director of Quality,title,P-01005,Only one person has this title
+P-01019,Noah Rhodes,name,P-01002,The whole text is one person's full name
+P-01021,Connie Lawrence,name,P-01005,The whole text is one person's full name
+P-01022,Javier Johnson,name,P-01003,The whole text is one person's full name
+P-01023,Director of Quality,title,P-01005,Only one person has this title
+P-01024,,blank,,There is no manager text
+P-01025,Tyler Rogers,name,P-01007,The whole text is one person's full name
+P-01026,,blank,,There is no manager text
+P-01027,Tyler Rogers,name,P-01007,The whole text is one person's full name
+P-01028,Tyler Rogers,name,P-01007,The whole text is one person's full name
+P-01030,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01032,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01033,Manufacturing Operations Leadership,needs_llm,,The whole text does not match any rule
+P-01034,,blank,,There is no manager text
+P-01036,Manufacturing Operations Leadership,needs_llm,,The whole text does not match any rule
+P-01037,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01038,Plant Manager - Chattanooga,title_office,P-01019,Only one person has this title and office
+P-01039,"Mark transferred into Manufacturing Operations under William Bowman's leadership last quarter, moving from Quality Assurance to focus on production line operations at the Findlay facility.",needs_llm,,The whole text does not match any rule
+P-01040,William Bowman,name,P-01016,The whole text is one person's full name
+P-01041,Ann Williams,name,P-01022,The whole text is one person's full name
+P-01042,Richard's weekly check-ins with Derek Zuniga cover production timelines and equipment specs. Derek's been pushing the team to streamline the assembly process before Q3.,needs_llm,,The whole text does not match any rule
+P-01043,Regional Sales Manager,needs_llm,,Several people match the text
+P-01045,William Bowman,name,P-01016,The whole text is one person's full name
+P-01046,Mrak Diaz,typo,P-01013,The whole text is one typing mistake away from one person's full name
+P-01047,Michele Williams,name,P-01011,The whole text is one person's full name
+P-01048,VP Supply Chain,title,P-01006,Only one person has this title
+P-01049,William Bowman,name,P-01016,The whole text is one person's full name
+P-01050,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01051,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01052,Plant Manager - Indianapolis,title_office,P-01013,Only one person has this title and office
+P-01053,Manufacturing Operations Leadership,needs_llm,,The whole text does not match any rule
+P-01055,"Alexandra Le, Regional Sales Manager",name_title,P-01025,The whole text is one person's full name and title
+P-01056,Manufacturing Operations Leadership,needs_llm,,The whole text does not match any rule
+P-01057,"Alyssa Gonzalez, VP Engineering",name_title,P-01004,The whole text is one person's full name and title
+P-01058,Chris,needs_llm,,The whole text does not match any rule
+P-01059,Plant Manager - Findlay,title_office,P-01016,Only one person has this title and office
+P-01060,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01061,Sandra Montgomery,name,P-01010,The whole text is one person's full name
+P-01062,Quality Manager - Birmingham,title_office,P-01023,Only one person has this title and office
+P-01063,,blank,,There is no manager text
+P-01065,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01067,"Robert Wolfe, VP Supply Chain",name_title,P-01006,The whole text is one person's full name and title
+P-01068,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01069,Sandra Montgomery,name,P-01010,The whole text is one person's full name
+P-01070,Justin Baker,name,P-01021,The whole text is one person's full name
+P-01071,William Bowman,name,P-01016,The whole text is one person's full name
+P-01072,Kimberly Dudley,name,P-01009,The whole text is one person's full name
+P-01073,Derek Zuniga,name,P-01014,The whole text is one person's full name
+P-01074,Justin Baekr,typo,P-01021,The whole text is one typing mistake away from one person's full name
+P-01075,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01076,Kimberly Dudley,name,P-01009,The whole text is one person's full name
+P-01077,William Bowman,name,P-01016,The whole text is one person's full name
+P-01078,Manufacturing Operations Leadership,needs_llm,,The whole text does not match any rule
+P-01079,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01080,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01081,Pat,needs_llm,,The whole text does not match any rule
+P-01082,Wesley joined Carolyn Daniel's team about eight months ago when she took over Quality. He's been instrumental in updating the inspection protocols since the transition.,needs_llm,,The whole text does not match any rule
+P-01083,,blank,,There is no manager text
+P-01084,"Larry's been handling the Midwest automotive accounts since he joined Alexandra's team last spring. During the Q3 pipeline review, Alexandra pushed him to close the Delphi contract, which he finally landed in August.",needs_llm,,The whole text does not match any rule
+P-01085,Jsse Mckay,typo,P-01027,The whole text is one typing mistake away from one person's full name
+P-01086,Bobby Hall,name,P-01012,The whole text is one person's full name
+P-01087,Debra Davidson,name,P-01026,The whole text is one person's full name
+P-01088,Carolyn Daniel,name,P-01015,The whole text is one person's full name
+P-01089,Michele Williams,name,P-01011,The whole text is one person's full name
+P-01090,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01091,Alex,needs_llm,,The whole text does not match any rule
+P-01092,Ryan Munos,typo,P-01008,The whole text is one typing mistake away from one person's full name
+P-01093,Mar Diaz,typo,P-01013,The whole text is one typing mistake away from one person's full name
+P-01094,,blank,,There is no manager text
+P-01095,Michele Williams,name,P-01011,The whole text is one person's full name
+P-01096,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01097,Melanie Wilson,name,P-01379,The whole text is one person's full name
+P-01098,,blank,,There is no manager text
+P-01099,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01100,Manufacturing Engineering Leadership,needs_llm,,The whole text does not match any rule
+P-01101,,blank,,There is no manager text
+P-01102,Ryan Munoz,name,P-01008,The whole text is one person's full name
+P-01103,Kathy transferred into Sales last year and now handles key accounts under Debra Davidson's regional team. She's been settling in well since moving over from Operations.,needs_llm,,The whole text does not match any rule
+P-01104,Natasha joined Mark Diaz's team in early June and has been ramping up on shift scheduling and equipment maintenance protocols. Her weekly check-ins with Mark cover production targets and staffing adjustments.,needs_llm,,The whole text does not match any rule
+P-01105,Sales Leadership,needs_llm,,The whole text does not match any rule
+P-01106,Ann Williams,name,P-01022,The whole text is one person's full name
+P-01107,Carolyn Daniel,name,P-01015,The whole text is one person's full name
+P-01108,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01109,"Joshua Perry joined Jennifer Robinson's team when she took over as Plant Manager last year, replacing the previous leadership that had moved on.",needs_llm,,The whole text does not match any rule
+P-01111,"Robert Wolfe, VP Supply Chain",name_title,P-01006,The whole text is one person's full name and title
+P-01112,William Bowman,name,P-01016,The whole text is one person's full name
+P-01114,William Bowman,name,P-01016,The whole text is one person's full name
+P-01115,"Robert Wolfe, VP Supply Chain",name_title,P-01006,The whole text is one person's full name and title
+P-01116,Cameron's weekly syncs with Alyssa usually cover the thermal simulation backlog and any blockers from the fabrication team. They keep things to thirty minutes unless there's a design review scheduled.,needs_llm,,The whole text does not match any rule
+P-01117,"Justin's shift check-ins moved to Jennifer Robinson after Marcus retired last spring. She took over the Birmingham plant operations, so all production floor staff like Justin now route their concerns through her.",needs_llm,,The whole text does not match any rule
+P-01118,Chris,needs_llm,,The whole text does not match any rule
+P-01119,Michele Williams,name,P-01011,The whole text is one person's full name
+P-01120,Bobby Hall,name,P-01012,The whole text is one person's full name
+P-01121,Manufacturing Operations Leadership,needs_llm,,The whole text does not match any rule
+P-01122,,blank,,There is no manager text
+P-01123,Kimberly Dudley,name,P-01009,The whole text is one person's full name
+P-01124,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01125,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01126,Plant Manager - Findlay,title_office,P-01016,Only one person has this title and office
+P-01127,"Michael started his first week shadowing calls with Jesse Mckay, our Regional Sales Manager. He'll be reporting into her Nashville office and attending her weekly team syncs going forward.",needs_llm,,The whole text does not match any rule
+P-01128,Zachary Rice,name,P-01024,The whole text is one person's full name
+P-01129,Jordan,needs_llm,,The whole text does not match any rule
+P-01130,Willima Bowman,typo,P-01016,The whole text is one typing mistake away from one person's full name
+P-01131,Ryan Muonz,typo,P-01008,The whole text is one typing mistake away from one person's full name
+P-01132,Kimberly Dudley,name,P-01009,The whole text is one person's full name
+P-01134,Zachary Rice,name,P-01024,The whole text is one person's full name
+P-01135,,blank,,There is no manager text
+P-01136,"Robert Wolfe, VP Supply Chain",name_title,P-01006,The whole text is one person's full name and title
+P-01137,Jonathan White,name,P-01028,The whole text is one person's full name
+P-01138,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01139,"Robert Wolfe, VP Supply Chain",name_title,P-01006,The whole text is one person's full name and title
+P-01140,Nathan's been holding down the supervisory role since Sherri Edwards took over from the previous plant manager last spring. He checks in with her weekly on production metrics and staffing needs.,needs_llm,,The whole text does not match any rule
+P-01141,Mike,needs_llm,,The whole text does not match any rule
+P-01142,"Robert Wolfe, VP Supply Chain",name_title,P-01006,The whole text is one person's full name and title
+P-01143,Jonathan White,name,P-01028,The whole text is one person's full name
+P-01144,Quality Manager - Birmingham,title_office,P-01023,Only one person has this title and office
+P-01146,William Bwman,typo,P-01016,The whole text is one typing mistake away from one person's full name
+P-01147,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01148,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01149,"Sherri Edwards, Plant Manager",name_title,P-01019,The whole text is one person's full name and title
+P-01150,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01151,Regional Sales Manager,needs_llm,,Several people match the text
+P-01152,"Alexandra Le, Regional Sales Manager",name_title,P-01025,The whole text is one person's full name and title
+P-01153,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01154,Plant Manager - Birmingham,needs_llm,,The whole text does not match any rule
+P-01155,"Elizabeth Oliver's weekly check-ins with Mark Diaz usually run Tuesday mornings, covering shift staffing and equipment maintenance schedules. They've been working together for almost three years now.",needs_llm,,The whole text does not match any rule
+P-01156,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01157,Rebecca Henderson,name,P-01023,The whole text is one person's full name
+P-01158,Manufacturing Operations Leadership,needs_llm,,The whole text does not match any rule
+P-01159,Alexandra Le,name,P-01025,The whole text is one person's full name
+P-01160,Thomas Ellis,name,P-01020,The whole text is one person's full name
+P-01161,Jesse Mckay,name,P-01027,The whole text is one person's full name
+P-01162,Sandra Montgomery,name,P-01010,The whole text is one person's full name
+P-01163,Jonathan White,name,P-01028,The whole text is one person's full name
+P-01164,Rebecca Henderson,name,P-01023,The whole text is one person's full name
+P-01165,Ann Williams,name,P-01022,The whole text is one person's full name
+P-01166,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01167,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01169,Zachary Rice,name,P-01024,The whole text is one person's full name
+P-01170,Alyzsa Gonzalez,typo,P-01004,The whole text is one typing mistake away from one person's full name
+P-01171,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01172,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01173,Jennifer Lopez has been with the Birmingham plant for three years and joined Jennifer Robinson's team when Robinson took over from the previous plant manager last spring.,needs_llm,,The whole text does not match any rule
+P-01174,Plant Manager - Birmingham,needs_llm,,The whole text does not match any rule
+P-01175,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01176,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01177,Ann Williams,name,P-01022,The whole text is one person's full name
+P-01178,Julia joined Robert Wolfe's team when he took over from the previous VP last year. She handles most of our vendor negotiations for the Indianapolis facility now.,needs_llm,,The whole text does not match any rule
+P-01180,Sherry's weekly check-ins with Ethan Adams usually cover defect trends and process tweaks. Last week they flagged a recurring issue in the molding line that needed escalation.,needs_llm,,The whole text does not match any rule
+P-01181,Jennifer joined Jesse Mckay's Nashville territory last quarter and is settling in well with her first set of accounts. Her one-on-ones with Jesse happen every Tuesday morning to sync on pipeline targets.,needs_llm,,The whole text does not match any rule
+P-01182,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01183,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01184,Rebecca Henderson,name,P-01023,The whole text is one person's full name
+P-01186,Jesse Mckay,name,P-01027,The whole text is one person's full name
+P-01187,Alexandra Le,name,P-01025,The whole text is one person's full name
+P-01188,,blank,,There is no manager text
+P-01189,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01190,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01191,Ryan Munoz,name,P-01008,The whole text is one person's full name
+P-01193,VP Engineering,title,P-01004,Only one person has this title
+P-01194,"Mark Diaz, Plant Manager",name_title,P-01013,The whole text is one person's full name and title
+P-01195,Plant Manager - Findlay,title_office,P-01016,Only one person has this title and office
+P-01196,"Mark Diaz, Plant Manager",name_title,P-01013,The whole text is one person's full name and title
+P-01197,Sandar Montgomery,typo,P-01010,The whole text is one typing mistake away from one person's full name
+P-01200,Ryan Munoz,name,P-01008,The whole text is one person's full name
+P-01202,Sandra Montgomery,name,P-01010,The whole text is one person's full name
+P-01203,Plant Manager - Chattanooga,title_office,P-01019,Only one person has this title and office
+P-01204,Carolyn Daniel,name,P-01015,The whole text is one person's full name
+P-01205,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01206,William Bowman,name,P-01016,The whole text is one person's full name
+P-01207,Justin Baker,name,P-01021,The whole text is one person's full name
+P-01208,Michele Williams,name,P-01011,The whole text is one person's full name
+P-01209,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01210,Jesse Mckay,name,P-01027,The whole text is one person's full name
+P-01211,Regional Sales Manager,needs_llm,,Several people match the text
+P-01212,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01213,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01214,,blank,,There is no manager text
+P-01215,Michele Williams,name,P-01011,The whole text is one person's full name
+P-01216,"Mark Diaz, Plant Manager",name_title,P-01013,The whole text is one person's full name and title
+P-01217,Wliliam Bowman,typo,P-01016,The whole text is one typing mistake away from one person's full name
+P-01218,Ashley transferred into Legal last quarter and now handles all contract review work under Bobby's direction as Senior Counsel.,needs_llm,,The whole text does not match any rule
+P-01219,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01220,Michele Williams,name,P-01011,The whole text is one person's full name
+P-01221,Supply Chain Leadership,needs_llm,,The whole text does not match any rule
+P-01222,Customer Engineering Leadership,needs_llm,,The whole text does not match any rule
+P-01223,Carolyn Daniel,name,P-01015,The whole text is one person's full name
+P-01224,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01225,Sam,needs_llm,,The whole text does not match any rule
+P-01226,"Jonathan White, Regional Sales Manager",name_title,P-01028,The whole text is one person's full name and title
+P-01227,Sandra Montgomery,name,P-01010,The whole text is one person's full name
+P-01228,"Matthew's been part of the manufacturing ops floor for three years now, and he's been working under Mark Diaz since Mark took over from the previous plant manager who departed last spring.",needs_llm,,The whole text does not match any rule
+P-01229,,blank,,There is no manager text
+P-01230,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01231,Ryan Munoz,name,P-01008,The whole text is one person's full name
+P-01232,Rebecca Henderson,name,P-01023,The whole text is one person's full name
+P-01233,Plant Manager - Birmingham,needs_llm,,The whole text does not match any rule
+P-01234,,blank,,There is no manager text
+P-01235,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01236,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01237,Ashley's been running the day shift since Sherri Edwards took over from the last plant manager who left in March. They sync up every Monday on production targets and staffing.,needs_llm,,The whole text does not match any rule
+P-01238,Plant Manager - Chattanooga,title_office,P-01019,Only one person has this title and office
+P-01239,Victor handled the conveyor line retrofit last spring while working under Jennifer Robinson's oversight. Jennifer green-lit the budget and checked in during weekly syncs to keep things on track.,needs_llm,,The whole text does not match any rule
+P-01240,,blank,,There is no manager text
+P-01241,Rebecca Henderson,name,P-01023,The whole text is one person's full name
+P-01242,Director of Customer Engineering,title,P-01008,Only one person has this title
+P-01244,Derek Zuniga,name,P-01014,The whole text is one person's full name
+P-01245,Jonathan White,name,P-01028,The whole text is one person's full name
+P-01246,Alyssa Gonzlaez,typo,P-01004,The whole text is one typing mistake away from one person's full name
+P-01247,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01248,Ann Williams,name,P-01022,The whole text is one person's full name
+P-01249,"Alyssa Gonzalez, VP Engineering",name_title,P-01004,The whole text is one person's full name and title
+P-01250,Plant Manager - Birmingham,needs_llm,,The whole text does not match any rule
+P-01251,Regional Sales Manager,needs_llm,,Several people match the text
+P-01252,"William Bowman, Plant Manager",name_title,P-01016,The whole text is one person's full name and title
+P-01253,"Holly's been on the production floor for three years now, working under Jennifer Robinson since she took over from the previous plant manager who left last spring.",needs_llm,,The whole text does not match any rule
+P-01254,Plant Manager - Birmingham,needs_llm,,The whole text does not match any rule
+P-01255,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01256,,blank,,There is no manager text
+P-01257,Jesse Mckay,name,P-01027,The whole text is one person's full name
+P-01258,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01259,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01260,Rebecca Henderson,name,P-01023,The whole text is one person's full name
+P-01261,,blank,,There is no manager text
+P-01262,,blank,,There is no manager text
+P-01263,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01264,Ryan Munoz,name,P-01008,The whole text is one person's full name
+P-01267,,blank,,There is no manager text
+P-01268,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01269,"Mark Diaz, Plant Manager",name_title,P-01013,The whole text is one person's full name and title
+P-01270,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01271,"Debra Davidson, Regional Sales Manager",name_title,P-01026,The whole text is one person's full name and title
+P-01272,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01273,,blank,,There is no manager text
+P-01274,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01275,Debra Davidson,name,P-01026,The whole text is one person's full name
+P-01276,Manufacturing Engineering Leadership,needs_llm,,The whole text does not match any rule
+P-01277,VP Supply Chain,title,P-01006,Only one person has this title
+P-01278,,blank,,There is no manager text
+P-01279,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01280,William Bowman,name,P-01016,The whole text is one person's full name
+P-01281,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01282,,blank,,There is no manager text
+P-01285,Carrie transferred into Manufacturing Operations last spring when William Bowman reorganized the engineering team. She's been handling equipment maintenance protocols ever since.,needs_llm,,The whole text does not match any rule
+P-01286,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01287,"Maria's onboarded into the legal department under Bobby Hall, who'll be running her initial training schedule. She's sitting in the Indianapolis office and will handle paralegal support across contract review and compliance work.",needs_llm,,The whole text does not match any rule
+P-01288,Bobby Hall,name,P-01012,The whole text is one person's full name
+P-01289,Jonathan White,name,P-01028,The whole text is one person's full name
+P-01290,"Gregory was instrumental in the line recalibration project last quarter, working closely with William to troubleshoot the calibration drift issues that were holding up output.",needs_llm,,The whole text does not match any rule
+P-01292,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01293,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01294,Supply Chain Leadership,needs_llm,,The whole text does not match any rule
+P-01295,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01296,Ryan's been handling server maintenance and network configs since Michele Williams took over the IT department last spring. He's one of the senior folks she's relied on to keep things stable during the transition.,needs_llm,,The whole text does not match any rule
+P-01297,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01298,Carolin Daniel,typo,P-01015,The whole text is one typing mistake away from one person's full name
+P-01300,Sales Leadership,needs_llm,,The whole text does not match any rule
+P-01301,Kimberly Dudley,name,P-01009,The whole text is one person's full name
+P-01302,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01303,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01304,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01305,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01307,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01308,,blank,,There is no manager text
+P-01309,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01310,Bobby Hall,name,P-01012,The whole text is one person's full name
+P-01311,Brenda's been ramping up on our enterprise platform stack during her first 90 days under Ryan Munoz's direction. She'll be pairing with the existing team on key customer implementations once she finishes the core modules.,needs_llm,,The whole text does not match any rule
+P-01314,,blank,,There is no manager text
+P-01316,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01318,Mark Diza,typo,P-01013,The whole text is one typing mistake away from one person's full name
+P-01319,Joseph joined Alexandra's team when she took over the Detroit territory last spring after Marcus transitioned out. They've been doing weekly check-ins on the major automotive accounts.,needs_llm,,The whole text does not match any rule
+P-01322,Sarah Parons,typo,P-01017,The whole text is one typing mistake away from one person's full name
+P-01324,Kimberly Dudley,name,P-01009,The whole text is one person's full name
+P-01325,Alex,needs_llm,,The whole text does not match any rule
+P-01326,Bobby Hall,name,P-01012,The whole text is one person's full name
+P-01327,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01328,Zachary Rice,name,P-01024,The whole text is one person's full name
+P-01329,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01330,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01332,Wlliam Bowman,typo,P-01016,The whole text is one typing mistake away from one person's full name
+P-01333,Thomas Ellis,name,P-01020,The whole text is one person's full name
+P-01334,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01336,,blank,,There is no manager text
+P-01337,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01338,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01339,,blank,,There is no manager text
+P-01340,William Bowman,name,P-01016,The whole text is one person's full name
+P-01341,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01342,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01343,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01344,Michele Williams,name,P-01011,The whole text is one person's full name
+P-01345,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01346,Director of Customer Engineering,title,P-01008,Only one person has this title
+P-01347,Jordan,needs_llm,,The whole text does not match any rule
+P-01348,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01349,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01350,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01351,"William Bowman, Plant Manager",name_title,P-01016,The whole text is one person's full name and title
+P-01352,Sandra Montgomery,name,P-01010,The whole text is one person's full name
+P-01353,William Bowman,name,P-01016,The whole text is one person's full name
+P-01354,Carolyn Daniel,name,P-01015,The whole text is one person's full name
+P-01355,"Mark Diaz, Plant Manager",name_title,P-01013,The whole text is one person's full name and title
+P-01356,Director of Customer Engineering,title,P-01008,Only one person has this title
+P-01358,Manufacturing Engineering Leadership,needs_llm,,The whole text does not match any rule
+P-01359,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01360,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01361,Manufacturing Operations Leadership,needs_llm,,The whole text does not match any rule
+P-01362,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01363,Jonathan White,name,P-01028,The whole text is one person's full name
+P-01364,Supply Chain Leadership,needs_llm,,The whole text does not match any rule
+P-01365,"Alyssa Gonzalez, VP Engineering",name_title,P-01004,The whole text is one person's full name and title
+P-01366,"Debra Davidson, Regional Sales Manager",name_title,P-01026,The whole text is one person's full name and title
+P-01367,Benjamin joined Robert's supply chain team last quarter after moving over from operations. He's been ramping up on vendor relationships and procurement processes pretty quickly.,needs_llm,,The whole text does not match any rule
+P-01368,"Ann Williams, Engineering Manager",name_title,P-01022,The whole text is one person's full name and title
+P-01369,"Ryan Munoz, Director of Customer Engineering",name_title,P-01008,The whole text is one person's full name and title
+P-01371,Sandra Montgomery,name,P-01010,The whole text is one person's full name
+P-01372,,blank,,There is no manager text
+P-01373,"Derek Zuniga, Engineering Manager",name_title,P-01014,The whole text is one person's full name and title
+P-01374,,blank,,There is no manager text
+P-01375,Kimberly Dudley,name,P-01009,The whole text is one person's full name
+P-01376,"Ann Williams, Engineering Manager",name_title,P-01022,The whole text is one person's full name and title
+P-01378,Monica Gallagher's been handling the line since Sherri Edwards took over as plant manager last spring. She's one of the core ops people Sherri's been relying on to keep output steady during the transition.,needs_llm,,The whole text does not match any rule
+P-01379,Catherine Frazier,name,P-01732,The whole text is one person's full name
+P-01380,"Sandra Montgomery, Director of HR",name_title,P-01010,The whole text is one person's full name and title
+P-01381,Finance Leadership,needs_llm,,The whole text does not match any rule
+P-01382,,blank,,There is no manager text
+P-01383,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01384,Plant Manager - Findlay,title_office,P-01016,Only one person has this title and office
+P-01385,Ryan Munoz,name,P-01008,The whole text is one person's full name
+P-01386,Molly transferred into manufacturing ops last spring and has been ramping up nicely under Sherri Edwards' guidance. She's picked up the production line protocols quickly and is already cross-training on multiple stations.,needs_llm,,The whole text does not match any rule
+P-01387,Zachary Riec,typo,P-01024,The whole text is one typing mistake away from one person's full name
+P-01388,,blank,,There is no manager text
+P-01389,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01390,"Amanda's been with finance since 2019, and she's adjusted well since Kimberly Dudley took over the accounting team last spring. Her spreadsheet work on the quarterly close has been solid.",needs_llm,,The whole text does not match any rule
+P-01391,Ryan Munoz,name,P-01008,The whole text is one person's full name
+P-01393,Plant Manager - Findlay,title_office,P-01016,Only one person has this title and office
+P-01394,Thomas has been handling the line reconfiguration since Jennifer asked him to take it on last quarter. His weekly check-ins with Jennifer cover timeline adjustments and staffing needs for the retooling.,needs_llm,,The whole text does not match any rule
+P-01395,Chris,needs_llm,,The whole text does not match any rule
+P-01396,,blank,,There is no manager text
+P-01397,William joined Robert Wolfe's team when he took over Supply Chain last spring. He handles inbound scheduling and carrier coordination for the Chattanooga facility.,needs_llm,,The whole text does not match any rule
+P-01398,William Bowman,name,P-01016,The whole text is one person's full name
+P-01399,Michele Williams,name,P-01011,The whole text is one person's full name
+P-01400,"Michele Williams, CIO",name_title,P-01011,The whole text is one person's full name and title
+P-01401,,blank,,There is no manager text
+P-01402,CIO,title,P-01011,Only one person has this title
+P-01403,Dale joined Sandra Montgomery's team when she took over from the previous HR director last spring. Sandra's been handling all the HRBP onboarding since then.,needs_llm,,The whole text does not match any rule
+P-01404,Manufacturing Engineering Leadership,needs_llm,,The whole text does not match any rule
+P-01405,Zachary Rice,name,P-01024,The whole text is one person's full name
+P-01406,Sandra Montgomery,name,P-01010,The whole text is one person's full name
+P-01407,VP Supply Chain,title,P-01006,Only one person has this title
+P-01408,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01409,Chris,needs_llm,,The whole text does not match any rule
+P-01410,Director of Customer Engineering,title,P-01008,Only one person has this title
+P-01411,Mike,needs_llm,,The whole text does not match any rule
+P-01412,Casey joined Mark Diaz's production floor team back in March and has been shadowing senior operators on the injection molding line. Her first 90-day check-in with Mark is scheduled for early June.,needs_llm,,The whole text does not match any rule
+P-01413,Plant Manager - Birmingham,needs_llm,,The whole text does not match any rule
+P-01414,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01415,Legal Leadership,needs_llm,,The whole text does not match any rule
+P-01416,,blank,,There is no manager text
+P-01417,,blank,,There is no manager text
+P-01418,,blank,,There is no manager text
+P-01419,Jesse Mckay,name,P-01027,The whole text is one person's full name
+P-01420,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01421,"Robert Wolfe, VP Supply Chain",name_title,P-01006,The whole text is one person's full name and title
+P-01422,R&D / Product Engineering Leadership,needs_llm,,The whole text does not match any rule
+P-01423,,blank,,There is no manager text
+P-01424,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01425,Alexandra Le,name,P-01025,The whole text is one person's full name
+P-01426,"Sherri Edwards, Plant Manager",name_title,P-01019,The whole text is one person's full name and title
+P-01427,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01428,William Bowman,name,P-01016,The whole text is one person's full name
+P-01429,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01430,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01431,Plant Manager - Findlay,title_office,P-01016,Only one person has this title and office
+P-01432,"Sarah Parsons, Engineering Manager",name_title,P-01017,The whole text is one person's full name and title
+P-01433,Alex,needs_llm,,The whole text does not match any rule
+P-01434,Sales Leadership,needs_llm,,The whole text does not match any rule
+P-01435,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01436,Sarah Parsons,name,P-01017,The whole text is one person's full name
+P-01437,Plant Manager - Indianapolis,title_office,P-01013,Only one person has this title and office
+P-01438,Bobby Hall,name,P-01012,The whole text is one person's full name
+P-01440,Regional Sales Manager,needs_llm,,Several people match the text
+P-01442,Debra Davidson,name,P-01026,The whole text is one person's full name
+P-01443,Sarah Parsons,name,P-01017,The whole text is one person's full name
+P-01444,Ann Williams,name,P-01022,The whole text is one person's full name
+P-01445,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01446,Ryan Munoz,name,P-01008,The whole text is one person's full name
+P-01447,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01448,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01449,Carolyn Danil,typo,P-01015,The whole text is one typing mistake away from one person's full name
+P-01450,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01452,"Zachary Rice, Regional Sales Manager",name_title,P-01024,The whole text is one person's full name and title
+P-01453,Jon joined the Indianapolis floor under Mark Diaz's leadership in late Q2. His one-on-ones with Mark cover shift coordination and equipment maintenance priorities.,needs_llm,,The whole text does not match any rule
+P-01455,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01456,"Bobby Hall, General Counsel",name_title,P-01012,The whole text is one person's full name and title
+P-01458,David joined William Bowman's team when he transferred to the Findlay plant last spring. His one-on-ones with William cover equipment maintenance schedules and production optimization targets.,needs_llm,,The whole text does not match any rule
+P-01459,William Bowman,name,P-01016,The whole text is one person's full name
+P-01460,William Bowman,name,P-01016,The whole text is one person's full name
+P-01461,,blank,,There is no manager text
+P-01462,Pat,needs_llm,,The whole text does not match any rule
+P-01463,Alex,needs_llm,,The whole text does not match any rule
+P-01464,"Jennifer Robinson, Plant Manager",needs_llm,,The whole text does not match any rule
+P-01465,Chris,needs_llm,,The whole text does not match any rule
+P-01466,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01467,Alexandra Le,name,P-01025,The whole text is one person's full name
+P-01468,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01469,Sandra Montgomery,name,P-01010,The whole text is one person's full name
+P-01470,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01471,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01472,William Bowman,name,P-01016,The whole text is one person's full name
+P-01473,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01474,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01475,Jesse Mckay,name,P-01027,The whole text is one person's full name
+P-01476,Sarah Parsons,name,P-01017,The whole text is one person's full name
+P-01477,,blank,,There is no manager text
+P-01479,,blank,,There is no manager text
+P-01480,Ryan Munoz,name,P-01008,The whole text is one person's full name
+P-01481,Plant Manager - Birmingham,needs_llm,,The whole text does not match any rule
+P-01482,Martha coordinated the Q3 line reconfiguration when Sherri Edwards brought her into the planning phase early. Her weekly check-ins with Sherri kept the timeline on track despite supplier delays.,needs_llm,,The whole text does not match any rule
+P-01483,Ryan Munoz,name,P-01008,The whole text is one person's full name
+P-01484,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01485,Pat,needs_llm,,The whole text does not match any rule
+P-01486,Jonathan White,name,P-01028,The whole text is one person's full name
+P-01487,,blank,,There is no manager text
+P-01488,Kimberly Dudley,name,P-01009,The whole text is one person's full name
+P-01489,,blank,,There is no manager text
+P-01490,,blank,,There is no manager text
+P-01491,Zachary Rice,name,P-01024,The whole text is one person's full name
+P-01493,Plant Manager - Findlay,title_office,P-01016,Only one person has this title and office
+P-01494,Jennifer joined William's operations team last spring after spending three years in quality assurance. She's settled in well and picked up the plant engineering role quickly.,needs_llm,,The whole text does not match any rule
+P-01495,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01496,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01497,Luke's weekly check-ins with Jennifer cover equipment maintenance schedules and production bottlenecks. She's been pushing him to streamline the preventive maintenance protocol before Q3.,needs_llm,,The whole text does not match any rule
+P-01498,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01499,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01500,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01501,"William Bowman, Plant Manager",name_title,P-01016,The whole text is one person's full name and title
+P-01502,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01503,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01504,Manufacturing Operations Leadership,needs_llm,,The whole text does not match any rule
+P-01505,William Bowman,name,P-01016,The whole text is one person's full name
+P-01509,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01510,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01511,Jesse Mckay,name,P-01027,The whole text is one person's full name
+P-01512,William Bowman,name,P-01016,The whole text is one person's full name
+P-01513,Jesse Mckay,name,P-01027,The whole text is one person's full name
+P-01514,William Bowman,name,P-01016,The whole text is one person's full name
+P-01515,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01516,"Robert Wolfe, VP Supply Chain",name_title,P-01006,The whole text is one person's full name and title
+P-01517,,blank,,There is no manager text
+P-01518,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01519,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01521,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01522,Director of HR,title,P-01010,Only one person has this title
+P-01523,William Bowman,name,P-01016,The whole text is one person's full name
+P-01524,Plant Manager - Birmingham,needs_llm,,The whole text does not match any rule
+P-01526,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01527,Michele Williams,name,P-01011,The whole text is one person's full name
+P-01528,William Bowman,name,P-01016,The whole text is one person's full name
+P-01530,Jesse Mckay,name,P-01027,The whole text is one person's full name
+P-01531,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01532,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01533,Sarah Parsons,name,P-01017,The whole text is one person's full name
+P-01535,Plant Manager - Indianapolis,title_office,P-01013,Only one person has this title and office
+P-01536,Ryan Munoz,name,P-01008,The whole text is one person's full name
+P-01538,,blank,,There is no manager text
+P-01540,Plant Manager - Indianapolis,title_office,P-01013,Only one person has this title and office
+P-01541,Sandra Montgomery,name,P-01010,The whole text is one person's full name
+P-01542,Chris,needs_llm,,The whole text does not match any rule
+P-01543,Kimberly Dudley,name,P-01009,The whole text is one person's full name
+P-01544,William Bowman,name,P-01016,The whole text is one person's full name
+P-01545,,blank,,There is no manager text
+P-01546,Jennifer's onboarding wrapped up last month; she's settled in nicely under Sandra Montgomery's guidance. Her one-on-ones with Sandra cover recruiting strategy and employee relations initiatives across the facility.,needs_llm,,The whole text does not match any rule
+P-01547,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01548,Chris,needs_llm,,The whole text does not match any rule
+P-01549,,blank,,There is no manager text
+P-01550,,blank,,There is no manager text
+P-01551,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01552,Regional Sales Manager,needs_llm,,Several people match the text
+P-01553,Debra Davidson,name,P-01026,The whole text is one person's full name
+P-01554,Zachary Rice,name,P-01024,The whole text is one person's full name
+P-01555,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01556,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01557,"Jonathan White, Regional Sales Manager",name_title,P-01028,The whole text is one person's full name and title
+P-01558,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01559,"Rebecca Henderson, Quality Manager",name_title,P-01023,The whole text is one person's full name and title
+P-01560,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01561,Jesse Mckay,name,P-01027,The whole text is one person's full name
+P-01562,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01564,VP Supply Chain,title,P-01006,Only one person has this title
+P-01565,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01566,"Derek Zuniga, Engineering Manager",name_title,P-01014,The whole text is one person's full name and title
+P-01567,Engineering Manager - Chattanooga,title_office,P-01020,Only one person has this title and office
+P-01568,Sandra Montgomery,name,P-01010,The whole text is one person's full name
+P-01569,Kimberly Dudley,name,P-01009,The whole text is one person's full name
+P-01570,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01571,,blank,,There is no manager text
+P-01572,VP Supply Chain,title,P-01006,Only one person has this title
+P-01573,Ethan Adams,name,P-01018,The whole text is one person's full name
+P-01575,Jacob's been handling the line consistently since before Mark Diaz took over as plant manager last fall. Mark's already impressed with his attention to detail on the Indianapolis production floor.,needs_llm,,The whole text does not match any rule
+P-01576,Justin Baker,name,P-01021,The whole text is one person's full name
+P-01577,,blank,,There is no manager text
+P-01578,VP Supply Chain,title,P-01006,Only one person has this title
+P-01579,,blank,,There is no manager text
+P-01580,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01581,,blank,,There is no manager text
+P-01583,Alexandra Le,name,P-01025,The whole text is one person's full name
+P-01584,Snadra Montgomery,typo,P-01010,The whole text is one typing mistake away from one person's full name
+P-01585,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01586,Juan Greene's been handling equipment maintenance schedules since Mark Diaz took over the plant manager role last spring. They've been collaborating on the new preventive maintenance rollout across the Indianapolis facility.,needs_llm,,The whole text does not match any rule
+P-01587,Mike,needs_llm,,The whole text does not match any rule
+P-01588,William Bowman,name,P-01016,The whole text is one person's full name
+P-01589,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01590,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01591,Kimberly Dudley,name,P-01009,The whole text is one person's full name
+P-01593,Zachary Rice,name,P-01024,The whole text is one person's full name
+P-01594,Regional Sales Manager,needs_llm,,Several people match the text
+P-01595,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01596,Bobbi Hall,typo,P-01012,The whole text is one typing mistake away from one person's full name
+P-01597,,blank,,There is no manager text
+P-01598,,blank,,There is no manager text
+P-01599,,blank,,There is no manager text
+P-01600,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01601,"Mark Diaz, Plant Manager",name_title,P-01013,The whole text is one person's full name and title
+P-01602,Alexandra Le,name,P-01025,The whole text is one person's full name
+P-01603,,blank,,There is no manager text
+P-01605,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01606,Alexandra Le,name,P-01025,The whole text is one person's full name
+P-01607,Bobby Hall,name,P-01012,The whole text is one person's full name
+P-01608,"Alyssa Gonzalez, VP Engineering",name_title,P-01004,The whole text is one person's full name and title
+P-01610,Sandra Montgomery,name,P-01010,The whole text is one person's full name
+P-01611,Director of Customer Engineering,title,P-01008,Only one person has this title
+P-01612,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01613,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01614,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01615,"William Bowman, Plant Manager",name_title,P-01016,The whole text is one person's full name and title
+P-01616,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01617,Bobby Hall,name,P-01012,The whole text is one person's full name
+P-01618,Director of HR,title,P-01010,Only one person has this title
+P-01619,,blank,,There is no manager text
+P-01620,Robert Wolef,typo,P-01006,The whole text is one typing mistake away from one person's full name
+P-01621,Pat,needs_llm,,The whole text does not match any rule
+P-01622,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01623,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01624,Customer Engineering Leadership,needs_llm,,The whole text does not match any rule
+P-01625,William Bowman,name,P-01016,The whole text is one person's full name
+P-01626,,blank,,There is no manager text
+P-01627,Zachary Rice,name,P-01024,The whole text is one person's full name
+P-01628,Jesse Mckay,name,P-01027,The whole text is one person's full name
+P-01629,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01630,Ryan Munzo,typo,P-01008,The whole text is one typing mistake away from one person's full name
+P-01631,Jordan,needs_llm,,The whole text does not match any rule
+P-01632,Pat,needs_llm,,The whole text does not match any rule
+P-01634,Ryan Munoz,name,P-01008,The whole text is one person's full name
+P-01635,Kimberly Dudley,name,P-01009,The whole text is one person's full name
+P-01636,Justin Baer,typo,P-01021,The whole text is one typing mistake away from one person's full name
+P-01637,"Jonathan White, Regional Sales Manager",name_title,P-01028,The whole text is one person's full name and title
+P-01638,William Bowman,name,P-01016,The whole text is one person's full name
+P-01640,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01641,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01642,Ryan Munoz,name,P-01008,The whole text is one person's full name
+P-01643,,blank,,There is no manager text
+P-01644,VP Supply Chain,title,P-01006,Only one person has this title
+P-01647,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01648,Amy's been handling most of the preventive maintenance scheduling since William Bowman took over the plant manager role last spring. She's been invaluable in getting him up to speed on the Findlay facility's equipment.,needs_llm,,The whole text does not match any rule
+P-01649,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01650,William Bomwan,typo,P-01016,The whole text is one typing mistake away from one person's full name
+P-01651,Thomas Elils,typo,P-01020,The whole text is one typing mistake away from one person's full name
+P-01652,,blank,,There is no manager text
+P-01653,Ethan Adams,name,P-01018,The whole text is one person's full name
+P-01654,Carolyn Daniel,name,P-01015,The whole text is one person's full name
+P-01655,Debra Davidson,name,P-01026,The whole text is one person's full name
+P-01656,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01657,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01658,Customer Engineering Leadership,needs_llm,,The whole text does not match any rule
+P-01659,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01660,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01661,VP Engineering,title,P-01004,Only one person has this title
+P-01662,Manufacturing Operations Leadership,needs_llm,,The whole text does not match any rule
+P-01663,"William Bowman, Plant Manager",name_title,P-01016,The whole text is one person's full name and title
+P-01664,"Bobby Hall, General Counsel",name_title,P-01012,The whole text is one person's full name and title
+P-01665,,blank,,There is no manager text
+P-01666,,blank,,There is no manager text
+P-01667,"Robert Wolfe, VP Supply Chain",name_title,P-01006,The whole text is one person's full name and title
+P-01668,William Bowman,name,P-01016,The whole text is one person's full name
+P-01669,,blank,,There is no manager text
+P-01670,Robert Wolfe,name,P-01006,The whole text is one person's full name
+P-01671,Sherri Ewdards,typo,P-01019,The whole text is one typing mistake away from one person's full name
+P-01672,"Robert Wolfe, VP Supply Chain",name_title,P-01006,The whole text is one person's full name and title
+P-01673,"Ryan Munoz, Director of Customer Engineering",name_title,P-01008,The whole text is one person's full name and title
+P-01674,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01675,William Bowman,name,P-01016,The whole text is one person's full name
+P-01676,Anthony's weekly sync with Zachary usually runs through pipeline updates and the status of his three largest accounts in Ohio.,needs_llm,,The whole text does not match any rule
+P-01677,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01678,Zachary Rice,name,P-01024,The whole text is one person's full name
+P-01679,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01682,Jeremy Baker joined Sherri Edwards's team last quarter after transferring from Quality Assurance. He's settling in well to the plant engineer role and already contributing to the line efficiency improvements.,needs_llm,,The whole text does not match any rule
+P-01683,Derrick was brought in to lead the infrastructure upgrade when Michele took over as CIO last year. He's been handling most of the server migration logistics under her direction.,needs_llm,,The whole text does not match any rule
+P-01684,,blank,,There is no manager text
+P-01685,Alexandra Le,name,P-01025,The whole text is one person's full name
+P-01686,Manufacturing Engineering Leadership,needs_llm,,The whole text does not match any rule
+P-01687,,blank,,There is no manager text
+P-01688,Jordan,needs_llm,,The whole text does not match any rule
+P-01689,"Mark Diaz, Plant Manager",name_title,P-01013,The whole text is one person's full name and title
+P-01690,"Beth's been running the B-line consistently, and William touches base with her every Tuesday morning to go over throughput and any equipment concerns that came up during her shift.",needs_llm,,The whole text does not match any rule
+P-01691,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01692,,blank,,There is no manager text
+P-01693,,blank,,There is no manager text
+P-01694,,blank,,There is no manager text
+P-01695,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01697,Regional Sales Manager,needs_llm,,Several people match the text
+P-01698,R&D / Product Engineering Leadership,needs_llm,,The whole text does not match any rule
+P-01699,Justin Baker,name,P-01021,The whole text is one person's full name
+P-01700,Supply Chain Leadership,needs_llm,,The whole text does not match any rule
+P-01701,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01702,R&D / Product Engineering Leadership,needs_llm,,The whole text does not match any rule
+P-01703,General Counsel,title,P-01012,Only one person has this title
+P-01704,Natalie joined Sherri Edwards' team in the Chattanooga plant back in March and has been ramping up on our production line safety protocols. Her weekly sync-ups with Sherri cover shift scheduling and equipment maintenance priorities.,needs_llm,,The whole text does not match any rule
+P-01705,Supply Chain Leadership,needs_llm,,The whole text does not match any rule
+P-01706,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01707,Robert Wolef,typo,P-01006,The whole text is one typing mistake away from one person's full name
+P-01708,Ryan Munoz,name,P-01008,The whole text is one person's full name
+P-01709,,blank,,There is no manager text
+P-01710,Alex,needs_llm,,The whole text does not match any rule
+P-01711,,blank,,There is no manager text
+P-01712,James joined Ryan Munoz's team last spring when Ryan took over as Director of Customer Engineering. He's been handling most of the Indianapolis-based customer integrations since then.,needs_llm,,The whole text does not match any rule
+P-01713,Derek Zuniga,name,P-01014,The whole text is one person's full name
+P-01714,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01715,Mark Diaz,name,P-01013,The whole text is one person's full name
+P-01716,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01717,IT Leadership,needs_llm,,The whole text does not match any rule
+P-01718,Roebrt Wolfe,typo,P-01006,The whole text is one typing mistake away from one person's full name
+P-01719,Rian Munoz,typo,P-01008,The whole text is one typing mistake away from one person's full name
+P-01721,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01722,"Robert Wolfe, VP Supply Chain",name_title,P-01006,The whole text is one person's full name and title
+P-01723,Jennifer Robinson,needs_llm,,The whole text does not match any rule
+P-01724,,blank,,There is no manager text
+P-01725,Sarah Parsons,name,P-01017,The whole text is one person's full name
+P-01726,"Yolanda joins Jonathan White's Charlotte team as Account Manager, covering the tri-state region. She'll be sitting in on his weekly pipeline reviews starting next Monday.",needs_llm,,The whole text does not match any rule
+P-01727,William Bowman,name,P-01016,The whole text is one person's full name
+P-01728,Sherri Edwards,name,P-01019,The whole text is one person's full name
+P-01729,Alyssa Gonzalez,name,P-01004,The whole text is one person's full name
+P-01730,Plant Manager - Findlay,title_office,P-01016,Only one person has this title and office
+P-01731,Carl transferred into Manufacturing Operations last year and now runs the production floor under Sherri Edwards' oversight. He meets with Sherri weekly to coordinate shift schedules and equipment maintenance across the Chattanooga facility.,needs_llm,,The whole text does not match any rule
+P-01732,Michael Snyder,name,P-01097,The whole text is one person's full name
+P-01733,Plant Manager - Findlay,title_office,P-01016,Only one person has this title and office
+P-01734,"Jonathan White, Regional Sales Manager",name_title,P-01028,The whole text is one person's full name and title
+T-01001,"Sherri Edwards, Plant Manager",name_title,P-01019,The whole text is one person's full name and title
+T-01002,Alex,needs_llm,,The whole text does not match any rule
+T-01003,Plant Manager - Chattanooga,title_office,P-01019,Only one person has this title and office
+T-01004,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01005,,blank,,There is no manager text
+T-01007,"Justin Baker, Quality Manager",name_title,P-01021,The whole text is one person's full name and title
+T-01008,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01009,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01010,Alex,needs_llm,,The whole text does not match any rule
+T-01011,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01012,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01013,Jason completed his safety certification last month and has been shadowing equipment stations under Sherri Edwards' oversight. His progress reviews happen during her weekly ops meetings.,needs_llm,,The whole text does not match any rule
+T-01014,Sherri Edwardz,typo,P-01019,The whole text is one typing mistake away from one person's full name
+T-01015,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01016,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01017,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01018,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01019,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01020,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01021,,blank,,There is no manager text
+T-01022,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01023,"Justin Baker, Quality Manager",name_title,P-01021,The whole text is one person's full name and title
+T-01024,Robert Wolfe,name,P-01006,The whole text is one person's full name
+T-01025,,blank,,There is no manager text
+T-01026,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01027,Plant Manager - Chattanooga,title_office,P-01019,Only one person has this title and office
+T-01028,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01029,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01030,VP Supply Chain,title,P-01006,Only one person has this title
+T-01031,Stephanie's weekly touch-bases with Sherri usually cover shift schedules and equipment maintenance priorities. She's been flagging some safety concerns that Sherri wants addressed before month-end.,needs_llm,,The whole text does not match any rule
+T-01032,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01033,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01034,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01035,Sherri Edwards,name,P-01019,The whole text is one person's full name
+T-01036,Sherri Edwards,name,P-01019,The whole text is one person's full name

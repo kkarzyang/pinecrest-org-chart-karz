@@ -1,0 +1,720 @@
+employee_id,inferred_manager_employee_id,confidence,reasoning_summary
+O-01001,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+O-01002,,unknown,"The HR record says the manager is ""Sam"", which is only a first name."
+O-01003,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+O-01005,P-01018,high,The HR record says the manager is Ethan Adams.
+O-01006,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+O-01007,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+O-01008,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+O-01009,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+O-01010,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+O-01011,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+O-01012,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+O-01013,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+O-01015,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+O-01016,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+O-01017,,unknown,"The HR record says ""Supply Chain Leadership"", which does not name one person."
+O-01018,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+O-01019,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+O-01020,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+O-01024,P-01006,high,The HR record says the manager is Robert Wolfe.
+O-01026,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+O-01027,P-01016,medium,"The HR record names William Bowman as the manager: ""under William Bowman's oversight at the Findlay facility"". But plant records can be outdated."
+O-01029,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+P-01001,,unknown,"As the CEO, this person is assumed to be at the top, with no manager."
+P-01002,P-01001,medium,The HR record says the manager is Alexander Hill. But plant records can be outdated.
+P-01003,,unknown,"The HR record has no manager, and no document or coworker points to one."
+P-01004,P-01001,high,The HR record says the manager is Alexander Hill.
+P-01005,,unknown,"The HR record has no manager, and no document or coworker points to one."
+P-01006,P-01001,high,The HR record says the manager is Alexander Hill.
+P-01008,,unknown,"The HR record says ""Manufacturing Operations Leadership"", which does not name one person."
+P-01009,,unknown,"The HR record has no manager, and no document or coworker points to one."
+P-01010,P-01001,high,The HR record says the manager is Alexander Hill.
+P-01011,P-01001,high,The HR record says the manager is Alexander Hill.
+P-01012,P-01001,high,The HR record says the manager is Alexander Hill.
+P-01013,P-01002,medium,"The HR record gives only a title, ""VP Manufacturing"", which matches Noah Rhodes. But plant records can be outdated."
+P-01014,P-01003,medium,"The HR record gives only a title, ""Director of Manufacturing Engineering"", which matches Javier Johnson. But manufacturing engineering records can be inconsistent."
+P-01015,P-01005,high,The HR record says the manager is Connie Lawrence.
+P-01016,P-01002,medium,The HR record says the manager is Noah Rhodes. But plant records can be outdated.
+P-01018,P-01005,medium,"The HR record gives only a title, ""Director of Quality"", which matches Connie Lawrence."
+P-01019,P-01002,medium,The HR record says the manager is Noah Rhodes. But plant records can be outdated.
+P-01021,P-01005,high,The HR record says the manager is Connie Lawrence.
+P-01022,P-01003,medium,The HR record says the manager is Javier Johnson. But manufacturing engineering records can be inconsistent.
+P-01023,P-01005,medium,"The HR record gives only a title, ""Director of Quality"", which matches Connie Lawrence."
+P-01024,,unknown,"The HR record has no manager, and no document or coworker points to one."
+P-01025,,unknown,"The HR record says the manager is Tyler Rogers (P-01007), who appears inactive (last active: 2023-11-01)."
+P-01026,,unknown,"The HR record has no manager, and no document or coworker points to one."
+P-01027,,unknown,"The HR record says the manager is Tyler Rogers (P-01007), who appears inactive (last active: 2023-11-01)."
+P-01028,,unknown,"The HR record says the manager is Tyler Rogers (P-01007), who appears inactive (last active: 2023-11-01)."
+P-01030,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01032,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01033,P-01019,low,"No record names the manager, so this is a guess: all 53 coworkers in Manufacturing Operations in Chattanooga have Sherri Edwards as their manager."
+P-01034,P-01004,low,"No record names the manager, so this is a guess: all 23 coworkers in R&D / Product Engineering in Indianapolis have Alyssa Gonzalez as their manager."
+P-01036,P-01013,low,"No record names the manager, so this is a guess: all 45 coworkers in Manufacturing Operations in Indianapolis have Mark Diaz as their manager."
+P-01037,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01038,P-01019,medium,"The HR record gives only a title, ""Plant Manager - Chattanooga"", which matches Sherri Edwards. But plant records can be outdated."
+P-01039,P-01016,medium,"The HR record names William Bowman as the manager: ""under William Bowman's leadership"". But plant records can be outdated."
+P-01040,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01041,P-01022,medium,The HR record says the manager is Ann Williams. But manufacturing engineering records can be inconsistent.
+P-01042,P-01014,medium,"The HR record names Derek Zuniga as the manager: ""weekly check-ins with Derek Zuniga"". But manufacturing engineering records can be inconsistent."
+P-01043,P-01026,low,"No record names the manager, so this is a guess: all 7 coworkers in Sales in Louisville have Debra Davidson as their manager."
+P-01045,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01046,P-01013,medium,"The HR record says ""Mrak Diaz"", which looks like a typo for Mark Diaz. But plant records can be outdated."
+P-01047,P-01011,high,The HR record says the manager is Michele Williams.
+P-01048,P-01006,medium,"The HR record gives only a title, ""VP Supply Chain"", which matches Robert Wolfe."
+P-01049,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01050,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01051,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01052,P-01013,medium,"The HR record gives only a title, ""Plant Manager - Indianapolis"", which matches Mark Diaz. But plant records can be outdated."
+P-01053,P-01013,low,"No record names the manager, so this is a guess: all 45 coworkers in Manufacturing Operations in Indianapolis have Mark Diaz as their manager."
+P-01055,P-01025,high,The HR record says the manager is Alexandra Le.
+P-01056,,unknown,"The HR record says ""Manufacturing Operations Leadership"", which does not name one person."
+P-01057,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01058,,unknown,"The HR record says the manager is ""Chris"", which is only a first name."
+P-01059,P-01016,medium,"The HR record gives only a title, ""Plant Manager - Findlay"", which matches William Bowman. But plant records can be outdated."
+P-01060,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01061,P-01010,high,The HR record says the manager is Sandra Montgomery.
+P-01062,P-01023,medium,"The HR record gives only a title, ""Quality Manager - Birmingham"", which matches Rebecca Henderson."
+P-01063,P-01011,low,"No record names the manager, so this is a guess: all 11 coworkers in IT in Indianapolis have Michele Williams as their manager."
+P-01065,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01067,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01068,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01069,P-01010,high,The HR record says the manager is Sandra Montgomery.
+P-01070,P-01021,high,The HR record says the manager is Justin Baker.
+P-01071,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01072,P-01009,high,The HR record says the manager is Kimberly Dudley.
+P-01073,P-01014,medium,The HR record says the manager is Derek Zuniga. But manufacturing engineering records can be inconsistent.
+P-01074,P-01021,medium,"The HR record says ""Justin Baekr"", which looks like a typo for Justin Baker."
+P-01075,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01076,P-01009,high,The HR record says the manager is Kimberly Dudley.
+P-01077,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01078,P-01016,medium,"The HR record says only ""Manufacturing Operations Leadership"", but email/014.md says the manager is William Bowman. Plant records can be outdated."
+P-01079,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01080,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01081,,unknown,"The HR record says the manager is ""Pat"", which is only a first name."
+P-01082,P-01015,medium,"The HR record names Carolyn Daniel as the manager: ""Wesley joined Carolyn Daniel's team""."
+P-01083,P-01008,low,"No record names the manager, so this is a guess: all 16 coworkers in Customer Engineering in Indianapolis have Ryan Munoz as their manager."
+P-01084,P-01025,low,"The HR record suggests the manager is Alexandra Le: ""joined Alexandra's team""."
+P-01085,P-01027,medium,"The HR record says ""Jsse Mckay"", which looks like a typo for Jesse Mckay."
+P-01086,P-01012,high,The HR record says the manager is Bobby Hall.
+P-01087,P-01026,high,The HR record says the manager is Debra Davidson.
+P-01088,P-01015,high,The HR record says the manager is Carolyn Daniel.
+P-01089,P-01011,high,The HR record says the manager is Michele Williams.
+P-01090,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01091,P-01019,medium,"The HR record says only ""Alex"", but all_hands/005.md says the manager is Sherri Edwards. Plant records can be outdated."
+P-01092,P-01008,medium,"The HR record says ""Ryan Munos"", which looks like a typo for Ryan Munoz."
+P-01093,P-01013,medium,"The HR record says ""Mar Diaz"", which looks like a typo for Mark Diaz. But plant records can be outdated."
+P-01094,P-01025,low,"No record names the manager, so this is a guess: all 10 coworkers in Sales in Detroit have Alexandra Le as their manager."
+P-01095,P-01011,high,The HR record says the manager is Michele Williams.
+P-01096,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01097,,unknown,"The records point to Melanie Wilson (P-01379), but that would make a loop (Michael Snyder -> Melanie Wilson -> Catherine Frazier -> Michael Snyder), so we left it blank."
+P-01098,,unknown,"The HR record has no manager, and no document or coworker points to one."
+P-01099,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01100,,unknown,"The HR record says ""Manufacturing Engineering Leadership"", which does not name one person."
+P-01101,P-01008,low,"No record names the manager, so this is a guess: all 16 coworkers in Customer Engineering in Indianapolis have Ryan Munoz as their manager."
+P-01102,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01103,P-01026,medium,"The HR record names Debra Davidson as the manager: ""under Debra Davidson's regional team""."
+P-01104,P-01013,medium,"The HR record names Mark Diaz as the manager: ""Natasha joined Mark Diaz's team in early June"". But plant records can be outdated."
+P-01105,P-01027,low,"No record names the manager, so this is a guess: all 11 coworkers in Sales in Nashville have Jesse Mckay as their manager."
+P-01106,P-01022,medium,The HR record says the manager is Ann Williams. But manufacturing engineering records can be inconsistent.
+P-01107,P-01015,high,The HR record says the manager is Carolyn Daniel.
+P-01108,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01109,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list. So do all_hands/001.md and meeting_transcript/001.md."
+P-01111,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01112,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01114,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01115,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01116,P-01004,low,"No record names the manager, so this is a guess: all 23 coworkers in R&D / Product Engineering in Indianapolis have Alyssa Gonzalez as their manager."
+P-01117,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01118,,unknown,"The HR record says ""Chris"", which is only a first name."
+P-01119,P-01011,high,The HR record says the manager is Michele Williams.
+P-01120,P-01012,high,The HR record says the manager is Bobby Hall.
+P-01121,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+P-01122,,unknown,"The HR record has no manager, and no document or coworker points to one."
+P-01123,P-01009,high,The HR record says the manager is Kimberly Dudley.
+P-01124,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01125,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01126,P-01016,medium,"The HR record gives only a title, ""Plant Manager - Findlay"", which matches William Bowman. But plant records can be outdated."
+P-01127,P-01027,medium,"The HR record names Jesse Mckay as the manager: ""He'll be reporting into her Nashville office""."
+P-01128,P-01024,high,The HR record says the manager is Zachary Rice.
+P-01129,,unknown,"The HR record says ""Jordan"", which is only a first name."
+P-01130,P-01016,medium,"The HR record says ""Willima Bowman"", which looks like a typo for William Bowman. But plant records can be outdated."
+P-01131,P-01008,medium,"The HR record says ""Ryan Muonz"", which looks like a typo for Ryan Munoz."
+P-01132,P-01009,high,The HR record says the manager is Kimberly Dudley.
+P-01134,P-01024,high,The HR record says the manager is Zachary Rice.
+P-01135,P-01004,low,"No record names the manager, so this is a guess: all 23 coworkers in R&D / Product Engineering in Indianapolis have Alyssa Gonzalez as their manager."
+P-01136,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01137,P-01028,high,The HR record says the manager is Jonathan White.
+P-01138,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01139,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01140,P-01019,medium,"The HR record names Sherri Edwards as the manager: ""since Sherri Edwards took over from the previous plant manager last spring"". But plant records can be outdated."
+P-01141,,unknown,"The HR record says ""Mike"", which is only a first name."
+P-01142,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01143,P-01028,high,The HR record says the manager is Jonathan White.
+P-01144,P-01023,medium,"The HR record gives only a title, ""Quality Manager - Birmingham"", which matches Rebecca Henderson."
+P-01146,P-01016,medium,"The HR record says ""William Bwman"", which looks like a typo for William Bowman. But plant records can be outdated."
+P-01147,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01148,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01149,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01150,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01151,P-01025,low,"No record names the manager, so this is a guess: all 10 coworkers in Sales in Detroit have Alexandra Le as their manager, and meeting_transcript/009.md also hints at this."
+P-01152,P-01025,high,The HR record says the manager is Alexandra Le.
+P-01153,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list. So do email/002.md and meeting_transcript/002.md."
+P-01154,,unknown,"The HR record says ""Plant Manager - Birmingham"", which does not name one person."
+P-01155,P-01013,medium,"The HR record names Mark Diaz as the manager: ""Elizabeth Oliver's weekly check-ins with Mark Diaz usually run Tuesday mornings"". But plant records can be outdated."
+P-01156,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01157,P-01023,high,The HR record says the manager is Rebecca Henderson.
+P-01158,P-01013,low,"No record names the manager, so this is a guess: all 45 coworkers in Manufacturing Operations in Indianapolis have Mark Diaz as their manager."
+P-01159,P-01025,high,The HR record says the manager is Alexandra Le.
+P-01160,,unknown,"The HR record says the manager is Thomas Ellis (P-01020), who appears inactive (last active: 2024-08-25)."
+P-01161,P-01027,high,The HR record says the manager is Jesse Mckay.
+P-01162,P-01010,high,The HR record says the manager is Sandra Montgomery.
+P-01163,P-01028,high,The HR record says the manager is Jonathan White.
+P-01164,P-01023,high,The HR record says the manager is Rebecca Henderson.
+P-01165,P-01022,medium,The HR record says the manager is Ann Williams. But manufacturing engineering records can be inconsistent.
+P-01166,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01167,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01169,P-01024,high,The HR record says the manager is Zachary Rice.
+P-01170,P-01004,medium,"The HR record says ""Alyzsa Gonzalez"", which looks like a typo for Alyssa Gonzalez."
+P-01171,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01172,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01173,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01174,,unknown,"The HR record says the manager is ""Plant Manager - Birmingham"", who is not in the employee list."
+P-01175,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01176,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01177,P-01022,medium,The HR record says the manager is Ann Williams. But manufacturing engineering records can be inconsistent.
+P-01178,P-01006,medium,"The HR record names Robert Wolfe as the manager: ""Julia joined Robert Wolfe's team""."
+P-01180,P-01018,medium,"The HR record names Ethan Adams as the manager: ""weekly check-ins with Ethan Adams""."
+P-01181,P-01027,medium,"The HR record names Jesse Mckay as the manager: ""Jennifer joined Jesse Mckay's Nashville territory last quarter""."
+P-01182,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01183,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01184,P-01023,high,The HR record says the manager is Rebecca Henderson.
+P-01186,P-01027,high,The HR record says the manager is Jesse Mckay.
+P-01187,P-01025,high,The HR record says the manager is Alexandra Le.
+P-01188,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+P-01189,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list. So does slack/003.md."
+P-01190,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01191,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01193,P-01004,medium,"The HR record gives only a title, ""VP Engineering"", which matches Alyssa Gonzalez."
+P-01194,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01195,P-01016,medium,"The HR record gives only a title, ""Plant Manager - Findlay"", which matches William Bowman. But plant records can be outdated."
+P-01196,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01197,P-01010,medium,"The HR record says ""Sandar Montgomery"", which looks like a typo for Sandra Montgomery."
+P-01200,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01202,P-01010,high,The HR record says the manager is Sandra Montgomery.
+P-01203,P-01019,medium,"The HR record gives only a title, ""Plant Manager - Chattanooga"", which matches Sherri Edwards. But plant records can be outdated."
+P-01204,P-01015,high,The HR record says the manager is Carolyn Daniel.
+P-01205,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01206,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01207,P-01021,high,The HR record says the manager is Justin Baker.
+P-01208,P-01011,high,The HR record says the manager is Michele Williams.
+P-01209,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01210,P-01027,high,The HR record says the manager is Jesse Mckay.
+P-01211,P-01024,low,"The HR record suggests the manager is Zachary Rice: ""Regional Sales Manager""."
+P-01212,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01213,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01214,P-01004,low,"No record names the manager, so this is a guess: all 23 coworkers in R&D / Product Engineering in Indianapolis have Alyssa Gonzalez as their manager."
+P-01215,P-01011,high,The HR record says the manager is Michele Williams.
+P-01216,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01217,P-01016,medium,"The HR record says ""Wliliam Bowman"", which looks like a typo for William Bowman. But plant records can be outdated."
+P-01218,P-01012,low,"The HR record suggests the manager is Bobby Hall: ""under Bobby's direction as Senior Counsel""."
+P-01219,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01220,P-01011,high,The HR record says the manager is Michele Williams.
+P-01221,,unknown,"The HR record says ""Supply Chain Leadership"", which does not name one person."
+P-01222,P-01008,low,"No record names the manager, so this is a guess: all 16 coworkers in Customer Engineering in Indianapolis have Ryan Munoz as their manager."
+P-01223,P-01015,high,The HR record says the manager is Carolyn Daniel.
+P-01224,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01225,,unknown,"The HR record says the manager is ""Sam"", which is only a first name."
+P-01226,P-01028,high,The HR record says the manager is Jonathan White.
+P-01227,P-01010,high,The HR record says the manager is Sandra Montgomery.
+P-01228,P-01013,medium,"The HR record names Mark Diaz as the manager: ""he's been working under Mark Diaz"". But plant records can be outdated."
+P-01229,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+P-01230,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01231,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01232,P-01023,high,The HR record says the manager is Rebecca Henderson.
+P-01233,,unknown,"The HR record says ""Plant Manager - Birmingham"", which does not name one person."
+P-01234,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+P-01235,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01236,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01237,P-01019,medium,"The HR record names Sherri Edwards as the manager: ""Sherri Edwards took over"". But plant records can be outdated."
+P-01238,P-01019,medium,"The HR record gives only a title, ""Plant Manager - Chattanooga"", which matches Sherri Edwards. But plant records can be outdated."
+P-01239,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list. So does all_hands/002.md."
+P-01240,P-01013,low,"No record names the manager, so this is a guess: all 45 coworkers in Manufacturing Operations in Indianapolis have Mark Diaz as their manager."
+P-01241,P-01023,high,The HR record says the manager is Rebecca Henderson.
+P-01242,P-01008,medium,"The HR record gives only a title, ""Director of Customer Engineering"", which matches Ryan Munoz."
+P-01244,P-01014,medium,The HR record says the manager is Derek Zuniga. But manufacturing engineering records can be inconsistent.
+P-01245,P-01028,high,The HR record says the manager is Jonathan White.
+P-01246,P-01004,medium,"The HR record says ""Alyssa Gonzlaez"", which looks like a typo for Alyssa Gonzalez."
+P-01247,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01248,P-01022,medium,The HR record says the manager is Ann Williams. But manufacturing engineering records can be inconsistent.
+P-01249,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01250,,unknown,"The HR record says ""Plant Manager - Birmingham"", which does not name one person."
+P-01251,P-01028,low,"No record names the manager, so this is a guess: all 11 coworkers in Sales in Charlotte have Jonathan White as their manager."
+P-01252,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01253,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01254,,unknown,"The HR record says ""Plant Manager - Birmingham"", which does not name one person."
+P-01255,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01256,P-01008,low,"No record names the manager, so this is a guess: all 16 coworkers in Customer Engineering in Indianapolis have Ryan Munoz as their manager."
+P-01257,P-01027,high,The HR record says the manager is Jesse Mckay.
+P-01258,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01259,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01260,P-01023,high,The HR record says the manager is Rebecca Henderson.
+P-01261,P-01024,low,"No record names the manager, so this is a guess: all 11 coworkers in Sales in Cleveland have Zachary Rice as their manager."
+P-01262,,unknown,"The HR record has no manager, and no document or coworker points to one."
+P-01263,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01264,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01267,P-01013,low,"No record names the manager, so this is a guess: all 45 coworkers in Manufacturing Operations in Indianapolis have Mark Diaz as their manager."
+P-01268,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01269,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01270,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01271,P-01026,high,The HR record says the manager is Debra Davidson.
+P-01272,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01273,P-01010,low,"No record names the manager, so this is a guess: all 13 coworkers in HR in Indianapolis have Sandra Montgomery as their manager."
+P-01274,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01275,P-01026,high,The HR record says the manager is Debra Davidson.
+P-01276,P-01022,low,"No record names the manager, so this is a guess: all 8 coworkers in Manufacturing Engineering in Birmingham have Ann Williams as their manager."
+P-01277,P-01006,medium,"The HR record gives only a title, ""VP Supply Chain"", which matches Robert Wolfe."
+P-01278,,unknown,"The HR record has no manager, and no document or coworker points to one."
+P-01279,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01280,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01281,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01282,P-01021,low,"No record names the manager, so this is a guess: all 6 coworkers in Quality in Chattanooga have Justin Baker as their manager."
+P-01285,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+P-01286,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01287,P-01012,medium,"The HR record names Bobby Hall as the manager: ""onboarded into the legal department under Bobby Hall""."
+P-01288,P-01012,high,The HR record says the manager is Bobby Hall.
+P-01289,P-01028,high,The HR record says the manager is Jonathan White.
+P-01290,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+P-01292,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01293,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01294,P-01006,low,"No record names the manager, so this is a guess: all 36 coworkers in Supply Chain in Indianapolis have Robert Wolfe as their manager."
+P-01295,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01296,P-01011,low,"No record names the manager, so this is a guess: all 11 coworkers in IT in Indianapolis have Michele Williams as their manager."
+P-01297,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01298,P-01015,medium,"The HR record says ""Carolin Daniel"", which looks like a typo for Carolyn Daniel."
+P-01300,P-01027,low,"No record names the manager, so this is a guess: all 11 coworkers in Sales in Nashville have Jesse Mckay as their manager."
+P-01301,P-01009,high,The HR record says the manager is Kimberly Dudley.
+P-01302,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01303,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01304,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01305,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01307,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01308,P-01027,low,"No record names the manager, so this is a guess: all 11 coworkers in Sales in Nashville have Jesse Mckay as their manager."
+P-01309,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01310,P-01012,high,The HR record says the manager is Bobby Hall.
+P-01311,P-01008,medium,"The HR record names Ryan Munoz as the manager: ""under Ryan Munoz's direction""."
+P-01314,P-01019,low,"No record names the manager, so this is a guess: all 53 coworkers in Manufacturing Operations in Chattanooga have Sherri Edwards as their manager."
+P-01316,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01318,P-01013,medium,"The HR record says ""Mark Diza"", which looks like a typo for Mark Diaz. But plant records can be outdated."
+P-01319,P-01025,low,"The HR record suggests the manager is Alexandra Le: ""Joseph joined Alexandra's team when she took over the Detroit territory""."
+P-01322,,unknown,"The HR record says ""Sarah Parons"", which looks like a typo for Sarah Parsons (P-01017), who appears inactive (last active: 2024-12-03)."
+P-01324,P-01009,high,The HR record says the manager is Kimberly Dudley.
+P-01325,,unknown,"The HR record says ""Alex"", which is only a first name; email/010.md suggests the manager is Alexandra Le (P-01025)."
+P-01326,P-01012,high,The HR record says the manager is Bobby Hall.
+P-01327,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01328,P-01024,high,The HR record says the manager is Zachary Rice.
+P-01329,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01330,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01332,P-01016,medium,"The HR record says ""Wlliam Bowman"", which looks like a typo for William Bowman. But plant records can be outdated."
+P-01333,,unknown,"The HR record says the manager is Thomas Ellis (P-01020), who appears inactive (last active: 2024-08-25)."
+P-01334,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01336,P-01006,low,"No record names the manager, so this is a guess: all 36 coworkers in Supply Chain in Indianapolis have Robert Wolfe as their manager."
+P-01337,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01338,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01339,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+P-01340,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01341,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01342,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01343,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01344,P-01011,high,The HR record says the manager is Michele Williams.
+P-01345,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01346,P-01008,medium,"The HR record gives only a title, ""Director of Customer Engineering"", which matches Ryan Munoz."
+P-01347,,unknown,"The HR record says ""Jordan"", which is only a first name."
+P-01348,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01349,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01350,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01351,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01352,P-01010,high,The HR record says the manager is Sandra Montgomery.
+P-01353,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01354,P-01015,high,The HR record says the manager is Carolyn Daniel.
+P-01355,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01356,P-01008,medium,"The HR record gives only a title, ""Director of Customer Engineering"", which matches Ryan Munoz."
+P-01358,,unknown,"The HR record says ""Manufacturing Engineering Leadership"", which does not name one person."
+P-01359,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01360,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01361,P-01019,low,"No record names the manager, so this is a guess: all 53 coworkers in Manufacturing Operations in Chattanooga have Sherri Edwards as their manager."
+P-01362,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01363,P-01028,high,The HR record says the manager is Jonathan White.
+P-01364,P-01006,low,"No record names the manager, so this is a guess: all 36 coworkers in Supply Chain in Indianapolis have Robert Wolfe as their manager."
+P-01365,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01366,P-01026,high,The HR record says the manager is Debra Davidson.
+P-01367,P-01006,low,"No record names the manager, so this is a guess: all 36 coworkers in Supply Chain in Indianapolis have Robert Wolfe as their manager."
+P-01368,P-01022,medium,The HR record says the manager is Ann Williams. But manufacturing engineering records can be inconsistent.
+P-01369,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01371,P-01010,high,The HR record says the manager is Sandra Montgomery.
+P-01372,,unknown,"The HR record has no manager, and no document or coworker points to one."
+P-01373,P-01014,medium,The HR record says the manager is Derek Zuniga. But manufacturing engineering records can be inconsistent.
+P-01374,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+P-01375,P-01009,high,The HR record says the manager is Kimberly Dudley.
+P-01376,P-01022,medium,The HR record says the manager is Ann Williams. But manufacturing engineering records can be inconsistent.
+P-01378,P-01019,medium,"The HR record names Sherri Edwards as the manager: ""since Sherri Edwards took over as plant manager last spring"". But plant records can be outdated."
+P-01379,,unknown,"The records point to Catherine Frazier (P-01732), but that would make a loop (Michael Snyder -> Melanie Wilson -> Catherine Frazier -> Michael Snyder), so we left it blank."
+P-01380,P-01010,high,The HR record says the manager is Sandra Montgomery.
+P-01381,P-01009,low,"No record names the manager, so this is a guess: all 12 coworkers in Finance in Indianapolis have Kimberly Dudley as their manager."
+P-01382,P-01008,low,"No record names the manager, so this is a guess: all 16 coworkers in Customer Engineering in Indianapolis have Ryan Munoz as their manager."
+P-01383,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01384,P-01016,medium,"The HR record gives only a title, ""Plant Manager - Findlay"", which matches William Bowman. But plant records can be outdated."
+P-01385,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01386,P-01019,medium,"The HR record names Sherri Edwards as the manager: ""under Sherri Edwards' guidance"". But plant records can be outdated."
+P-01387,P-01024,medium,"The HR record says ""Zachary Riec"", which looks like a typo for Zachary Rice."
+P-01388,P-01006,low,"No record names the manager, so this is a guess: all 36 coworkers in Supply Chain in Indianapolis have Robert Wolfe as their manager."
+P-01389,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list. So does all_hands/003.md."
+P-01390,P-01009,low,"No record names the manager, so this is a guess: all 12 coworkers in Finance in Indianapolis have Kimberly Dudley as their manager."
+P-01391,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01393,P-01016,medium,"The HR record gives only a title, ""Plant Manager - Findlay"", which matches William Bowman. But plant records can be outdated."
+P-01394,,unknown,The HR record does not clearly name the manager.
+P-01395,,unknown,"The HR record says ""Chris"", which is only a first name."
+P-01396,P-01009,low,"No record names the manager, so this is a guess: all 12 coworkers in Finance in Indianapolis have Kimberly Dudley as their manager."
+P-01397,P-01006,medium,"The HR record names Robert Wolfe as the manager: ""William joined Robert Wolfe's team""."
+P-01398,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01399,P-01011,high,The HR record says the manager is Michele Williams.
+P-01400,P-01011,high,The HR record says the manager is Michele Williams.
+P-01401,P-01012,low,"No record names the manager, so this is a guess: all 10 coworkers in Legal in Indianapolis have Bobby Hall as their manager."
+P-01402,P-01011,medium,"The HR record gives only a title, ""CIO"", which matches Michele Williams."
+P-01403,P-01010,medium,"The HR record names Sandra Montgomery as the manager: ""Dale joined Sandra Montgomery's team""."
+P-01404,P-01014,low,"No record names the manager, so this is a guess: all 5 coworkers in Manufacturing Engineering in Indianapolis have Derek Zuniga as their manager."
+P-01405,P-01024,high,The HR record says the manager is Zachary Rice.
+P-01406,P-01010,high,The HR record says the manager is Sandra Montgomery.
+P-01407,P-01006,medium,"The HR record gives only a title, ""VP Supply Chain"", which matches Robert Wolfe."
+P-01408,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01409,,unknown,"The HR record says ""Chris"", which is only a first name."
+P-01410,P-01008,medium,"The HR record gives only a title, ""Director of Customer Engineering"", which matches Ryan Munoz."
+P-01411,,unknown,"The HR record says ""Mike"", which is only a first name."
+P-01412,P-01013,medium,"The HR record names Mark Diaz as the manager: ""Casey joined Mark Diaz's production floor team back in March"". But plant records can be outdated."
+P-01413,,unknown,"The HR record says ""Plant Manager - Birmingham"", which does not name one person."
+P-01414,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01415,P-01012,low,"No record names the manager, so this is a guess: all 10 coworkers in Legal in Indianapolis have Bobby Hall as their manager."
+P-01416,P-01006,low,"No record names the manager, so this is a guess: all 36 coworkers in Supply Chain in Indianapolis have Robert Wolfe as their manager."
+P-01417,,unknown,"The HR record has no manager, and no document or coworker points to one."
+P-01418,P-01013,low,"No record names the manager, so this is a guess: all 45 coworkers in Manufacturing Operations in Indianapolis have Mark Diaz as their manager."
+P-01419,P-01027,high,The HR record says the manager is Jesse Mckay.
+P-01420,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list. So does meeting_transcript/004.md."
+P-01421,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01422,P-01004,low,"No record names the manager, so this is a guess: all 23 coworkers in R&D / Product Engineering in Indianapolis have Alyssa Gonzalez as their manager."
+P-01423,P-01013,low,"No record names the manager, so this is a guess: all 45 coworkers in Manufacturing Operations in Indianapolis have Mark Diaz as their manager."
+P-01424,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01425,P-01025,high,The HR record says the manager is Alexandra Le.
+P-01426,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01427,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01428,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01429,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01430,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01431,P-01016,medium,"The HR record gives only a title, ""Plant Manager - Findlay"", which matches William Bowman. But plant records can be outdated."
+P-01432,,unknown,"The HR record says the manager is Sarah Parsons (P-01017), who appears inactive (last active: 2024-12-03)."
+P-01433,,unknown,"The HR record says ""Alex"", which is only a first name."
+P-01434,P-01025,low,"No record names the manager, so this is a guess: all 10 coworkers in Sales in Detroit have Alexandra Le as their manager."
+P-01435,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01436,,unknown,"The HR record says the manager is Sarah Parsons (P-01017), who appears inactive (last active: 2024-12-03)."
+P-01437,P-01013,medium,"The HR record gives only a title, ""Plant Manager - Indianapolis"", which matches Mark Diaz. But plant records can be outdated."
+P-01438,P-01012,high,The HR record says the manager is Bobby Hall.
+P-01440,P-01027,low,"No record names the manager, so this is a guess: all 11 coworkers in Sales in Nashville have Jesse Mckay as their manager."
+P-01442,P-01026,high,The HR record says the manager is Debra Davidson.
+P-01443,,unknown,"The HR record says the manager is Sarah Parsons (P-01017), who appears inactive (last active: 2024-12-03)."
+P-01444,P-01022,medium,The HR record says the manager is Ann Williams. But manufacturing engineering records can be inconsistent.
+P-01445,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01446,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01447,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01448,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01449,P-01015,medium,"The HR record says ""Carolyn Danil"", which looks like a typo for Carolyn Daniel."
+P-01450,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01452,P-01024,high,The HR record says the manager is Zachary Rice.
+P-01453,P-01013,medium,"The HR record names Mark Diaz as the manager: ""under Mark Diaz's leadership"". But plant records can be outdated."
+P-01455,P-01019,low,The HR record says the manager is Sherri Edwards. But meeting_transcript/013.md suggests the manager is Eric Rush (P-01509).
+P-01456,P-01012,high,The HR record says the manager is Bobby Hall.
+P-01458,P-01016,medium,"The HR record names William Bowman as the manager: ""David joined William Bowman's team"". But plant records can be outdated."
+P-01459,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01460,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01461,P-01009,low,"No record names the manager, so this is a guess: all 12 coworkers in Finance in Indianapolis have Kimberly Dudley as their manager."
+P-01462,,unknown,"The HR record says ""Pat"", which is only a first name."
+P-01463,,unknown,"The HR record says ""Alex"", which is only a first name."
+P-01464,,unknown,"The HR record says the manager is ""Jennifer Robinson, Plant Manager"", who is not in the employee list."
+P-01465,,unknown,"The HR record says ""Chris"", which is only a first name."
+P-01466,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01467,P-01025,high,The HR record says the manager is Alexandra Le.
+P-01468,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01469,P-01010,high,The HR record says the manager is Sandra Montgomery.
+P-01470,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01471,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01472,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01473,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01474,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01475,P-01027,high,The HR record says the manager is Jesse Mckay.
+P-01476,,unknown,"The HR record says the manager is Sarah Parsons (P-01017), who appears inactive (last active: 2024-12-03)."
+P-01477,P-01025,low,"No record names the manager, so this is a guess: all 10 coworkers in Sales in Detroit have Alexandra Le as their manager."
+P-01479,,unknown,"The HR record has no manager, and no document or coworker points to one."
+P-01480,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01481,,unknown,"The HR record says ""Plant Manager - Birmingham"", which does not name one person."
+P-01482,P-01019,medium,"The HR record names Sherri Edwards as the manager: ""Sherri Edwards brought her into the planning phase early"". But plant records can be outdated."
+P-01483,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01484,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01485,,unknown,"The HR record says ""Pat"", which is only a first name."
+P-01486,P-01028,high,The HR record says the manager is Jonathan White.
+P-01487,P-01013,low,"No record names the manager, so this is a guess: all 45 coworkers in Manufacturing Operations in Indianapolis have Mark Diaz as their manager."
+P-01488,P-01009,high,The HR record says the manager is Kimberly Dudley.
+P-01489,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+P-01490,P-01008,low,"No record names the manager, so this is a guess: all 16 coworkers in Customer Engineering in Indianapolis have Ryan Munoz as their manager."
+P-01491,P-01024,high,The HR record says the manager is Zachary Rice.
+P-01493,P-01016,medium,"The HR record gives only a title, ""Plant Manager - Findlay"", which matches William Bowman. But plant records can be outdated."
+P-01494,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+P-01495,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01496,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01497,,unknown,The HR record does not clearly name the manager.
+P-01498,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01499,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01500,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01501,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01502,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01503,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01504,,unknown,"The HR record says ""Manufacturing Operations Leadership"", which does not name one person."
+P-01505,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01509,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01510,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01511,P-01027,high,The HR record says the manager is Jesse Mckay.
+P-01512,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01513,P-01027,high,The HR record says the manager is Jesse Mckay.
+P-01514,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01515,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01516,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01517,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager, and slack/016.md also hints at this."
+P-01518,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01519,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01521,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01522,P-01010,medium,"The HR record gives only a title, ""Director of HR"", which matches Sandra Montgomery."
+P-01523,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01524,,unknown,"The HR record says the manager is ""Plant Manager - Birmingham"", who is not in the employee list; meeting_transcript/003.md says the manager is ""Jennifer Robinson"", who is not in the employee list. So does slack/007.md."
+P-01526,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01527,P-01011,high,The HR record says the manager is Michele Williams.
+P-01528,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01530,P-01027,high,The HR record says the manager is Jesse Mckay.
+P-01531,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list. So does slack/004.md."
+P-01532,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01533,,unknown,"The HR record says the manager is Sarah Parsons (P-01017), who appears inactive (last active: 2024-12-03)."
+P-01535,P-01013,medium,"The HR record gives only a title, ""Plant Manager - Indianapolis"", which matches Mark Diaz. But plant records can be outdated."
+P-01536,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01538,,unknown,"The HR record has no manager, and no document or coworker points to one."
+P-01540,P-01013,medium,"The HR record gives only a title, ""Plant Manager - Indianapolis"", which matches Mark Diaz. But plant records can be outdated."
+P-01541,P-01010,high,The HR record says the manager is Sandra Montgomery.
+P-01542,,unknown,"The HR record says the manager is ""Chris"", which is only a first name."
+P-01543,P-01009,high,The HR record says the manager is Kimberly Dudley.
+P-01544,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01545,P-01027,low,"No record names the manager, so this is a guess: all 11 coworkers in Sales in Nashville have Jesse Mckay as their manager."
+P-01546,P-01010,medium,"The HR record names Sandra Montgomery as the manager: ""under Sandra Montgomery's guidance""."
+P-01547,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01548,,unknown,"The HR record says ""Chris"", which is only a first name."
+P-01549,P-01004,low,"No record names the manager, so this is a guess: all 23 coworkers in R&D / Product Engineering in Indianapolis have Alyssa Gonzalez as their manager."
+P-01550,P-01004,low,"No record names the manager, so this is a guess: all 23 coworkers in R&D / Product Engineering in Indianapolis have Alyssa Gonzalez as their manager."
+P-01551,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01552,P-01026,low,"No record names the manager, so this is a guess: all 7 coworkers in Sales in Louisville have Debra Davidson as their manager."
+P-01553,P-01026,high,The HR record says the manager is Debra Davidson.
+P-01554,P-01024,high,The HR record says the manager is Zachary Rice.
+P-01555,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01556,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01557,P-01028,high,The HR record says the manager is Jonathan White.
+P-01558,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01559,P-01023,high,The HR record says the manager is Rebecca Henderson.
+P-01560,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01561,P-01027,high,The HR record says the manager is Jesse Mckay.
+P-01562,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01564,P-01006,medium,"The HR record gives only a title, ""VP Supply Chain"", which matches Robert Wolfe."
+P-01565,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01566,P-01014,medium,The HR record says the manager is Derek Zuniga. But manufacturing engineering records can be inconsistent.
+P-01567,,unknown,"The HR record gives only a title, ""Engineering Manager - Chattanooga"", which matches Thomas Ellis (P-01020), who appears inactive (last active: 2024-08-25); email/022.md suggests the manager is ""Jennifer Kowalski"", who is not in the employee list."
+P-01568,P-01010,high,The HR record says the manager is Sandra Montgomery.
+P-01569,P-01009,high,The HR record says the manager is Kimberly Dudley.
+P-01570,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01571,P-01008,low,"No record names the manager, so this is a guess: all 16 coworkers in Customer Engineering in Indianapolis have Ryan Munoz as their manager."
+P-01572,P-01006,medium,"The HR record gives only a title, ""VP Supply Chain"", which matches Robert Wolfe."
+P-01573,P-01018,high,The HR record says the manager is Ethan Adams.
+P-01575,P-01013,medium,"The HR record names Mark Diaz as the manager: ""Mark Diaz took over as plant manager last fall"". But plant records can be outdated."
+P-01576,P-01021,high,The HR record says the manager is Justin Baker.
+P-01577,P-01013,low,"No record names the manager, so this is a guess: all 45 coworkers in Manufacturing Operations in Indianapolis have Mark Diaz as their manager."
+P-01578,P-01006,medium,"The HR record gives only a title, ""VP Supply Chain"", which matches Robert Wolfe."
+P-01579,P-01006,low,"No record names the manager, so this is a guess: all 36 coworkers in Supply Chain in Indianapolis have Robert Wolfe as their manager."
+P-01580,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01581,P-01013,low,"No record names the manager, so this is a guess: all 45 coworkers in Manufacturing Operations in Indianapolis have Mark Diaz as their manager."
+P-01583,P-01025,high,The HR record says the manager is Alexandra Le.
+P-01584,P-01010,medium,"The HR record says ""Snadra Montgomery"", which looks like a typo for Sandra Montgomery."
+P-01585,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01586,P-01013,low,"No record names the manager, so this is a guess: all 45 coworkers in Manufacturing Operations in Indianapolis have Mark Diaz as their manager."
+P-01587,,unknown,"The HR record says ""Mike"", which is only a first name."
+P-01588,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01589,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01590,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01591,P-01009,high,The HR record says the manager is Kimberly Dudley.
+P-01593,P-01024,high,The HR record says the manager is Zachary Rice.
+P-01594,P-01025,low,"No record names the manager, so this is a guess: all 10 coworkers in Sales in Detroit have Alexandra Le as their manager."
+P-01595,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01596,P-01012,medium,"The HR record says ""Bobbi Hall"", which looks like a typo for Bobby Hall."
+P-01597,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+P-01598,P-01021,low,"No record names the manager, so this is a guess: all 6 coworkers in Quality in Chattanooga have Justin Baker as their manager."
+P-01599,P-01012,low,"No record names the manager, so this is a guess: all 10 coworkers in Legal in Indianapolis have Bobby Hall as their manager."
+P-01600,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01601,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01602,P-01025,high,The HR record says the manager is Alexandra Le.
+P-01603,P-01011,low,"No record names the manager, so this is a guess: all 11 coworkers in IT in Indianapolis have Michele Williams as their manager."
+P-01605,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01606,P-01025,high,The HR record says the manager is Alexandra Le.
+P-01607,P-01012,high,The HR record says the manager is Bobby Hall.
+P-01608,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01610,P-01010,high,The HR record says the manager is Sandra Montgomery.
+P-01611,P-01008,medium,"The HR record gives only a title, ""Director of Customer Engineering"", which matches Ryan Munoz."
+P-01612,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01613,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list. So does slack/008.md."
+P-01614,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01615,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01616,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01617,P-01012,high,The HR record says the manager is Bobby Hall.
+P-01618,P-01010,medium,"The HR record gives only a title, ""Director of HR"", which matches Sandra Montgomery."
+P-01619,P-01006,medium,"The HR record has no manager, but all_hands/006.md says the manager is Robert Wolfe."
+P-01620,P-01006,medium,"The HR record says ""Robert Wolef"", which looks like a typo for Robert Wolfe."
+P-01621,,unknown,"The HR record says the manager is ""Pat"", which is only a first name."
+P-01622,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01623,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01624,P-01008,low,"No record names the manager, so this is a guess: all 16 coworkers in Customer Engineering in Indianapolis have Ryan Munoz as their manager."
+P-01625,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01626,P-01006,low,"No record names the manager, so this is a guess: all 36 coworkers in Supply Chain in Indianapolis have Robert Wolfe as their manager."
+P-01627,P-01024,high,The HR record says the manager is Zachary Rice.
+P-01628,P-01027,high,The HR record says the manager is Jesse Mckay.
+P-01629,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01630,P-01008,medium,"The HR record says ""Ryan Munzo"", which looks like a typo for Ryan Munoz."
+P-01631,,unknown,"The HR record says ""Jordan"", which is only a first name."
+P-01632,,unknown,"The HR record says the manager is ""Pat"", which is only a first name."
+P-01634,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01635,P-01009,high,The HR record says the manager is Kimberly Dudley.
+P-01636,P-01021,medium,"The HR record says ""Justin Baer"", which looks like a typo for Justin Baker."
+P-01637,P-01028,high,The HR record says the manager is Jonathan White.
+P-01638,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01640,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01641,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01642,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01643,P-01004,low,"No record names the manager, so this is a guess: all 23 coworkers in R&D / Product Engineering in Indianapolis have Alyssa Gonzalez as their manager."
+P-01644,P-01006,medium,"The HR record gives only a title, ""VP Supply Chain"", which matches Robert Wolfe."
+P-01647,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01648,P-01016,low,"No record names the manager, so this is a guess: all 43 coworkers in Manufacturing Operations in Findlay have William Bowman as their manager."
+P-01649,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01650,P-01016,medium,"The HR record says ""William Bomwan"", which looks like a typo for William Bowman. But plant records can be outdated."
+P-01651,,unknown,"The HR record says ""Thomas Elils"", which looks like a typo for Thomas Ellis (P-01020), who appears inactive (last active: 2024-08-25)."
+P-01652,P-01006,low,"No record names the manager, so this is a guess: all 36 coworkers in Supply Chain in Indianapolis have Robert Wolfe as their manager."
+P-01653,P-01018,high,The HR record says the manager is Ethan Adams.
+P-01654,P-01015,high,The HR record says the manager is Carolyn Daniel.
+P-01655,P-01026,high,The HR record says the manager is Debra Davidson.
+P-01656,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01657,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01658,P-01008,low,"No record names the manager, so this is a guess: all 16 coworkers in Customer Engineering in Indianapolis have Ryan Munoz as their manager."
+P-01659,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01660,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01661,P-01004,medium,"The HR record gives only a title, ""VP Engineering"", which matches Alyssa Gonzalez."
+P-01662,P-01013,low,"No record names the manager, so this is a guess: all 45 coworkers in Manufacturing Operations in Indianapolis have Mark Diaz as their manager."
+P-01663,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01664,P-01012,high,The HR record says the manager is Bobby Hall.
+P-01665,,unknown,"The HR record has no manager, and no document or coworker points to one."
+P-01666,P-01023,low,"No record names the manager, so this is a guess: all 7 coworkers in Quality in Birmingham have Rebecca Henderson as their manager."
+P-01667,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01668,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01669,P-01008,low,"No record names the manager, so this is a guess: all 16 coworkers in Customer Engineering in Indianapolis have Ryan Munoz as their manager."
+P-01670,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01671,P-01019,medium,"The HR record says ""Sherri Ewdards"", which looks like a typo for Sherri Edwards. But plant records can be outdated."
+P-01672,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01673,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01674,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01675,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01676,P-01024,low,"The HR record suggests the manager is Zachary Rice: ""weekly sync with Zachary""."
+P-01677,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01678,P-01024,high,The HR record says the manager is Zachary Rice.
+P-01679,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01682,P-01019,medium,"The HR record names Sherri Edwards as the manager: ""joined Sherri Edwards's team"". But plant records can be outdated."
+P-01683,P-01011,medium,"The HR record names Michele Williams as the manager: ""when Michele took over as CIO last year""."
+P-01684,P-01012,low,"No record names the manager, so this is a guess: all 10 coworkers in Legal in Indianapolis have Bobby Hall as their manager."
+P-01685,P-01025,high,The HR record says the manager is Alexandra Le.
+P-01686,,unknown,"The HR record says ""Manufacturing Engineering Leadership"", which does not name one person."
+P-01687,P-01004,low,"No record names the manager, so this is a guess: all 23 coworkers in R&D / Product Engineering in Indianapolis have Alyssa Gonzalez as their manager."
+P-01688,,unknown,"The HR record says ""Jordan"", which is only a first name."
+P-01689,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01690,P-01016,medium,"The HR record does not clearly name the manager, but all_hands/008.md says the manager is William Bowman. Plant records can be outdated."
+P-01691,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01692,P-01004,low,"No record names the manager, so this is a guess: all 23 coworkers in R&D / Product Engineering in Indianapolis have Alyssa Gonzalez as their manager."
+P-01693,P-01013,low,"No record names the manager, so this is a guess: all 45 coworkers in Manufacturing Operations in Indianapolis have Mark Diaz as their manager."
+P-01694,P-01019,low,"No record names the manager, so this is a guess: all 53 coworkers in Manufacturing Operations in Chattanooga have Sherri Edwards as their manager."
+P-01695,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01697,P-01024,low,"No record names the manager, so this is a guess: all 11 coworkers in Sales in Cleveland have Zachary Rice as their manager."
+P-01698,P-01004,low,"No record names the manager, so this is a guess: all 23 coworkers in R&D / Product Engineering in Indianapolis have Alyssa Gonzalez as their manager."
+P-01699,P-01021,high,The HR record says the manager is Justin Baker.
+P-01700,,unknown,"The HR record says ""Supply Chain Leadership"", which does not name one person."
+P-01701,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01702,P-01004,low,"No record names the manager, so this is a guess: all 23 coworkers in R&D / Product Engineering in Indianapolis have Alyssa Gonzalez as their manager."
+P-01703,P-01012,medium,"The HR record gives only a title, ""General Counsel"", which matches Bobby Hall."
+P-01704,P-01019,medium,"The HR record names Sherri Edwards as the manager: ""Natalie joined Sherri Edwards' team in the Chattanooga plant back in March"". But plant records can be outdated."
+P-01705,P-01006,low,"No record names the manager, so this is a guess: all 36 coworkers in Supply Chain in Indianapolis have Robert Wolfe as their manager."
+P-01706,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01707,P-01006,medium,"The HR record says ""Robert Wolef"", which looks like a typo for Robert Wolfe."
+P-01708,P-01008,high,The HR record says the manager is Ryan Munoz.
+P-01709,P-01008,low,"No record names the manager, so this is a guess: all 16 coworkers in Customer Engineering in Indianapolis have Ryan Munoz as their manager."
+P-01710,,unknown,"The HR record says ""Alex"", which is only a first name."
+P-01711,P-01023,low,"No record names the manager, so this is a guess: all 7 coworkers in Quality in Birmingham have Rebecca Henderson as their manager."
+P-01712,P-01008,medium,"The HR record names Ryan Munoz as the manager: ""James joined Ryan Munoz's team last spring""."
+P-01713,P-01014,medium,The HR record says the manager is Derek Zuniga. But manufacturing engineering records can be inconsistent.
+P-01714,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01715,P-01013,medium,The HR record says the manager is Mark Diaz. But plant records can be outdated.
+P-01716,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01717,P-01011,low,"No record names the manager, so this is a guess: all 11 coworkers in IT in Indianapolis have Michele Williams as their manager."
+P-01718,P-01006,medium,"The HR record says ""Roebrt Wolfe"", which looks like a typo for Robert Wolfe."
+P-01719,P-01008,medium,"The HR record says ""Rian Munoz"", which looks like a typo for Ryan Munoz."
+P-01721,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01722,P-01006,high,The HR record says the manager is Robert Wolfe.
+P-01723,,unknown,"The HR record says the manager is ""Jennifer Robinson"", who is not in the employee list."
+P-01724,P-01013,low,"No record names the manager, so this is a guess: all 45 coworkers in Manufacturing Operations in Indianapolis have Mark Diaz as their manager."
+P-01725,,unknown,"The HR record says the manager is Sarah Parsons (P-01017), who appears inactive (last active: 2024-12-03)."
+P-01726,P-01028,medium,"The HR record names Jonathan White as the manager: ""Yolanda joins Jonathan White's Charlotte team as Account Manager""."
+P-01727,P-01016,medium,The HR record says the manager is William Bowman. But plant records can be outdated.
+P-01728,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+P-01729,P-01004,high,The HR record says the manager is Alyssa Gonzalez.
+P-01730,P-01016,medium,"The HR record gives only a title, ""Plant Manager - Findlay"", which matches William Bowman. But plant records can be outdated."
+P-01731,P-01019,medium,"The HR record names Sherri Edwards as the manager: ""under Sherri Edwards' oversight"". But plant records can be outdated."
+P-01732,,unknown,"The records point to Michael Snyder (P-01097), but that would make a loop (Michael Snyder -> Melanie Wilson -> Catherine Frazier -> Michael Snyder), so we left it blank."
+P-01733,P-01016,medium,"The HR record gives only a title, ""Plant Manager - Findlay"", which matches William Bowman. But plant records can be outdated."
+P-01734,P-01028,high,The HR record says the manager is Jonathan White.
+T-01001,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01002,,unknown,"The HR record says ""Alex"", which is only a first name."
+T-01003,P-01019,medium,"The HR record gives only a title, ""Plant Manager - Chattanooga"", which matches Sherri Edwards. But plant records can be outdated."
+T-01004,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01005,P-01019,low,"No record names the manager, so this is a guess: all 53 coworkers in Manufacturing Operations in Chattanooga have Sherri Edwards as their manager."
+T-01007,P-01021,high,The HR record says the manager is Justin Baker.
+T-01008,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01009,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01010,,unknown,"The HR record says ""Alex"", which is only a first name."
+T-01011,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01012,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01013,P-01019,medium,"The HR record names Sherri Edwards as the manager: ""under Sherri Edwards' oversight"". But plant records can be outdated."
+T-01014,P-01019,medium,"The HR record says ""Sherri Edwardz"", which looks like a typo for Sherri Edwards. But plant records can be outdated."
+T-01015,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01016,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01017,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01018,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01019,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01020,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01021,P-01021,low,"No record names the manager, so this is a guess: all 6 coworkers in Quality in Chattanooga have Justin Baker as their manager."
+T-01022,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01023,P-01021,high,The HR record says the manager is Justin Baker.
+T-01024,P-01006,high,The HR record says the manager is Robert Wolfe.
+T-01025,P-01019,low,"No record names the manager, so this is a guess: all 53 coworkers in Manufacturing Operations in Chattanooga have Sherri Edwards as their manager."
+T-01026,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01027,P-01019,medium,"The HR record gives only a title, ""Plant Manager - Chattanooga"", which matches Sherri Edwards. But plant records can be outdated."
+T-01028,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01029,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01030,P-01006,medium,"The HR record gives only a title, ""VP Supply Chain"", which matches Robert Wolfe."
+T-01031,P-01019,low,"The HR record suggests the manager is Sherri Edwards: ""weekly touch-bases with Sherri""."
+T-01032,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01033,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01034,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01035,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.
+T-01036,P-01019,medium,The HR record says the manager is Sherri Edwards. But plant records can be outdated.

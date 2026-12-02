@@ -1,0 +1,720 @@
+employee_id,name_prefix,first_name,last_name,name_suffix,email,title,department,manager_name_raw,office_location,start_date,last_active_date,source_system
+O-01001,Mr.,Philip,Cannon,,philip.cannon@summitmetal.com,Production Lead,,Manufacturing Operations Leadership,"Findlay, OH",2010-05-05,2026-04-09,HRIS_ACQUIRED_OH_2024
+O-01002,,Cody,Larson,,cody.larson@summitmetal.com,Production Lead,Manufacturing Operations,Sam,"Findlay, OH",2020-04-27,2026-04-24,HRIS_ACQUIRED_OH_2024
+O-01003,,Justin,Torres-Wilson,,justin.torres-wilson@summitmetal.com,Production Lead,Manufacturing Operations,William Bowman,"Findlay, OH",2026-02-19,2026-04-06,HRIS_ACQUIRED_OH_2024
+O-01005,,Michael,Lyons,,michael.lyons@summitmetal.com,Quality Technician,Quality,"Ethan Adams, Quality Manager","Findlay, OH",2025-03-14,2026-04-10,HRIS_ACQUIRED_OH_2024
+O-01006,Dr.,Jordan,Hill,PhD,jordan.hill@summitmetal.com,Plant Engineer,,,"Findlay, OH",2025-11-20,2026-04-10,HRIS_ACQUIRED_OH_2024
+O-01007,,Jordan,Morris,,jordan.morris@summitmetal.com,Production Lead,Manufacturing Operations,,"Findlay, OH",2011-06-11,2026-04-12,HRIS_ACQUIRED_OH_2024
+O-01008,,Jason,Lynn,Jr.,jason.lynn@summitmetal.com,Production Supervisor,Manufacturing Operations,William Bowman,"Findlay, OH",2014-10-05,2026-05-01,HRIS_ACQUIRED_OH_2024
+O-01009,,Christopher,Park,,christopher.park@summitmetal.com,Production Operator,Manufacturing Operations,William Bowman,"Findlay, OH",2013-08-21,2026-04-29,HRIS_ACQUIRED_OH_2024
+O-01010,,Aaron,Kane,,aaron.kane@summitmetal.com,Plant Engineer,Manufacturing Operations,"William Bowman, Plant Manager","Findlay, OH",2018-05-02,2026-04-29,HRIS_ACQUIRED_OH_2024
+O-01011,,Garrett,Smith,,garrett.smith@summitmetal.com,Plant Engineer,Manufacturing Operations,William Bowman,"Findlay, OH",2021-08-18,2026-04-02,HRIS_ACQUIRED_OH_2024
+O-01012,,Julie,Spencer,,julie.spencer@summitmetal.com,Production Lead,Manufacturing Operations,"William Bowman, Plant Manager","Findlay, OH",2022-06-13,2026-04-07,HRIS_ACQUIRED_OH_2024
+O-01013,,Nancy,Evans,MD,nancy.evans@summitmetal.com,Production Operator,Manufacturing Operations,William Bowman,"Findlay, OH",2023-02-11,2026-04-08,HRIS_ACQUIRED_OH_2024
+O-01015,,Kyle,Warner,,kyle.warner@summitmetal.com,Production Operator,Manufacturing Operations,,"Findlay, OH",2008-11-20,2026-04-27,HRIS_ACQUIRED_OH_2024
+O-01016,,Erica,Turner,,erica.turner@summitmetal.com,Production Supervisor,Manufacturing Operations,William Bowman,"Findlay, OH",2010-08-12,2026-04-23,HRIS_ACQUIRED_OH_2024
+O-01017,,Sheryl,Buck,,sheryl.buck@summitmetal.com,Planner,Supply Chain,Supply Chain Leadership,"Findlay, OH",2019-06-04,2026-04-03,HRIS_ACQUIRED_OH_2024
+O-01018,,Nathan,Freeman,,nathan.freeman@summitmetal.com,Production Operator,,"William Bowman, Plant Manager","Findlay, OH",2024-09-24,2026-04-14,HRIS_ACQUIRED_OH_2024
+O-01019,,James,Tran,,james.tran@summitmetal.com,Production Operator,Manufacturing Operations,,"Findlay, OH",2009-01-09,2026-04-08,HRIS_ACQUIRED_OH_2024
+O-01020,,Rhonda,Brown,,rhonda.brown@summitmetal.com,Plant Engineer,Manufacturing Operations,,"Findlay, OH",2009-11-09,2026-04-17,HRIS_ACQUIRED_OH_2024
+O-01024,,Ronald,Haas,,ronald.haas@summitmetal.com,Planner,Supply Chain,Robert Wolfe,"Findlay, OH",2010-05-21,2026-05-01,HRIS_ACQUIRED_OH_2024
+O-01026,,Patricia,Mathis,,patricia.mathis@summitmetal.com,Production Operator,,William Bowman,"Findlay, OH",2023-09-15,2026-04-12,HRIS_ACQUIRED_OH_2024
+O-01027,,Thomas,Sloan-Hughes,,thomas.sloan-hughes@summitmetal.com,Production Lead,Manufacturing Operations,Thomas Sloan-Hughes transferred into Manufacturing Operations last year and now runs day-to-day production under William Bowman's oversight at the Findlay facility.,"Findlay, OH",2009-03-22,2026-04-28,HRIS_ACQUIRED_OH_2024
+O-01029,,Steven,Curry,,steven.curry@summitmetal.com,Production Operator,Manufacturing Operations,,"Findlay, OH",2020-07-27,2026-04-15,HRIS_ACQUIRED_OH_2024
+P-01001,,Alexander,Hill,,alexander.hill@pinecrest.com,CEO,Manufacturing Operations,,"Indianapolis, IN",2010-03-01,2026-04-01,HRIS_PINECREST
+P-01002,,Noah,Rhodes,,noah.rhodes@pinecrest.com,VP Manufacturing,Manufacturing Operations,Alexander Hill,"Indianapolis, IN",2021-10-23,2024-12-20,HRIS_PINECREST
+P-01003,,Javier,Johnson,,javier.johnson@pinecrest.com,Director of Manufacturing Engineering,,,"Indianapolis, IN",2014-05-28,2026-04-09,HRIS_PINECREST
+P-01004,,Alyssa,Gonzalez,,alyssa.gonzalez@pinecrest.com,VP Engineering,R&D / Product Engineering,Alexander Hill,"Indianapolis, IN",2019-02-23,2026-04-18,HRIS_PINECREST
+P-01005,,Connie,Lawrence,,connie.lawrence@pinecrest.com,Director of Quality,Quality,,"Indianapolis, IN",2020-11-25,2026-04-10,HRIS_PINECREST
+P-01006,,Robert,Wolfe,,robert.wolfe@pinecrest.com,VP Supply Chain,Supply Chain,Alexander Hill,"Indianapolis, IN",2015-09-28,2026-04-08,HRIS_PINECREST
+P-01008,,Ryan,Munoz,,ryan.munoz@pinecrest.com,Director of Customer Engineering,Customer Engineering,Manufacturing Operations Leadership,"Indianapolis, IN",2020-11-16,2026-04-05,HRIS_PINECREST
+P-01009,,Kimberly,Dudley,,kimberly.dudley@pinecrest.com,CFO,Finance,,"Indianapolis, IN",2016-02-29,2026-04-14,HRIS_PINECREST
+P-01010,,Sandra,Montgomery,,sandra.montgomery@pinecrest.com,Director of HR,HR,"Alexander Hill, CEO","Indianapolis, IN",2021-06-23,2026-04-22,HRIS_PINECREST
+P-01011,,Michele,Williams,,michele.williams@pinecrest.com,CIO,IT,Alexander Hill,"Indianapolis, IN",2014-07-04,2026-04-03,HRIS_PINECREST
+P-01012,,Bobby,Hall,,bobby.hall@pinecrest.com,General Counsel,Legal,Alexander Hill,"Indianapolis, IN",2013-02-09,2024-08-18,HRIS_PINECREST
+P-01013,,Mark,Diaz,,mark.diaz@pinecrest.com,Plant Manager,Manufacturing Operations,VP Manufacturing,"Indianapolis, IN",2018-05-01,2024-10-05,HRIS_PINECREST
+P-01014,,Derek,Zuniga,,derek.zuniga@pinecrest.com,Engineering Manager,Manufacturing Engineering,Director of Manufacturing Engineering,"Indianapolis, IN",2020-10-30,2026-04-06,HRIS_PINECREST
+P-01015,,Carolyn,Daniel,,carolyn.daniel@pinecrest.com,Quality Manager,Quality,Connie Lawrence,"Indianapolis, IN",2016-06-20,2026-05-01,HRIS_PINECREST
+P-01016,,William,Bowman,,william.bowman@pinecrest.com,Plant Manager,Manufacturing Operations,Noah Rhodes,"Findlay, OH",2020-01-05,2026-04-15,HRIS_PINECREST
+P-01018,,Ethan,Adams,,ethan.adams@pinecrest.com,Quality Manager,Quality,Director of Quality,"Findlay, OH",2016-11-24,2026-05-01,HRIS_PINECREST
+P-01019,,Sherri,Edwards,,sherri.edwards@pinecrest.com,Plant Manager,Manufacturing Operations,Noah Rhodes,"Chattanooga, TN",2020-11-23,2024-04-03,HRIS_PINECREST
+P-01021,,Justin,Baker,,justin.baker@pinecrest.com,Quality Manager,Quality,Connie Lawrence,"Chattanooga, TN",2020-04-04,2026-04-30,HRIS_PINECREST
+P-01022,,Ann,Williams,,ann.williams@pinecrest.com,Engineering Manager,Manufacturing Engineering,Javier Johnson,"Birmingham, AL",2015-12-27,2026-04-30,HRIS_PINECREST
+P-01023,,Rebecca,Henderson,,rebecca.henderson@pinecrest.com,Quality Manager,Quality,Director of Quality,"Birmingham, AL",2015-07-28,2026-04-25,HRIS_PINECREST
+P-01024,,Zachary,Rice,,zachary.rice@pinecrest.com,Regional Sales Manager,Sales,,"Cleveland, OH",2023-09-16,2026-04-23,HRIS_PINECREST
+P-01025,,Alexandra,Le,,alexandra.le@pinecrest.com,Regional Sales Manager,,Tyler Rogers,"Detroit, MI",2020-10-24,2026-04-07,HRIS_PINECREST
+P-01026,,Debra,Davidson,,debra.davidson@pinecrest.com,Regional Sales Manager,Sales,,"Louisville, KY",2015-02-12,2026-04-06,HRIS_PINECREST
+P-01027,,Jesse,Mckay,,jesse.mckay@pinecrest.com,Regional Sales Manager,Sales,Tyler Rogers,"Nashville, TN",2022-10-03,2026-04-26,HRIS_PINECREST
+P-01028,,Jonathan,White,,jonathan.white@pinecrest.com,Regional Sales Manager,Sales,Tyler Rogers,"Charlotte, NC",2023-02-15,2026-04-22,HRIS_PINECREST
+P-01030,,Phillip,Ryan,,phillip.ryan@pinecrest.com,Procurement Manager,Supply Chain,Robert Wolfe,"Indianapolis, IN",2022-03-17,2026-04-23,HRIS_PINECREST
+P-01032,,Sherry,Decker,,sherry.decker@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2013-08-11,2026-04-05,HRIS_PINECREST
+P-01033,,Shawn,Arroyo,,shawn.arroyo@pinecrest.com,Plant Engineer,Manufacturing Operations,Manufacturing Operations Leadership,"Chattanooga, TN",2009-07-24,2026-04-30,HRIS_PINECREST
+P-01034,,Joshua,Baker,,joshua.baker@pinecrest.com,Engineering Manager,R&D / Product Engineering,,"Indianapolis, IN",2023-12-02,2026-04-06,HRIS_PINECREST
+P-01036,,Eric,Carney,,eric.carney@pinecrest.com,Production Supervisor,,Manufacturing Operations Leadership,"Indianapolis, IN",2019-11-10,2026-04-25,HRIS_PINECREST
+P-01037,,Joseph,Martinez,,joseph.martinez@pinecrest.com,Plant Engineer,,Jennifer Robinson,"Birmingham, AL",2012-02-06,2026-04-07,HRIS_PINECREST
+P-01038,,Kevin,Hall,,kevin.hall@pinecrest.com,Production Lead,Manufacturing Operations,Plant Manager - Chattanooga,"Chattanooga, TN",2012-01-07,2026-04-14,HRIS_PINECREST
+P-01039,,Mark,Perez,,mark.perez@pinecrest.com,Production Operator,Manufacturing Operations,"Mark transferred into Manufacturing Operations under William Bowman's leadership last quarter, moving from Quality Assurance to focus on production line operations at the Findlay facility.","Findlay, OH",2024-07-09,2026-04-30,HRIS_PINECREST
+P-01040,,Andrea,Young,,andrea.young@pinecrest.com,Production Lead,Manufacturing Operations,William Bowman,"Findlay, OH",2020-03-16,2026-04-20,HRIS_PINECREST
+P-01041,,Carlos,Walls,,carlos.walls@pinecrest.com,Tooling Engineer,Manufacturing Engineering,Ann Williams,"Birmingham, AL",2018-06-03,2026-04-05,HRIS_PINECREST
+P-01042,,Richard,Aguirre,,richard.aguirre@pinecrest.com,Manufacturing Engineer,Manufacturing Engineering,Richard's weekly check-ins with Derek Zuniga cover production timelines and equipment specs. Derek's been pushing the team to streamline the assembly process before Q3.,"Indianapolis, IN",2011-06-23,2026-04-17,HRIS_PINECREST
+P-01043,,Victoria,Garcia,,victoria.garcia@pinecrest.com,Sr. Account Manager,Sales,Regional Sales Manager,"Louisville, KY",2015-05-07,2026-04-12,HRIS_PINECREST
+P-01045,,Javier,Ramirez,,javier.ramirez@pinecrest.com,Production Operator,Manufacturing Operations,William Bowman,"Findlay, OH",2012-07-22,2026-04-10,HRIS_PINECREST
+P-01046,,Jessica,Callahan-Williams,,jessica.callahan-williams@pinecrest.com,Production Lead,Manufacturing Operations,Mrak Diaz,"Indianapolis, IN",2018-01-15,2026-04-21,HRIS_PINECREST
+P-01047,Dr.,Tracy,House-Tucker,DVM,tracy.house-tucker@pinecrest.com,Systems Administrator,IT,Michele Williams,"Indianapolis, IN",2011-01-13,2026-04-14,HRIS_PINECREST
+P-01048,,James,Brown,,james.brown@pinecrest.com,Buyer,Supply Chain,VP Supply Chain,"Indianapolis, IN",2014-11-30,2026-04-04,HRIS_PINECREST
+P-01049,Mrs.,Rachel,Gibson,,rachel.gibson@pinecrest.com,Production Lead,,William Bowman,"Findlay, OH",2015-09-20,2026-04-24,HRIS_PINECREST
+P-01050,,Whitney,Peters,,whitney.peters@pinecrest.com,Planner,Supply Chain,Robert Wolfe,"Birmingham, AL",2021-02-09,2026-04-08,HRIS_PINECREST
+P-01051,,Edward,Novak,,edward.novak@pinecrest.com,Production Supervisor,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2018-07-27,2026-04-11,HRIS_PINECREST
+P-01052,,Nicole,Brown,,nicole.brown@pinecrest.com,Production Operator,Manufacturing Operations,Plant Manager - Indianapolis,"Indianapolis, IN",2018-08-29,2026-04-14,HRIS_PINECREST
+P-01053,,Sarah,Moore,,sarah.moore@pinecrest.com,Production Operator,Manufacturing Operations,Manufacturing Operations Leadership,"Indianapolis, IN",2025-07-13,2026-04-19,HRIS_PINECREST
+P-01055,,Lisa,Barnes,,lisa.barnes@pinecrest.com,Account Manager,Sales,"Alexandra Le, Regional Sales Manager","Detroit, MI",2018-08-26,2026-04-06,HRIS_PINECREST
+P-01056,,Taylor,Harris-Allen,,taylor.harris-allen@pinecrest.com,Plant Engineer,Manufacturing Operations,Manufacturing Operations Leadership,"Birmingham, AL",2021-01-25,2026-04-06,HRIS_PINECREST
+P-01057,,Michael,Evans,,michael.evans@pinecrest.com,Product Engineer,,"Alyssa Gonzalez, VP Engineering","Indianapolis, IN",2013-10-08,2026-04-06,HRIS_PINECREST
+P-01058,,Angel,Ellis,,angel.ellis@pinecrest.com,Planner,Supply Chain,Chris,"Indianapolis, IN",2026-03-21,2026-04-09,HRIS_PINECREST
+P-01059,,Angel,Lewis,MD,angel.lewis@pinecrest.com,Production Operator,Manufacturing Operations,Plant Manager - Findlay,"Findlay, OH",2025-01-11,2026-04-22,HRIS_PINECREST
+P-01060,,Sherry,Wood,,sherry.wood@pinecrest.com,Production Supervisor,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2010-11-17,2026-04-09,HRIS_PINECREST
+P-01061,,Michele,Carr,,michele.carr@pinecrest.com,HR Business Partner,HR,Sandra Montgomery,"Indianapolis, IN",2026-01-05,2026-04-10,HRIS_PINECREST
+P-01062,,Aimee,Montoya,,aimee.montoya@pinecrest.com,Quality Technician,Quality,Quality Manager - Birmingham,"Birmingham, AL",2013-06-18,2026-04-30,HRIS_PINECREST
+P-01063,,Teresa,Taylor,,teresa.taylor@pinecrest.com,Sr. Software Engineer,IT,,"Indianapolis, IN",2010-02-08,2026-04-02,HRIS_PINECREST
+P-01065,,Christina,Walters,,christina.walters@pinecrest.com,Production Supervisor,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2012-10-25,2026-04-19,HRIS_PINECREST
+P-01067,,Aaron,Wise,,aaron.wise@pinecrest.com,Buyer,,"Robert Wolfe, VP Supply Chain","Indianapolis, IN",2019-08-17,2026-04-01,HRIS_PINECREST
+P-01068,,Patrick,Arnold,,patrick.arnold@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2015-10-21,2026-04-06,HRIS_PINECREST
+P-01069,,Benjamin,Ware,,benjamin.ware@pinecrest.com,HR Coordinator,HR,Sandra Montgomery,"Indianapolis, IN",2024-06-29,2026-04-10,HRIS_PINECREST
+P-01070,,Sandra,Aguilar,,sandra.aguilar@pinecrest.com,Quality Technician,Quality,Justin Baker,"Chattanooga, TN",2010-09-14,2026-04-21,HRIS_PINECREST
+P-01071,,Eric,Nolan,,eric.nolan@pinecrest.com,Production Operator,Manufacturing Operations,William Bowman,"Findlay, OH",2022-07-12,2026-04-01,HRIS_PINECREST
+P-01072,,Stephanie,Clark,,stephanie.clark@pinecrest.com,Controller,Finance,Kimberly Dudley,"Indianapolis, IN",2012-07-21,2026-04-14,HRIS_PINECREST
+P-01073,,Richard,Henson,,richard.henson@pinecrest.com,Manufacturing Engineer,Manufacturing Engineering,Derek Zuniga,"Indianapolis, IN",2015-06-01,2026-04-30,HRIS_PINECREST
+P-01074,,Brittany,Spears,,brittany.spears@pinecrest.com,Quality Technician,Quality,Justin Baekr,"Chattanooga, TN",2023-10-11,2026-05-01,HRIS_PINECREST
+P-01075,,Rita,Keith,,rita.keith@pinecrest.com,Logistics Coordinator,Supply Chain,Robert Wolfe,"Indianapolis, IN",2008-06-14,2026-04-08,HRIS_PINECREST
+P-01076,,Evelyn,Galvan,,evelyn.galvan@pinecrest.com,Financial Analyst,Finance,Kimberly Dudley,"Indianapolis, IN",2022-08-21,2026-04-23,HRIS_PINECREST
+P-01077,,Rita,Adams,,rita.adams@pinecrest.com,Production Operator,Manufacturing Operations,William Bowman,"Findlay, OH",2022-05-14,2026-04-25,HRIS_PINECREST
+P-01078,,Shane,Garrison,,shane.garrison@pinecrest.com,Production Operator,Manufacturing Operations,Manufacturing Operations Leadership,"Findlay, OH",2012-01-22,2026-04-12,HRIS_PINECREST
+P-01079,,Alexander,Lee,,alexander.lee@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2013-12-27,2026-04-07,HRIS_PINECREST
+P-01080,,Tracy,Ramirez,,tracy.ramirez@pinecrest.com,Production Lead,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2019-09-15,2026-04-04,HRIS_PINECREST
+P-01081,,William,Herrera,,william.herrera@pinecrest.com,Production Operator,Manufacturing Operations,Pat,"Findlay, OH",2025-02-20,2026-04-19,HRIS_PINECREST
+P-01082,,Wesley,White,,wesley.white@pinecrest.com,Quality Technician,Quality,Wesley joined Carolyn Daniel's team about eight months ago when she took over Quality. He's been instrumental in updating the inspection protocols since the transition.,"Indianapolis, IN",2025-07-25,2026-04-17,HRIS_PINECREST
+P-01083,,Brian,Hamilton,,brian.hamilton@pinecrest.com,Customer Engineering Manager,Customer Engineering,,"Indianapolis, IN",2021-04-17,2026-04-05,HRIS_PINECREST
+P-01084,,Larry,Dixon,,larry.dixon@pinecrest.com,Account Manager,Sales,"Larry's been handling the Midwest automotive accounts since he joined Alexandra's team last spring. During the Q3 pipeline review, Alexandra pushed him to close the Delphi contract, which he finally landed in August.","Detroit, MI",2015-01-11,2026-04-24,HRIS_PINECREST
+P-01085,,Dawn,Fletcher,,dawn.fletcher@pinecrest.com,Account Manager,Sales,Jsse Mckay,"Nashville, TN",2008-01-12,2026-04-02,HRIS_PINECREST
+P-01086,,Kimberly,Ball,,kimberly.ball@pinecrest.com,Sr. Counsel,,Bobby Hall,"Indianapolis, IN",2021-07-16,2026-04-11,HRIS_PINECREST
+P-01087,,Helen,Jones,,helen.jones@pinecrest.com,Account Manager,Sales,Debra Davidson,"Louisville, KY",2020-02-14,2026-04-09,HRIS_PINECREST
+P-01088,,Erik,Charles,,erik.charles@pinecrest.com,Quality Technician,Quality,Carolyn Daniel,"Indianapolis, IN",2021-02-18,2026-04-09,HRIS_PINECREST
+P-01089,,Eric,Ortiz,,eric.ortiz@pinecrest.com,Software Engineer,IT,Michele Williams,"Indianapolis, IN",2015-05-05,2026-04-11,HRIS_PINECREST
+P-01090,,Cameron,Fisher-Byrd,,cameron.fisher-byrd@pinecrest.com,Planner,Supply Chain,Robert Wolfe,"Indianapolis, IN",2025-02-27,2026-04-20,HRIS_PINECREST
+P-01091,,Lisa,Turner,,lisa.turner@pinecrest.com,Production Operator,Manufacturing Operations,Alex,"Chattanooga, TN",2017-12-31,2026-04-07,HRIS_PINECREST
+P-01092,,Dustin,Jordan,,dustin.jordan@pinecrest.com,Sr. Applications Engineer,,Ryan Munos,"Indianapolis, IN",2018-08-01,2026-04-13,HRIS_PINECREST
+P-01093,,Jose,Schultz,,jose.schultz@pinecrest.com,Production Operator,Manufacturing Operations,Mar Diaz,"Indianapolis, IN",2014-02-12,2026-04-12,HRIS_PINECREST
+P-01094,,Nicole,Chambers,,nicole.chambers@pinecrest.com,Account Manager,Sales,,"Detroit, MI",2012-02-06,2026-04-25,HRIS_PINECREST
+P-01095,,Alexander,Sanchez,,alexander.sanchez@pinecrest.com,IT Manager,IT,Michele Williams,"Indianapolis, IN",2016-09-01,2026-04-07,HRIS_PINECREST
+P-01096,,Angel,Perry,,angel.perry@pinecrest.com,Logistics Coordinator,Supply Chain,Robert Wolfe,"Indianapolis, IN",2019-06-29,2026-04-08,HRIS_PINECREST
+P-01097,,Michael,Snyder,,michael.snyder@pinecrest.com,Customer Engineering Manager,Customer Engineering,Melanie Wilson,"Indianapolis, IN",2012-06-14,2026-04-01,HRIS_PINECREST
+P-01098,,Abigail,Potter,,abigail.potter@pinecrest.com,Production Operator,Manufacturing Operations,,"Birmingham, AL",2022-01-19,2026-04-25,HRIS_PINECREST
+P-01099,,Jeffery,Thompson,,jeffery.thompson@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2025-06-24,2026-04-22,HRIS_PINECREST
+P-01100,,Amber,Wright,,amber.wright@pinecrest.com,Process Engineer,Manufacturing Engineering,Manufacturing Engineering Leadership,"Chattanooga, TN",2023-06-25,2026-04-17,HRIS_PINECREST
+P-01101,,Robert,Contreras,,robert.contreras@pinecrest.com,Applications Engineer,Customer Engineering,,"Indianapolis, IN",2026-01-10,2026-04-26,HRIS_PINECREST
+P-01102,,Tiffany,Vance,,tiffany.vance@pinecrest.com,Applications Engineer,Customer Engineering,Ryan Munoz,"Indianapolis, IN",2019-03-07,2026-04-10,HRIS_PINECREST
+P-01103,,Kathy,Rivas,,kathy.rivas@pinecrest.com,Account Manager,Sales,Kathy transferred into Sales last year and now handles key accounts under Debra Davidson's regional team. She's been settling in well since moving over from Operations.,"Louisville, KY",2017-12-30,2026-04-29,HRIS_PINECREST
+P-01104,,Natasha,Wells,,natasha.wells@pinecrest.com,Production Lead,Manufacturing Operations,Natasha joined Mark Diaz's team in early June and has been ramping up on shift scheduling and equipment maintenance protocols. Her weekly check-ins with Mark cover production targets and staffing adjustments.,"Indianapolis, IN",2012-09-23,2026-04-26,HRIS_PINECREST
+P-01105,,Mark,Cannon,,mark.cannon@pinecrest.com,Account Manager,Sales,Sales Leadership,"Nashville, TN",2017-07-06,2026-04-01,HRIS_PINECREST
+P-01106,,Denise,Jones,,denise.jones@pinecrest.com,Process Engineer,,Ann Williams,"Birmingham, AL",2013-03-19,2026-04-26,HRIS_PINECREST
+P-01107,,Francisco,Fernandez,,francisco.fernandez@pinecrest.com,Quality Inspector,Quality,Carolyn Daniel,"Indianapolis, IN",2010-07-11,2026-04-08,HRIS_PINECREST
+P-01108,,Michael,Mccarthy,,michael.mccarthy@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2009-03-04,2026-04-15,HRIS_PINECREST
+P-01109,,Joshua,Perry,,joshua.perry@pinecrest.com,Production Supervisor,Manufacturing Operations,"Joshua Perry joined Jennifer Robinson's team when she took over as Plant Manager last year, replacing the previous leadership that had moved on.","Birmingham, AL",2011-10-10,2026-04-28,HRIS_PINECREST
+P-01111,,Pamela,James,,pamela.james@pinecrest.com,Sr. Buyer,Supply Chain,"Robert Wolfe, VP Supply Chain","Indianapolis, IN",2008-02-09,2026-04-30,HRIS_PINECREST
+P-01112,,Paul,Castaneda,,paul.castaneda@pinecrest.com,Production Lead,Manufacturing Operations,William Bowman,"Findlay, OH",2025-05-25,2026-04-18,HRIS_PINECREST
+P-01114,,Daniel,Graham,,daniel.graham@pinecrest.com,Production Operator,Manufacturing Operations,William Bowman,"Findlay, OH",2008-07-12,2026-04-14,HRIS_PINECREST
+P-01115,,Michael,Powell,,michael.powell@pinecrest.com,Buyer,,"Robert Wolfe, VP Supply Chain","Indianapolis, IN",2011-01-05,2026-04-23,HRIS_PINECREST
+P-01116,,Cameron,Dean,,cameron.dean@pinecrest.com,Product Engineer,,Cameron's weekly syncs with Alyssa usually cover the thermal simulation backlog and any blockers from the fabrication team. They keep things to thirty minutes unless there's a design review scheduled.,"Indianapolis, IN",2008-06-28,2026-04-27,HRIS_PINECREST
+P-01117,,Justin,Johnson,,justin.johnson@pinecrest.com,Production Operator,Manufacturing Operations,"Justin's shift check-ins moved to Jennifer Robinson after Marcus retired last spring. She took over the Birmingham plant operations, so all production floor staff like Justin now route their concerns through her.","Birmingham, AL",2019-09-23,2026-04-26,HRIS_PINECREST
+P-01118,,Joel,Williams,,joel.williams@pinecrest.com,Sr. Quality Engineer,Quality,Chris,"Indianapolis, IN",2014-12-01,2026-04-13,HRIS_PINECREST
+P-01119,,Gabriel,Juarez,,gabriel.juarez@pinecrest.com,Sr. Software Engineer,,Michele Williams,"Indianapolis, IN",2014-12-01,2026-04-04,HRIS_PINECREST
+P-01120,,Sandra,King,,sandra.king@pinecrest.com,Sr. Counsel,Legal,Bobby Hall,"Indianapolis, IN",2009-06-29,2026-04-23,HRIS_PINECREST
+P-01121,,Joshua,Cooke-Santos,,joshua.cooke-santos@pinecrest.com,Production Operator,Manufacturing Operations,Manufacturing Operations Leadership,"Findlay, OH",2014-05-21,2026-05-01,HRIS_PINECREST
+P-01122,,Marissa,Webster,,marissa.webster@pinecrest.com,Production Lead,Manufacturing Operations,,"Birmingham, AL",2025-04-30,2026-04-21,HRIS_PINECREST
+P-01123,,Alex,Hernandez,,alex.hernandez@pinecrest.com,Controller,Finance,Kimberly Dudley,"Indianapolis, IN",2010-04-21,2026-04-17,HRIS_PINECREST
+P-01124,,Kristy,Robinson,,kristy.robinson@pinecrest.com,Engineering Manager,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2020-10-05,2026-04-09,HRIS_PINECREST
+P-01125,,Carol,Lawson-Wilson,,carol.lawson-wilson@pinecrest.com,Planner,Supply Chain,Robert Wolfe,"Indianapolis, IN",2021-08-24,2026-04-02,HRIS_PINECREST
+P-01126,,Traci,Rodriguez,,traci.rodriguez@pinecrest.com,Production Operator,Manufacturing Operations,Plant Manager - Findlay,"Findlay, OH",2008-06-20,2026-04-27,HRIS_PINECREST
+P-01127,,Michael,Rubio,,michael.rubio@pinecrest.com,Account Manager,,"Michael started his first week shadowing calls with Jesse Mckay, our Regional Sales Manager. He'll be reporting into her Nashville office and attending her weekly team syncs going forward.","Nashville, TN",2015-03-28,2026-04-30,HRIS_PINECREST
+P-01128,,Angela,Vaughn,,angela.vaughn@pinecrest.com,Account Manager,Sales,Zachary Rice,"Cleveland, OH",2019-06-12,2026-04-27,HRIS_PINECREST
+P-01129,,Raymond,Jefferson,,raymond.jefferson@pinecrest.com,Production Operator,Manufacturing Operations,Jordan,"Indianapolis, IN",2018-12-15,2026-04-02,HRIS_PINECREST
+P-01130,,William,Patton,,william.patton@pinecrest.com,Production Lead,Manufacturing Operations,Willima Bowman,"Findlay, OH",2014-05-03,2026-04-21,HRIS_PINECREST
+P-01131,,Jacob,Hunter,,jacob.hunter@pinecrest.com,Applications Engineer,Customer Engineering,Ryan Muonz,"Indianapolis, IN",2014-03-24,2026-04-12,HRIS_PINECREST
+P-01132,,Samantha,Garcia,,samantha.garcia@pinecrest.com,Sr. Accountant,,Kimberly Dudley,"Indianapolis, IN",2025-07-13,2026-04-30,HRIS_PINECREST
+P-01134,,Tracie,Nelson,,tracie.nelson@pinecrest.com,Sr. Account Manager,Sales,Zachary Rice,"Cleveland, OH",2022-09-30,2026-04-02,HRIS_PINECREST
+P-01135,,Karen,Graham,,karen.graham@pinecrest.com,Engineering Manager,R&D / Product Engineering,,"Indianapolis, IN",2021-05-04,2026-04-11,HRIS_PINECREST
+P-01136,,Samuel,Rivas,,samuel.rivas@pinecrest.com,Procurement Manager,Supply Chain,"Robert Wolfe, VP Supply Chain","Indianapolis, IN",2009-07-31,2026-04-12,HRIS_PINECREST
+P-01137,,Dana,Marshall,,dana.marshall@pinecrest.com,Account Manager,Sales,Jonathan White,"Charlotte, NC",2019-02-19,2026-04-05,HRIS_PINECREST
+P-01138,,Robert,Peterson,,robert.peterson@pinecrest.com,Buyer,Supply Chain,Robert Wolfe,"Indianapolis, IN",2024-01-24,2026-04-22,HRIS_PINECREST
+P-01139,,Desiree,Smith,,desiree.smith@pinecrest.com,Sr. Buyer,Supply Chain,"Robert Wolfe, VP Supply Chain","Indianapolis, IN",2025-04-19,2026-04-16,HRIS_PINECREST
+P-01140,,Nathan,Freeman,,nathan.freeman@pinecrest.com,Production Supervisor,Manufacturing Operations,Nathan's been holding down the supervisory role since Sherri Edwards took over from the previous plant manager last spring. He checks in with her weekly on production metrics and staffing needs.,"Chattanooga, TN",2021-11-01,2026-04-06,HRIS_PINECREST
+P-01141,,Maria,Henry,,maria.henry@pinecrest.com,Procurement Manager,Supply Chain,Mike,"Indianapolis, IN",2022-06-20,2026-04-13,HRIS_PINECREST
+P-01142,,Daniel,Holt,,daniel.holt@pinecrest.com,Buyer,,"Robert Wolfe, VP Supply Chain","Indianapolis, IN",2013-08-02,2026-04-14,HRIS_PINECREST
+P-01143,,Kara,Schmidt,,kara.schmidt@pinecrest.com,Sr. Account Manager,Sales,Jonathan White,"Charlotte, NC",2015-10-06,2026-04-20,HRIS_PINECREST
+P-01144,,Erin,Warner,,erin.warner@pinecrest.com,Quality Technician,Quality,Quality Manager - Birmingham,"Birmingham, AL",2012-12-10,2026-04-29,HRIS_PINECREST
+P-01146,,Pamela,Lopez,,pamela.lopez@pinecrest.com,Plant Engineer,Manufacturing Operations,William Bwman,"Findlay, OH",2011-12-13,2026-04-14,HRIS_PINECREST
+P-01147,Dr.,William,Warren-Garcia,,william.warren-garcia@pinecrest.com,Production Lead,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2013-03-01,2026-04-21,HRIS_PINECREST
+P-01148,,Darren,White,,darren.white@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2008-04-04,2026-04-15,HRIS_PINECREST
+P-01149,,Denise,Mccann,,denise.mccann@pinecrest.com,Plant Engineer,Manufacturing Operations,"Sherri Edwards, Plant Manager","Chattanooga, TN",2018-02-05,2026-04-24,HRIS_PINECREST
+P-01150,,Beth,Oneill,,beth.oneill@pinecrest.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2016-12-15,2026-04-01,HRIS_PINECREST
+P-01151,,Laura,Harrison,,laura.harrison@pinecrest.com,Account Manager,Sales,Regional Sales Manager,"Detroit, MI",2016-01-14,2026-04-26,HRIS_PINECREST
+P-01152,,Jennifer,Jones-Brown,,jennifer.jones-brown@pinecrest.com,Account Manager,Sales,"Alexandra Le, Regional Sales Manager","Detroit, MI",2019-06-27,2026-04-29,HRIS_PINECREST
+P-01153,,Lisa,Gibbs,,lisa.gibbs@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2012-02-13,2026-04-15,HRIS_PINECREST
+P-01154,,Joanna,Ramos,,joanna.ramos@pinecrest.com,Production Operator,Manufacturing Operations,Plant Manager - Birmingham,"Birmingham, AL",2023-09-12,2026-04-26,HRIS_PINECREST
+P-01155,,Elizabeth,Oliver,DDS,elizabeth.oliver@pinecrest.com,Production Supervisor,Manufacturing Operations,"Elizabeth Oliver's weekly check-ins with Mark Diaz usually run Tuesday mornings, covering shift staffing and equipment maintenance schedules. They've been working together for almost three years now.","Indianapolis, IN",2021-07-03,2026-04-18,HRIS_PINECREST
+P-01156,,Christine,Clark,,christine.clark@pinecrest.com,Production Supervisor,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2020-01-19,2026-04-14,HRIS_PINECREST
+P-01157,,Christopher,Jones,,christopher.jones@pinecrest.com,Quality Engineer,,Rebecca Henderson,"Birmingham, AL",2008-01-18,2026-04-14,HRIS_PINECREST
+P-01158,,Kirk,Carter,,kirk.carter@pinecrest.com,Plant Engineer,Manufacturing Operations,Manufacturing Operations Leadership,"Indianapolis, IN",2012-03-22,2026-04-19,HRIS_PINECREST
+P-01159,,Michele,Gibson,,michele.gibson@pinecrest.com,Account Manager,Sales,Alexandra Le,"Detroit, MI",2020-07-17,2026-04-29,HRIS_PINECREST
+P-01160,,Jessica,Stephens,,jessica.stephens@pinecrest.com,Manufacturing Engineer,Manufacturing Engineering,Thomas Ellis,"Chattanooga, TN",2019-10-26,2026-04-24,HRIS_PINECREST
+P-01161,,Samantha,Jones,,samantha.jones@pinecrest.com,Account Manager,Sales,Jesse Mckay,"Nashville, TN",2011-01-10,2026-04-03,HRIS_PINECREST
+P-01162,,Paul,Carroll,,paul.carroll@pinecrest.com,HR Manager,HR,Sandra Montgomery,"Indianapolis, IN",2013-04-07,2026-04-25,HRIS_PINECREST
+P-01163,,Katherine,Miller,,katherine.miller@pinecrest.com,Account Manager,Sales,Jonathan White,"Charlotte, NC",2008-09-22,2026-04-21,HRIS_PINECREST
+P-01164,,Frank,Wright,,frank.wright@pinecrest.com,Sr. Quality Engineer,Quality,Rebecca Henderson,"Birmingham, AL",2009-08-31,2026-04-21,HRIS_PINECREST
+P-01165,,Sara,Johnston,,sara.johnston@pinecrest.com,Sr. Manufacturing Engineer,Manufacturing Engineering,Ann Williams,"Birmingham, AL",2025-05-07,2026-04-20,HRIS_PINECREST
+P-01166,Miss,Debra,Williams,PhD,debra.williams@pinecrest.com,Buyer,Supply Chain,Robert Wolfe,"Findlay, OH",2016-08-01,2026-04-22,HRIS_PINECREST
+P-01167,,Sydney,White,,sydney.white@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2018-09-06,2026-04-25,HRIS_PINECREST
+P-01169,,Michael,Hodge,,michael.hodge@pinecrest.com,Account Manager,Sales,Zachary Rice,"Cleveland, OH",2014-01-07,2026-04-07,HRIS_PINECREST
+P-01170,,Donna,Landry,,donna.landry@pinecrest.com,Materials Engineer,R&D / Product Engineering,Alyzsa Gonzalez,"Indianapolis, IN",2022-11-05,2026-04-12,HRIS_PINECREST
+P-01171,,Jordan,Edwards-Cordova,,jordan.edwards-cordova@pinecrest.com,Production Supervisor,,Jennifer Robinson,"Birmingham, AL",2013-11-24,2026-04-15,HRIS_PINECREST
+P-01172,,Jose,Travis,,jose.travis@pinecrest.com,Production Lead,,Sherri Edwards,"Chattanooga, TN",2020-01-01,2026-04-16,HRIS_PINECREST
+P-01173,,Jennifer,Lopez,,jennifer.lopez@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Lopez has been with the Birmingham plant for three years and joined Jennifer Robinson's team when Robinson took over from the previous plant manager last spring.,"Birmingham, AL",2014-08-08,2026-04-14,HRIS_PINECREST
+P-01174,,Lori,Wolf,,lori.wolf@pinecrest.com,Production Operator,,Plant Manager - Birmingham,"Birmingham, AL",2011-09-18,2026-04-05,HRIS_PINECREST
+P-01175,,Tanya,Kim-Martinez,,tanya.kim-martinez@pinecrest.com,Plant Engineer,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2020-09-27,2026-04-07,HRIS_PINECREST
+P-01176,,Lisa,Allen,,lisa.allen@pinecrest.com,Engineering Manager,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2010-11-21,2026-04-11,HRIS_PINECREST
+P-01177,,Kristen,Davis,,kristen.davis@pinecrest.com,Manufacturing Engineer,Manufacturing Engineering,Ann Williams,"Birmingham, AL",2026-02-08,2026-05-01,HRIS_PINECREST
+P-01178,,Julia,Wilson,,julia.wilson@pinecrest.com,Buyer,Supply Chain,Julia joined Robert Wolfe's team when he took over from the previous VP last year. She handles most of our vendor negotiations for the Indianapolis facility now.,"Indianapolis, IN",2023-03-09,2026-04-28,HRIS_PINECREST
+P-01180,,Sherry,Shields,,sherry.shields@pinecrest.com,Quality Technician,Quality,Sherry's weekly check-ins with Ethan Adams usually cover defect trends and process tweaks. Last week they flagged a recurring issue in the molding line that needed escalation.,"Findlay, OH",2013-01-15,2026-04-17,HRIS_PINECREST
+P-01181,,Jennifer,Villa,,jennifer.villa@pinecrest.com,Account Manager,Sales,Jennifer joined Jesse Mckay's Nashville territory last quarter and is settling in well with her first set of accounts. Her one-on-ones with Jesse happen every Tuesday morning to sync on pipeline targets.,"Nashville, TN",2017-04-07,2026-04-24,HRIS_PINECREST
+P-01182,,Diane,Evans,,diane.evans@pinecrest.com,Logistics Coordinator,Supply Chain,Robert Wolfe,"Indianapolis, IN",2018-09-16,2026-04-03,HRIS_PINECREST
+P-01183,Mrs.,Brittany,Ryan,MD,brittany.ryan@pinecrest.com,Procurement Manager,Supply Chain,Robert Wolfe,"Indianapolis, IN",2018-01-26,2026-04-11,HRIS_PINECREST
+P-01184,,Laura,Hall,,laura.hall@pinecrest.com,Quality Technician,Quality,Rebecca Henderson,"Birmingham, AL",2022-02-25,2026-04-02,HRIS_PINECREST
+P-01186,,Samantha,Pollard,,samantha.pollard@pinecrest.com,Account Manager,,Jesse Mckay,"Nashville, TN",2017-01-14,2026-04-24,HRIS_PINECREST
+P-01187,,Jonathan,Lawrence,,jonathan.lawrence@pinecrest.com,Account Manager,Sales,Alexandra Le,"Detroit, MI",2023-11-14,2026-04-01,HRIS_PINECREST
+P-01188,,Jennifer,Pena,,jennifer.pena@pinecrest.com,Plant Engineer,Manufacturing Operations,,"Findlay, OH",2010-10-25,2026-04-10,HRIS_PINECREST
+P-01189,,Wayne,Morgan,,wayne.morgan@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2020-08-21,2026-04-03,HRIS_PINECREST
+P-01190,,Sarah,Phelps,,sarah.phelps@pinecrest.com,Sr. Buyer,Supply Chain,Robert Wolfe,"Indianapolis, IN",2023-09-06,2026-04-21,HRIS_PINECREST
+P-01191,,Eugene,Higgins,,eugene.higgins@pinecrest.com,Applications Engineer,Customer Engineering,Ryan Munoz,"Indianapolis, IN",2021-11-09,2026-04-19,HRIS_PINECREST
+P-01193,,Yolanda,Francis,,yolanda.francis@pinecrest.com,Sr. Product Engineer,R&D / Product Engineering,VP Engineering,"Indianapolis, IN",2015-12-02,2026-04-06,HRIS_PINECREST
+P-01194,,Mark,Brennan,,mark.brennan@pinecrest.com,Production Operator,Manufacturing Operations,"Mark Diaz, Plant Manager","Indianapolis, IN",2016-02-05,2026-04-01,HRIS_PINECREST
+P-01195,,Stephanie,Williams,,stephanie.williams@pinecrest.com,Production Lead,Manufacturing Operations,Plant Manager - Findlay,"Findlay, OH",2022-07-12,2026-04-28,HRIS_PINECREST
+P-01196,,James,Thomas,,james.thomas@pinecrest.com,Production Lead,Manufacturing Operations,"Mark Diaz, Plant Manager","Indianapolis, IN",2017-09-10,2026-04-19,HRIS_PINECREST
+P-01197,,Rebecca,Jackson,,rebecca.jackson@pinecrest.com,HR Business Partner,HR,Sandar Montgomery,"Indianapolis, IN",2009-06-10,2026-04-23,HRIS_PINECREST
+P-01200,,Jessica,Wright,,jessica.wright@pinecrest.com,Applications Engineer,Customer Engineering,Ryan Munoz,"Indianapolis, IN",2023-06-04,2026-04-02,HRIS_PINECREST
+P-01202,,Laura,Haney,,laura.haney@pinecrest.com,Sr. HRBP,HR,Sandra Montgomery,"Indianapolis, IN",2013-05-21,2026-04-05,HRIS_PINECREST
+P-01203,,Mary,Hill,,mary.hill@pinecrest.com,Plant Engineer,Manufacturing Operations,Plant Manager - Chattanooga,"Chattanooga, TN",2018-04-29,2026-04-08,HRIS_PINECREST
+P-01204,,Natasha,Williams,,natasha.williams@pinecrest.com,Quality Inspector,Quality,Carolyn Daniel,"Indianapolis, IN",2019-01-24,2026-04-20,HRIS_PINECREST
+P-01205,,Tanner,Mitchell,DDS,tanner.mitchell@pinecrest.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2019-01-29,2026-04-15,HRIS_PINECREST
+P-01206,,Mark,Oliver,,mark.oliver@pinecrest.com,Production Supervisor,Manufacturing Operations,William Bowman,"Findlay, OH",2020-05-14,2026-04-06,HRIS_PINECREST
+P-01207,,Mary,Massey,,mary.massey@pinecrest.com,Quality Engineer,Quality,Justin Baker,"Chattanooga, TN",2019-06-19,2026-04-15,HRIS_PINECREST
+P-01208,,Maria,Parker,,maria.parker@pinecrest.com,Software Engineer,IT,Michele Williams,"Indianapolis, IN",2016-01-17,2026-04-17,HRIS_PINECREST
+P-01209,,Morgan,Davis,,morgan.davis@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2013-05-20,2026-04-16,HRIS_PINECREST
+P-01210,,Casey,Anderson,,casey.anderson@pinecrest.com,Sr. Account Manager,Sales,Jesse Mckay,"Nashville, TN",2017-11-04,2026-04-30,HRIS_PINECREST
+P-01211,,Kiara,Mcintyre,,kiara.mcintyre@pinecrest.com,Account Manager,Sales,Regional Sales Manager,"Cleveland, OH",2023-02-26,2026-04-22,HRIS_PINECREST
+P-01212,,Roger,Olson,,roger.olson@pinecrest.com,Plant Engineer,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2022-09-19,2026-04-03,HRIS_PINECREST
+P-01213,,Gina,Wilson,,gina.wilson@pinecrest.com,Production Supervisor,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2025-07-27,2026-04-11,HRIS_PINECREST
+P-01214,,Vincent,Dalton,,vincent.dalton@pinecrest.com,Engineering Manager,R&D / Product Engineering,,"Indianapolis, IN",2021-03-19,2026-04-25,HRIS_PINECREST
+P-01215,,Tracy,Ballard,,tracy.ballard@pinecrest.com,Sr. Software Engineer,IT,Michele Williams,"Indianapolis, IN",2014-09-03,2026-04-21,HRIS_PINECREST
+P-01216,,Alexis,Herrera,,alexis.herrera@pinecrest.com,Production Lead,Manufacturing Operations,"Mark Diaz, Plant Manager","Indianapolis, IN",2016-04-19,2026-04-15,HRIS_PINECREST
+P-01217,,Megan,Richards,,megan.richards@pinecrest.com,Production Operator,Manufacturing Operations,Wliliam Bowman,"Findlay, OH",2023-01-03,2026-04-29,HRIS_PINECREST
+P-01218,,Ashley,Hall,,ashley.hall@pinecrest.com,Sr. Counsel,Legal,Ashley transferred into Legal last quarter and now handles all contract review work under Bobby's direction as Senior Counsel.,"Indianapolis, IN",2008-06-15,2026-04-01,HRIS_PINECREST
+P-01219,,Kristina,Herman,,kristina.herman@pinecrest.com,Production Lead,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2012-01-15,2026-04-28,HRIS_PINECREST
+P-01220,,Rodney,Blankenship,,rodney.blankenship@pinecrest.com,IT Support Analyst,IT,Michele Williams,"Indianapolis, IN",2013-07-07,2026-04-26,HRIS_PINECREST
+P-01221,,Charles,Shah,,charles.shah@pinecrest.com,Logistics Coordinator,Supply Chain,Supply Chain Leadership,"Birmingham, AL",2013-07-21,2026-04-01,HRIS_PINECREST
+P-01222,,Brent,Clay,Jr.,brent.clay@pinecrest.com,Applications Engineer,Customer Engineering,Customer Engineering Leadership,"Indianapolis, IN",2016-04-11,2026-04-07,HRIS_PINECREST
+P-01223,,Natalie,Bautista,,natalie.bautista@pinecrest.com,Sr. Quality Engineer,,Carolyn Daniel,"Indianapolis, IN",2015-08-25,2026-04-14,HRIS_PINECREST
+P-01224,,Brittany,Perry,,brittany.perry@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2009-10-21,2026-04-14,HRIS_PINECREST
+P-01225,,Trevor,Foley,,trevor.foley@pinecrest.com,Logistics Coordinator,Supply Chain,Sam,"Indianapolis, IN",2009-10-24,2026-04-11,HRIS_PINECREST
+P-01226,,Kimberly,Levine,,kimberly.levine@pinecrest.com,Account Manager,Sales,"Jonathan White, Regional Sales Manager","Charlotte, NC",2014-07-18,2026-04-29,HRIS_PINECREST
+P-01227,,Colton,Martinez,,colton.martinez@pinecrest.com,Sr. HRBP,HR,Sandra Montgomery,"Indianapolis, IN",2023-06-23,2026-04-25,HRIS_PINECREST
+P-01228,,Matthew,May,,matthew.may@pinecrest.com,Production Operator,Manufacturing Operations,"Matthew's been part of the manufacturing ops floor for three years now, and he's been working under Mark Diaz since Mark took over from the previous plant manager who departed last spring.","Indianapolis, IN",2018-11-23,2026-04-10,HRIS_PINECREST
+P-01229,,Richard,Sanchez,,richard.sanchez@pinecrest.com,Production Operator,Manufacturing Operations,,"Findlay, OH",2010-04-19,2026-04-11,HRIS_PINECREST
+P-01230,,Andrea,Hubbard,,andrea.hubbard@pinecrest.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2011-10-12,2026-04-07,HRIS_PINECREST
+P-01231,,Sergio,Murphy,,sergio.murphy@pinecrest.com,Customer Engineering Manager,Customer Engineering,Ryan Munoz,"Indianapolis, IN",2010-09-10,2026-04-25,HRIS_PINECREST
+P-01232,,April,Garrison,,april.garrison@pinecrest.com,Sr. Quality Engineer,Quality,Rebecca Henderson,"Birmingham, AL",2010-08-22,2026-04-04,HRIS_PINECREST
+P-01233,,David,Thompson,,david.thompson@pinecrest.com,Production Operator,Manufacturing Operations,Plant Manager - Birmingham,"Birmingham, AL",2020-01-23,2026-04-10,HRIS_PINECREST
+P-01234,,Adrian,Tyler,,adrian.tyler@pinecrest.com,Plant Engineer,Manufacturing Operations,,"Findlay, OH",2012-05-04,2026-04-18,HRIS_PINECREST
+P-01235,,Christopher,Williams,,christopher.williams@pinecrest.com,Production Supervisor,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2021-07-14,2026-04-05,HRIS_PINECREST
+P-01236,,Nichole,Alvarez,,nichole.alvarez@pinecrest.com,Sr. Product Engineer,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2022-03-13,2026-04-28,HRIS_PINECREST
+P-01237,,Ashley,Gordon,,ashley.gordon@pinecrest.com,Production Lead,Manufacturing Operations,Ashley's been running the day shift since Sherri Edwards took over from the last plant manager who left in March. They sync up every Monday on production targets and staffing.,"Chattanooga, TN",2025-04-02,2026-04-25,HRIS_PINECREST
+P-01238,,Richard,Camacho,,richard.camacho@pinecrest.com,Production Operator,Manufacturing Operations,Plant Manager - Chattanooga,"Chattanooga, TN",2017-07-07,2026-04-14,HRIS_PINECREST
+P-01239,,Victor,Brown,,victor.brown@pinecrest.com,Plant Engineer,Manufacturing Operations,Victor handled the conveyor line retrofit last spring while working under Jennifer Robinson's oversight. Jennifer green-lit the budget and checked in during weekly syncs to keep things on track.,"Birmingham, AL",2016-09-27,2026-04-05,HRIS_PINECREST
+P-01240,,Michael,Henry,,michael.henry@pinecrest.com,Production Supervisor,Manufacturing Operations,,"Indianapolis, IN",2024-08-07,2026-04-09,HRIS_PINECREST
+P-01241,,Bobby,Franklin,,bobby.franklin@pinecrest.com,Quality Inspector,Quality,Rebecca Henderson,"Birmingham, AL",2009-03-13,2026-04-03,HRIS_PINECREST
+P-01242,,Mark,Kelley,,mark.kelley@pinecrest.com,Applications Engineer,Customer Engineering,Director of Customer Engineering,"Indianapolis, IN",2013-12-07,2026-04-08,HRIS_PINECREST
+P-01244,,Sarah,Curtis,,sarah.curtis@pinecrest.com,Sr. Manufacturing Engineer,Manufacturing Engineering,Derek Zuniga,"Indianapolis, IN",2022-01-12,2026-04-18,HRIS_PINECREST
+P-01245,,Cindy,Hayes,,cindy.hayes@pinecrest.com,Sr. Account Manager,Sales,Jonathan White,"Charlotte, NC",2012-03-02,2026-04-11,HRIS_PINECREST
+P-01246,,Jesse,Perry,,jesse.perry@pinecrest.com,Principal Engineer,R&D / Product Engineering,Alyssa Gonzlaez,"Indianapolis, IN",2009-09-25,2026-04-05,HRIS_PINECREST
+P-01247,,Maurice,Brooks-Leblanc,,maurice.brooks-leblanc@pinecrest.com,Logistics Coordinator,Supply Chain,Robert Wolfe,"Indianapolis, IN",2010-10-14,2026-04-01,HRIS_PINECREST
+P-01248,,Robin,Hawkins,,robin.hawkins@pinecrest.com,Manufacturing Engineer,,Ann Williams,"Birmingham, AL",2018-09-13,2026-04-08,HRIS_PINECREST
+P-01249,,Erin,Martinez,,erin.martinez@pinecrest.com,Product Engineer,R&D / Product Engineering,"Alyssa Gonzalez, VP Engineering","Indianapolis, IN",2014-06-14,2026-04-10,HRIS_PINECREST
+P-01250,,Nicole,Parrish,,nicole.parrish@pinecrest.com,Production Operator,Manufacturing Operations,Plant Manager - Birmingham,"Birmingham, AL",2021-02-26,2026-04-27,HRIS_PINECREST
+P-01251,,Lindsay,Bell,,lindsay.bell@pinecrest.com,Sr. Account Manager,Sales,Regional Sales Manager,"Charlotte, NC",2018-07-18,2026-05-01,HRIS_PINECREST
+P-01252,,Matthew,Walker,,matthew.walker@pinecrest.com,Production Operator,Manufacturing Operations,"William Bowman, Plant Manager","Findlay, OH",2009-12-22,2026-04-17,HRIS_PINECREST
+P-01253,,Holly,Farmer,,holly.farmer@pinecrest.com,Production Operator,Manufacturing Operations,"Holly's been on the production floor for three years now, working under Jennifer Robinson since she took over from the previous plant manager who left last spring.","Birmingham, AL",2018-06-23,2026-04-09,HRIS_PINECREST
+P-01254,,Sarah,Villegas,,sarah.villegas@pinecrest.com,Plant Engineer,Manufacturing Operations,Plant Manager - Birmingham,"Birmingham, AL",2022-12-07,2026-04-21,HRIS_PINECREST
+P-01255,,Maria,Johnson-Gallegos,,maria.johnson-gallegos@pinecrest.com,Production Lead,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2024-12-14,2026-04-30,HRIS_PINECREST
+P-01256,,Charles,Schultz,,charles.schultz@pinecrest.com,Applications Engineer,Customer Engineering,,"Indianapolis, IN",2008-07-23,2026-04-30,HRIS_PINECREST
+P-01257,,Cindy,Barnes,,cindy.barnes@pinecrest.com,Account Manager,Sales,Jesse Mckay,"Nashville, TN",2014-03-22,2026-04-26,HRIS_PINECREST
+P-01258,,Nathan,Frank,,nathan.frank@pinecrest.com,Production Supervisor,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2018-05-11,2026-04-06,HRIS_PINECREST
+P-01259,,Anthony,Moore,,anthony.moore@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2019-04-10,2026-04-23,HRIS_PINECREST
+P-01260,,Donald,Fischer,,donald.fischer@pinecrest.com,Quality Engineer,Quality,Rebecca Henderson,"Birmingham, AL",2010-01-28,2026-04-29,HRIS_PINECREST
+P-01261,,Douglas,Gregory,,douglas.gregory@pinecrest.com,Sr. Account Manager,,,"Cleveland, OH",2016-11-17,2026-04-13,HRIS_PINECREST
+P-01262,,Amber,Foster,,amber.foster@pinecrest.com,Quality Engineer,Quality,,"Findlay, OH",2018-12-08,2026-04-05,HRIS_PINECREST
+P-01263,,Eric,Clark,,eric.clark@pinecrest.com,R&D Engineer,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2010-07-03,2026-04-24,HRIS_PINECREST
+P-01264,,James,Padilla,,james.padilla@pinecrest.com,Customer Engineering Manager,Customer Engineering,Ryan Munoz,"Indianapolis, IN",2017-02-16,2026-04-23,HRIS_PINECREST
+P-01267,,Laura,Mckinney-Wilson,,laura.mckinney-wilson@pinecrest.com,Production Lead,Manufacturing Operations,,"Indianapolis, IN",2015-08-15,2026-04-19,HRIS_PINECREST
+P-01268,,Frederick,Solis,,frederick.solis@pinecrest.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2019-04-12,2026-04-11,HRIS_PINECREST
+P-01269,,Tamara,Davis,,tamara.davis@pinecrest.com,Production Supervisor,Manufacturing Operations,"Mark Diaz, Plant Manager","Indianapolis, IN",2023-05-30,2026-05-04,HRIS_PINECREST
+P-01270,,Kevin,Warren,,kevin.warren@pinecrest.com,Production Operator,,Jennifer Robinson,"Birmingham, AL",2015-03-22,2026-04-18,HRIS_PINECREST
+P-01271,,Gerald,Cook,,gerald.cook@pinecrest.com,Sr. Account Manager,Sales,"Debra Davidson, Regional Sales Manager","Louisville, KY",2011-01-25,2026-04-21,HRIS_PINECREST
+P-01272,,Ashley,Hicks,,ashley.hicks@pinecrest.com,R&D Engineer,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2024-07-12,2026-05-01,HRIS_PINECREST
+P-01273,,Nicholas,Fuentes,,nicholas.fuentes@pinecrest.com,Sr. HRBP,,,"Indianapolis, IN",2022-11-15,2026-04-19,HRIS_PINECREST
+P-01274,,Charles,Gonzalez,,charles.gonzalez@pinecrest.com,Plant Engineer,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2018-12-28,2026-04-10,HRIS_PINECREST
+P-01275,,Mary,Thompson,,mary.thompson@pinecrest.com,Account Manager,Sales,Debra Davidson,"Louisville, KY",2022-02-07,2026-04-28,HRIS_PINECREST
+P-01276,,Paul,Wolf,MD,paul.wolf@pinecrest.com,Sr. Manufacturing Engineer,,Manufacturing Engineering Leadership,"Birmingham, AL",2024-11-11,2026-04-14,HRIS_PINECREST
+P-01277,,Madison,Weber,,madison.weber@pinecrest.com,Procurement Manager,Supply Chain,VP Supply Chain,"Indianapolis, IN",2023-10-09,2026-05-01,HRIS_PINECREST
+P-01278,,Brittany,Jones,,brittany.jones@pinecrest.com,Quality Engineer,,,"Findlay, OH",2016-01-26,2026-04-11,HRIS_PINECREST
+P-01279,,Donald,Brown,,donald.brown@pinecrest.com,Production Lead,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2017-04-04,2026-04-08,HRIS_PINECREST
+P-01280,,Jesse,Brown,,jesse.brown@pinecrest.com,Plant Engineer,Manufacturing Operations,William Bowman,"Findlay, OH",2023-03-06,2026-04-12,HRIS_PINECREST
+P-01281,,Sean,Wyatt,,sean.wyatt@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2019-03-23,2026-04-29,HRIS_PINECREST
+P-01282,,Joanna,Pacheco,,joanna.pacheco@pinecrest.com,Quality Inspector,Quality,,"Chattanooga, TN",2019-11-23,2026-04-08,HRIS_PINECREST
+P-01285,,Carrie,Wright,,carrie.wright@pinecrest.com,Plant Engineer,Manufacturing Operations,Carrie transferred into Manufacturing Operations last spring when William Bowman reorganized the engineering team. She's been handling equipment maintenance protocols ever since.,"Findlay, OH",2015-12-27,2026-04-09,HRIS_PINECREST
+P-01286,,Joseph,Moore,,joseph.moore@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2014-10-21,2026-04-04,HRIS_PINECREST
+P-01287,,Maria,Jones,,maria.jones@pinecrest.com,Paralegal,Legal,"Maria's onboarded into the legal department under Bobby Hall, who'll be running her initial training schedule. She's sitting in the Indianapolis office and will handle paralegal support across contract review and compliance work.","Indianapolis, IN",2009-09-21,2026-04-20,HRIS_PINECREST
+P-01288,,Diane,Cummings,,diane.cummings@pinecrest.com,Counsel,Legal,Bobby Hall,"Indianapolis, IN",2019-12-24,2026-04-02,HRIS_PINECREST
+P-01289,,Shelley,Cook,,shelley.cook@pinecrest.com,Sr. Account Manager,Sales,Jonathan White,"Charlotte, NC",2018-08-19,2026-04-15,HRIS_PINECREST
+P-01290,,Gregory,Ponce-Myers,,gregory.ponce-myers@pinecrest.com,Production Operator,Manufacturing Operations,"Gregory was instrumental in the line recalibration project last quarter, working closely with William to troubleshoot the calibration drift issues that were holding up output.","Findlay, OH",2020-09-29,2026-04-28,HRIS_PINECREST
+P-01292,,Robin,Santiago,,robin.santiago@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2023-02-16,2026-04-06,HRIS_PINECREST
+P-01293,,Melissa,Fox,,melissa.fox@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2019-10-15,2026-04-10,HRIS_PINECREST
+P-01294,,Ivan,Cox,,ivan.cox@pinecrest.com,Buyer,Supply Chain,Supply Chain Leadership,"Indianapolis, IN",2011-04-16,2026-04-22,HRIS_PINECREST
+P-01295,,Travis,Tucker-Taylor,,travis.tucker-taylor@pinecrest.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2012-02-18,2026-04-12,HRIS_PINECREST
+P-01296,,Ryan,Garcia,,ryan.garcia@pinecrest.com,Systems Administrator,IT,Ryan's been handling server maintenance and network configs since Michele Williams took over the IT department last spring. He's one of the senior folks she's relied on to keep things stable during the transition.,"Indianapolis, IN",2022-01-24,2026-04-29,HRIS_PINECREST
+P-01297,,Sophia,Johnson,,sophia.johnson@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2014-02-22,2026-04-22,HRIS_PINECREST
+P-01298,,Bonnie,Bennett,,bonnie.bennett@pinecrest.com,Quality Inspector,Quality,Carolin Daniel,"Indianapolis, IN",2010-12-17,2026-04-07,HRIS_PINECREST
+P-01300,,Dustin,Goodman,,dustin.goodman@pinecrest.com,Account Manager,,Sales Leadership,"Nashville, TN",2016-03-11,2026-04-19,HRIS_PINECREST
+P-01301,,Emily,Stokes,,emily.stokes@pinecrest.com,Sr. Accountant,Finance,Kimberly Dudley,"Indianapolis, IN",2016-07-22,2026-04-19,HRIS_PINECREST
+P-01302,,Holly,Valentine,,holly.valentine@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2025-12-18,2026-04-05,HRIS_PINECREST
+P-01303,,Douglas,Reyes,,douglas.reyes@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2017-08-16,2026-04-10,HRIS_PINECREST
+P-01304,,Ruth,Solis-Wright,,ruth.solis-wright@pinecrest.com,Production Lead,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2010-07-11,2026-05-01,HRIS_PINECREST
+P-01305,,Shelly,Spencer,,shelly.spencer@pinecrest.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2009-11-14,2026-04-16,HRIS_PINECREST
+P-01307,,Courtney,Hayes,,courtney.hayes@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2014-05-18,2026-04-24,HRIS_PINECREST
+P-01308,,Anthony,Shaw-Vang,,anthony.shaw-vang@pinecrest.com,Account Manager,Sales,,"Nashville, TN",2012-04-20,2026-04-27,HRIS_PINECREST
+P-01309,,Alfred,Galvan,,alfred.galvan@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2023-04-25,2026-04-08,HRIS_PINECREST
+P-01310,,Raven,Taylor-Gallegos,,raven.taylor-gallegos@pinecrest.com,Counsel,Legal,Bobby Hall,"Indianapolis, IN",2013-03-27,2026-04-19,HRIS_PINECREST
+P-01311,,Brenda,Thornton,,brenda.thornton@pinecrest.com,Sr. Applications Engineer,Customer Engineering,Brenda's been ramping up on our enterprise platform stack during her first 90 days under Ryan Munoz's direction. She'll be pairing with the existing team on key customer implementations once she finishes the core modules.,"Indianapolis, IN",2016-03-08,2026-04-06,HRIS_PINECREST
+P-01314,,Eric,Williams,,eric.williams@pinecrest.com,Plant Engineer,,,"Chattanooga, TN",2015-08-30,2026-04-14,HRIS_PINECREST
+P-01316,,Alexis,Robertson,,alexis.robertson@pinecrest.com,Production Supervisor,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2012-05-31,2026-04-01,HRIS_PINECREST
+P-01318,,Matthew,Miller,,matthew.miller@pinecrest.com,Plant Engineer,Manufacturing Operations,Mark Diza,"Indianapolis, IN",2025-10-14,2026-04-27,HRIS_PINECREST
+P-01319,,Joseph,Romero,,joseph.romero@pinecrest.com,Account Manager,Sales,Joseph joined Alexandra's team when she took over the Detroit territory last spring after Marcus transitioned out. They've been doing weekly check-ins on the major automotive accounts.,"Detroit, MI",2026-01-13,2026-04-22,HRIS_PINECREST
+P-01322,,Lori,Ingram,,lori.ingram@pinecrest.com,Process Engineer,Manufacturing Engineering,Sarah Parons,"Findlay, OH",2021-06-01,2026-04-02,HRIS_PINECREST
+P-01324,,Robin,Brown,,robin.brown@pinecrest.com,Financial Analyst,Finance,Kimberly Dudley,"Indianapolis, IN",2022-03-01,2026-04-04,HRIS_PINECREST
+P-01325,,Edward,Williams,,edward.williams@pinecrest.com,Sr. Account Manager,Sales,Alex,"Detroit, MI",2011-08-22,2026-04-08,HRIS_PINECREST
+P-01326,,Timothy,Robertson,,timothy.robertson@pinecrest.com,Paralegal,Legal,Bobby Hall,"Indianapolis, IN",2026-01-18,2026-04-11,HRIS_PINECREST
+P-01327,,Dawn,Mullins,,dawn.mullins@pinecrest.com,Sr. Buyer,Supply Chain,Robert Wolfe,"Indianapolis, IN",2011-06-27,2026-04-20,HRIS_PINECREST
+P-01328,,Richard,Glenn,,richard.glenn@pinecrest.com,Sr. Account Manager,Sales,Zachary Rice,"Cleveland, OH",2014-01-21,2026-04-01,HRIS_PINECREST
+P-01329,,Jacob,Preston,,jacob.preston@pinecrest.com,Principal Engineer,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2021-07-25,2026-04-01,HRIS_PINECREST
+P-01330,,Jasmine,Beltran,,jasmine.beltran@pinecrest.com,Planner,Supply Chain,Robert Wolfe,"Indianapolis, IN",2017-01-20,2026-05-01,HRIS_PINECREST
+P-01332,,Lance,Short-Morris,,lance.short-morris@pinecrest.com,Production Operator,Manufacturing Operations,Wlliam Bowman,"Findlay, OH",2017-12-14,2026-04-04,HRIS_PINECREST
+P-01333,,Matthew,Parker,,matthew.parker@pinecrest.com,Process Engineer,Manufacturing Engineering,Thomas Ellis,"Chattanooga, TN",2018-12-30,2026-04-14,HRIS_PINECREST
+P-01334,,Michael,Bell,,michael.bell@pinecrest.com,Product Engineer,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2008-10-09,2026-04-27,HRIS_PINECREST
+P-01336,,Theresa,Jones,,theresa.jones@pinecrest.com,Buyer,,,"Indianapolis, IN",2019-08-20,2026-04-30,HRIS_PINECREST
+P-01337,,Robert,Shelton,,robert.shelton@pinecrest.com,Plant Engineer,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2025-05-21,2026-05-01,HRIS_PINECREST
+P-01338,,Lawrence,Harrington,,lawrence.harrington@pinecrest.com,Procurement Manager,Supply Chain,Robert Wolfe,"Indianapolis, IN",2008-08-19,2026-04-13,HRIS_PINECREST
+P-01339,,Richard,Diaz,,richard.diaz@pinecrest.com,Production Operator,Manufacturing Operations,,"Findlay, OH",2014-12-26,2026-04-12,HRIS_PINECREST
+P-01340,,Lisa,Shelton,,lisa.shelton@pinecrest.com,Production Supervisor,Manufacturing Operations,William Bowman,"Findlay, OH",2025-04-24,2026-04-19,HRIS_PINECREST
+P-01341,,Phillip,Berry,,phillip.berry@pinecrest.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2017-08-29,2026-04-14,HRIS_PINECREST
+P-01342,,Matthew,Wright,,matthew.wright@pinecrest.com,R&D Engineer,,Alyssa Gonzalez,"Indianapolis, IN",2010-01-26,2026-04-14,HRIS_PINECREST
+P-01343,,Kathryn,Hughes,,kathryn.hughes@pinecrest.com,Product Engineer,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2018-04-01,2026-04-01,HRIS_PINECREST
+P-01344,,David,Griffin,,david.griffin@pinecrest.com,Systems Administrator,IT,Michele Williams,"Indianapolis, IN",2026-03-07,2026-04-29,HRIS_PINECREST
+P-01345,,Thomas,Henry,,thomas.henry@pinecrest.com,Plant Engineer,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2010-03-28,2026-04-22,HRIS_PINECREST
+P-01346,,Jodi,Roach,,jodi.roach@pinecrest.com,Customer Engineering Manager,Customer Engineering,Director of Customer Engineering,"Indianapolis, IN",2016-02-14,2026-04-25,HRIS_PINECREST
+P-01347,,Michael,Bruce,,michael.bruce@pinecrest.com,Account Manager,Sales,Jordan,"Nashville, TN",2013-10-31,2026-04-08,HRIS_PINECREST
+P-01348,,Austin,Daniels,,austin.daniels@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2024-04-06,2026-04-08,HRIS_PINECREST
+P-01349,,Michelle,Ho,,michelle.ho@pinecrest.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2019-08-21,2026-04-03,HRIS_PINECREST
+P-01350,,Katie,Martinez,,katie.martinez@pinecrest.com,Production Lead,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2011-09-01,2026-04-08,HRIS_PINECREST
+P-01351,,Richard,Johnson,,richard.johnson@pinecrest.com,Production Operator,,"William Bowman, Plant Manager","Findlay, OH",2018-02-09,2026-04-20,HRIS_PINECREST
+P-01352,,Robert,Arnold,,robert.arnold@pinecrest.com,Sr. HRBP,HR,Sandra Montgomery,"Indianapolis, IN",2019-03-02,2026-04-25,HRIS_PINECREST
+P-01353,,Eric,Key,,eric.key@pinecrest.com,Production Supervisor,Manufacturing Operations,William Bowman,"Findlay, OH",2021-02-12,2026-04-18,HRIS_PINECREST
+P-01354,,Patricia,Morrow,,patricia.morrow@pinecrest.com,Sr. Quality Engineer,Quality,Carolyn Daniel,"Indianapolis, IN",2009-05-06,2026-04-03,HRIS_PINECREST
+P-01355,,Maria,Cole,,maria.cole@pinecrest.com,Production Supervisor,Manufacturing Operations,"Mark Diaz, Plant Manager","Indianapolis, IN",2020-05-29,2026-04-11,HRIS_PINECREST
+P-01356,,Shawn,Deleon,,shawn.deleon@pinecrest.com,Sr. Applications Engineer,Customer Engineering,Director of Customer Engineering,"Indianapolis, IN",2019-09-04,2026-04-04,HRIS_PINECREST
+P-01358,,Hannah,Everett,,hannah.everett@pinecrest.com,Tooling Engineer,Manufacturing Engineering,Manufacturing Engineering Leadership,"Chattanooga, TN",2024-04-30,2026-04-26,HRIS_PINECREST
+P-01359,,Danielle,Reid,,danielle.reid@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2018-01-19,2026-04-26,HRIS_PINECREST
+P-01360,,Eric,Ferguson,,eric.ferguson@pinecrest.com,R&D Engineer,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2017-03-03,2026-04-24,HRIS_PINECREST
+P-01361,,Todd,Moore,,todd.moore@pinecrest.com,Production Operator,,Manufacturing Operations Leadership,"Chattanooga, TN",2020-01-08,2026-04-12,HRIS_PINECREST
+P-01362,,Lisa,Kirby,,lisa.kirby@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2018-04-14,2026-04-05,HRIS_PINECREST
+P-01363,,Alyssa,Williams,,alyssa.williams@pinecrest.com,Account Manager,Sales,Jonathan White,"Charlotte, NC",2019-09-15,2026-04-23,HRIS_PINECREST
+P-01364,,Marilyn,Wang,,marilyn.wang@pinecrest.com,Planner,Supply Chain,Supply Chain Leadership,"Indianapolis, IN",2015-08-08,2026-04-25,HRIS_PINECREST
+P-01365,,Kathleen,Burton,,kathleen.burton@pinecrest.com,Sr. Product Engineer,R&D / Product Engineering,"Alyssa Gonzalez, VP Engineering","Indianapolis, IN",2013-04-14,2026-04-28,HRIS_PINECREST
+P-01366,,Karen,Ballard,,karen.ballard@pinecrest.com,Sr. Account Manager,Sales,"Debra Davidson, Regional Sales Manager","Louisville, KY",2020-07-01,2026-04-26,HRIS_PINECREST
+P-01367,,Benjamin,Brown,,benjamin.brown@pinecrest.com,Procurement Manager,Supply Chain,Benjamin joined Robert's supply chain team last quarter after moving over from operations. He's been ramping up on vendor relationships and procurement processes pretty quickly.,"Indianapolis, IN",2016-01-08,2026-04-10,HRIS_PINECREST
+P-01368,Mr.,Lawrence,Edwards,,lawrence.edwards@pinecrest.com,Manufacturing Engineer,Manufacturing Engineering,"Ann Williams, Engineering Manager","Birmingham, AL",2021-02-08,2026-04-06,HRIS_PINECREST
+P-01369,,Shannon,Hester,,shannon.hester@pinecrest.com,Sr. Applications Engineer,Customer Engineering,"Ryan Munoz, Director of Customer Engineering","Indianapolis, IN",2010-05-21,2026-04-13,HRIS_PINECREST
+P-01371,,David,Davis,,david.davis@pinecrest.com,HR Coordinator,HR,Sandra Montgomery,"Indianapolis, IN",2013-04-18,2026-04-30,HRIS_PINECREST
+P-01372,,Luis,Wright,,luis.wright@pinecrest.com,Plant Engineer,Manufacturing Operations,,"Birmingham, AL",2023-10-16,2026-04-04,HRIS_PINECREST
+P-01373,,Garrett,Lane-Hines,,garrett.lane-hines@pinecrest.com,Manufacturing Engineer,Manufacturing Engineering,"Derek Zuniga, Engineering Manager","Indianapolis, IN",2013-09-15,2026-04-07,HRIS_PINECREST
+P-01374,Mr.,Jonathan,Parker,Jr.,jonathan.parker@pinecrest.com,Production Operator,Manufacturing Operations,,"Findlay, OH",2025-03-31,2026-04-02,HRIS_PINECREST
+P-01375,,Tracy,Lewis,,tracy.lewis@pinecrest.com,Sr. Accountant,Finance,Kimberly Dudley,"Indianapolis, IN",2014-06-10,2026-04-14,HRIS_PINECREST
+P-01376,,Johnny,Khan,,johnny.khan@pinecrest.com,Tooling Engineer,Manufacturing Engineering,"Ann Williams, Engineering Manager","Birmingham, AL",2019-12-09,2026-04-17,HRIS_PINECREST
+P-01378,,Monica,Gallagher,,monica.gallagher@pinecrest.com,Production Operator,Manufacturing Operations,Monica Gallagher's been handling the line since Sherri Edwards took over as plant manager last spring. She's one of the core ops people Sherri's been relying on to keep output steady during the transition.,"Chattanooga, TN",2014-09-04,2026-04-14,HRIS_PINECREST
+P-01379,,Melanie,Wilson,DVM,melanie.wilson@pinecrest.com,Customer Engineering Manager,Customer Engineering,Catherine Frazier,"Indianapolis, IN",2015-03-10,2026-04-10,HRIS_PINECREST
+P-01380,,Gina,Mcmillan-Gonzalez,,gina.mcmillan-gonzalez@pinecrest.com,Sr. HRBP,HR,"Sandra Montgomery, Director of HR","Indianapolis, IN",2021-10-10,2026-04-29,HRIS_PINECREST
+P-01381,,Kathryn,Williams,,kathryn.williams@pinecrest.com,Financial Analyst,Finance,Finance Leadership,"Indianapolis, IN",2010-07-02,2026-04-23,HRIS_PINECREST
+P-01382,,John,Bryant,,john.bryant@pinecrest.com,Applications Engineer,Customer Engineering,,"Indianapolis, IN",2019-01-23,2026-04-28,HRIS_PINECREST
+P-01383,,Erin,Austin,,erin.austin@pinecrest.com,Production Supervisor,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2010-12-19,2026-04-25,HRIS_PINECREST
+P-01384,,Michelle,Evans,,michelle.evans@pinecrest.com,Production Supervisor,Manufacturing Operations,Plant Manager - Findlay,"Findlay, OH",2022-11-19,2026-04-13,HRIS_PINECREST
+P-01385,,Michael,Whitney,,michael.whitney@pinecrest.com,Customer Engineering Manager,Customer Engineering,Ryan Munoz,"Indianapolis, IN",2018-08-26,2026-04-16,HRIS_PINECREST
+P-01386,,Molly,Watts,,molly.watts@pinecrest.com,Production Operator,Manufacturing Operations,Molly transferred into manufacturing ops last spring and has been ramping up nicely under Sherri Edwards' guidance. She's picked up the production line protocols quickly and is already cross-training on multiple stations.,"Chattanooga, TN",2008-06-26,2026-04-01,HRIS_PINECREST
+P-01387,,Walter,Patton,,walter.patton@pinecrest.com,Account Manager,Sales,Zachary Riec,"Cleveland, OH",2022-03-01,2026-04-21,HRIS_PINECREST
+P-01388,,Mikayla,Silva,,mikayla.silva@pinecrest.com,Buyer,Supply Chain,,"Indianapolis, IN",2011-02-10,2026-04-20,HRIS_PINECREST
+P-01389,,Lisa,Randall,,lisa.randall@pinecrest.com,Plant Engineer,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2010-09-11,2026-04-27,HRIS_PINECREST
+P-01390,,Amanda,Vaughan,,amanda.vaughan@pinecrest.com,Staff Accountant,Finance,"Amanda's been with finance since 2019, and she's adjusted well since Kimberly Dudley took over the accounting team last spring. Her spreadsheet work on the quarterly close has been solid.","Indianapolis, IN",2010-01-02,2026-04-10,HRIS_PINECREST
+P-01391,,Erik,Hernandez,,erik.hernandez@pinecrest.com,Sr. Applications Engineer,Customer Engineering,Ryan Munoz,"Indianapolis, IN",2020-08-07,2026-04-11,HRIS_PINECREST
+P-01393,,Matthew,Fox,,matthew.fox@pinecrest.com,Production Operator,Manufacturing Operations,Plant Manager - Findlay,"Findlay, OH",2013-09-22,2026-04-22,HRIS_PINECREST
+P-01394,,Thomas,Peterson,,thomas.peterson@pinecrest.com,Production Supervisor,Manufacturing Operations,Thomas has been handling the line reconfiguration since Jennifer asked him to take it on last quarter. His weekly check-ins with Jennifer cover timeline adjustments and staffing needs for the retooling.,"Birmingham, AL",2014-06-19,2026-04-12,HRIS_PINECREST
+P-01395,,Michelle,Schneider,,michelle.schneider@pinecrest.com,Production Operator,,Chris,"Indianapolis, IN",2020-08-25,2026-04-29,HRIS_PINECREST
+P-01396,,Cheryl,Wright,,cheryl.wright@pinecrest.com,Financial Analyst,Finance,,"Indianapolis, IN",2018-03-08,2026-04-03,HRIS_PINECREST
+P-01397,,William,Evans,,william.evans@pinecrest.com,Logistics Coordinator,Supply Chain,William joined Robert Wolfe's team when he took over Supply Chain last spring. He handles inbound scheduling and carrier coordination for the Chattanooga facility.,"Chattanooga, TN",2013-04-10,2026-04-25,HRIS_PINECREST
+P-01398,,Michael,Stewart,,michael.stewart@pinecrest.com,Production Operator,Manufacturing Operations,William Bowman,"Findlay, OH",2014-05-13,2026-04-21,HRIS_PINECREST
+P-01399,,Rebecca,Hill,,rebecca.hill@pinecrest.com,IT Support Analyst,IT,Michele Williams,"Indianapolis, IN",2010-03-23,2026-04-16,HRIS_PINECREST
+P-01400,,Jamie,Baird,,jamie.baird@pinecrest.com,IT Manager,IT,"Michele Williams, CIO","Indianapolis, IN",2022-12-07,2026-04-17,HRIS_PINECREST
+P-01401,,Regina,Roberts,,regina.roberts@pinecrest.com,Paralegal,Legal,,"Indianapolis, IN",2013-04-01,2026-04-21,HRIS_PINECREST
+P-01402,,Hannah,Ramos,,hannah.ramos@pinecrest.com,Sr. Software Engineer,IT,CIO,"Indianapolis, IN",2012-09-05,2026-04-12,HRIS_PINECREST
+P-01403,,Dale,Ryan,,dale.ryan@pinecrest.com,HR Business Partner,HR,Dale joined Sandra Montgomery's team when she took over from the previous HR director last spring. Sandra's been handling all the HRBP onboarding since then.,"Indianapolis, IN",2025-01-09,2026-04-10,HRIS_PINECREST
+P-01404,,Breanna,Gilbert,,breanna.gilbert@pinecrest.com,Tooling Engineer,Manufacturing Engineering,Manufacturing Engineering Leadership,"Indianapolis, IN",2018-09-16,2026-04-22,HRIS_PINECREST
+P-01405,,Michael,Schmidt,,michael.schmidt@pinecrest.com,Sr. Account Manager,Sales,Zachary Rice,"Cleveland, OH",2019-08-22,2026-04-09,HRIS_PINECREST
+P-01406,,Jason,Love,,jason.love@pinecrest.com,HR Business Partner,,Sandra Montgomery,"Indianapolis, IN",2009-11-01,2026-04-13,HRIS_PINECREST
+P-01407,,Abigail,Pierce,,abigail.pierce@pinecrest.com,Sr. Buyer,Supply Chain,VP Supply Chain,"Indianapolis, IN",2024-12-14,2026-04-27,HRIS_PINECREST
+P-01408,,Timothy,Johns,,timothy.johns@pinecrest.com,Production Supervisor,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2016-09-17,2026-04-13,HRIS_PINECREST
+P-01409,,Victor,Morris,,victor.morris@pinecrest.com,Production Lead,Manufacturing Operations,Chris,"Findlay, OH",2019-10-14,2026-04-13,HRIS_PINECREST
+P-01410,,Ann,Andrews,,ann.andrews@pinecrest.com,Applications Engineer,Customer Engineering,Director of Customer Engineering,"Indianapolis, IN",2017-10-06,2026-04-20,HRIS_PINECREST
+P-01411,,Taylor,Gentry,,taylor.gentry@pinecrest.com,Sr. Account Manager,Sales,Mike,"Detroit, MI",2011-03-12,2026-04-06,HRIS_PINECREST
+P-01412,,Casey,Gillespie,,casey.gillespie@pinecrest.com,Production Operator,Manufacturing Operations,Casey joined Mark Diaz's production floor team back in March and has been shadowing senior operators on the injection molding line. Her first 90-day check-in with Mark is scheduled for early June.,"Indianapolis, IN",2026-03-13,2026-04-21,HRIS_PINECREST
+P-01413,,Jon,Zuniga,,jon.zuniga@pinecrest.com,Production Lead,Manufacturing Operations,Plant Manager - Birmingham,"Birmingham, AL",2025-07-22,2026-04-01,HRIS_PINECREST
+P-01414,,Sherri,Smith,,sherri.smith@pinecrest.com,Production Lead,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2018-05-13,2026-04-18,HRIS_PINECREST
+P-01415,,William,Mitchell,,william.mitchell@pinecrest.com,Counsel,Legal,Legal Leadership,"Indianapolis, IN",2026-01-18,2026-04-26,HRIS_PINECREST
+P-01416,,Kathleen,Mays,,kathleen.mays@pinecrest.com,Planner,Supply Chain,,"Indianapolis, IN",2023-07-13,2026-05-01,HRIS_PINECREST
+P-01417,,Corey,Rodriguez,,corey.rodriguez@pinecrest.com,Sr. Buyer,Supply Chain,,"Findlay, OH",2010-12-19,2026-04-21,HRIS_PINECREST
+P-01418,,David,Lopez,,david.lopez@pinecrest.com,Production Operator,Manufacturing Operations,,"Indianapolis, IN",2021-06-10,2026-04-24,HRIS_PINECREST
+P-01419,,Laura,Todd,,laura.todd@pinecrest.com,Sr. Account Manager,Sales,Jesse Mckay,"Nashville, TN",2011-03-15,2026-04-06,HRIS_PINECREST
+P-01420,,Stephanie,Wilcox,,stephanie.wilcox@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2017-05-27,2026-04-24,HRIS_PINECREST
+P-01421,,Michael,Lopez,,michael.lopez@pinecrest.com,Buyer,Supply Chain,"Robert Wolfe, VP Supply Chain","Indianapolis, IN",2010-07-26,2026-04-09,HRIS_PINECREST
+P-01422,,David,Green,,david.green@pinecrest.com,R&D Engineer,R&D / Product Engineering,R&D / Product Engineering Leadership,"Indianapolis, IN",2012-04-18,2026-04-08,HRIS_PINECREST
+P-01423,,Tiffany,Turner,,tiffany.turner@pinecrest.com,Plant Engineer,Manufacturing Operations,,"Indianapolis, IN",2021-03-11,2026-04-11,HRIS_PINECREST
+P-01424,,Matthew,Schwartz,,matthew.schwartz@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2009-02-18,2026-04-18,HRIS_PINECREST
+P-01425,,Eric,Sullivan,,eric.sullivan@pinecrest.com,Sr. Account Manager,Sales,Alexandra Le,"Detroit, MI",2017-03-03,2026-04-23,HRIS_PINECREST
+P-01426,,Michele,Collins,,michele.collins@pinecrest.com,Plant Engineer,Manufacturing Operations,"Sherri Edwards, Plant Manager","Chattanooga, TN",2010-02-21,2026-04-05,HRIS_PINECREST
+P-01427,,Elizabeth,Mendez,,elizabeth.mendez@pinecrest.com,Procurement Manager,Supply Chain,Robert Wolfe,"Indianapolis, IN",2011-12-31,2026-04-20,HRIS_PINECREST
+P-01428,,Christian,Adkins-Perry,,christian.adkins-perry@pinecrest.com,Production Lead,Manufacturing Operations,William Bowman,"Findlay, OH",2019-01-20,2026-04-27,HRIS_PINECREST
+P-01429,,Kaitlin,Medina,,kaitlin.medina@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2020-02-13,2026-04-10,HRIS_PINECREST
+P-01430,,David,Fischer,,david.fischer@pinecrest.com,Production Supervisor,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2023-12-07,2026-04-08,HRIS_PINECREST
+P-01431,,Jeremy,Padilla,,jeremy.padilla@pinecrest.com,Production Operator,Manufacturing Operations,Plant Manager - Findlay,"Findlay, OH",2009-06-04,2026-04-21,HRIS_PINECREST
+P-01432,,Amy,Kelley,,amy.kelley@pinecrest.com,Process Engineer,Manufacturing Engineering,"Sarah Parsons, Engineering Manager","Findlay, OH",2017-03-23,2026-04-03,HRIS_PINECREST
+P-01433,,Brittany,Murphy,,brittany.murphy@pinecrest.com,Quality Engineer,Quality,Alex,"Indianapolis, IN",2017-06-30,2026-04-16,HRIS_PINECREST
+P-01434,,Daniel,Aguilar,,daniel.aguilar@pinecrest.com,Account Manager,Sales,Sales Leadership,"Detroit, MI",2009-08-29,2026-04-17,HRIS_PINECREST
+P-01435,,Rhonda,Chavez,,rhonda.chavez@pinecrest.com,R&D Engineer,,Alyssa Gonzalez,"Indianapolis, IN",2017-05-13,2026-04-17,HRIS_PINECREST
+P-01436,,Anthony,Ford,,anthony.ford@pinecrest.com,Process Engineer,Manufacturing Engineering,Sarah Parsons,"Findlay, OH",2022-09-22,2026-04-20,HRIS_PINECREST
+P-01437,,Jennifer,Velasquez,,jennifer.velasquez@pinecrest.com,Production Operator,Manufacturing Operations,Plant Manager - Indianapolis,"Indianapolis, IN",2021-08-10,2026-04-07,HRIS_PINECREST
+P-01438,,Amber,Cooper,,amber.cooper@pinecrest.com,Paralegal,Legal,Bobby Hall,"Indianapolis, IN",2009-02-28,2026-04-22,HRIS_PINECREST
+P-01440,,Randy,Cannon,,randy.cannon@pinecrest.com,Account Manager,Sales,Regional Sales Manager,"Nashville, TN",2025-11-07,2026-04-14,HRIS_PINECREST
+P-01442,,Susan,Bennett,,susan.bennett@pinecrest.com,Account Manager,Sales,Debra Davidson,"Louisville, KY",2020-06-16,2026-04-26,HRIS_PINECREST
+P-01443,,Kimberly,Valdez-White,,kimberly.valdez-white@pinecrest.com,Manufacturing Engineer,Manufacturing Engineering,Sarah Parsons,"Findlay, OH",2014-05-06,2026-04-11,HRIS_PINECREST
+P-01444,,Kendra,Luna,,kendra.luna@pinecrest.com,Sr. Manufacturing Engineer,Manufacturing Engineering,Ann Williams,"Birmingham, AL",2012-01-24,2026-04-12,HRIS_PINECREST
+P-01445,,Alexander,Evans,,alexander.evans@pinecrest.com,Production Operator,,Jennifer Robinson,"Birmingham, AL",2020-04-15,2026-04-29,HRIS_PINECREST
+P-01446,,Kim,Morrow,,kim.morrow@pinecrest.com,Sr. Applications Engineer,Customer Engineering,Ryan Munoz,"Indianapolis, IN",2012-07-07,2026-04-05,HRIS_PINECREST
+P-01447,,Donald,Pineda,,donald.pineda@pinecrest.com,Plant Engineer,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2021-03-25,2026-04-23,HRIS_PINECREST
+P-01448,,Robert,Barnes,,robert.barnes@pinecrest.com,Production Supervisor,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2021-12-23,2026-04-04,HRIS_PINECREST
+P-01449,,Alexis,Harris,,alexis.harris@pinecrest.com,Quality Inspector,Quality,Carolyn Danil,"Indianapolis, IN",2009-11-03,2026-04-05,HRIS_PINECREST
+P-01450,,Jennifer,Young,,jennifer.young@pinecrest.com,Production Operator,,Jennifer Robinson,"Birmingham, AL",2011-12-19,2026-04-03,HRIS_PINECREST
+P-01452,,Connie,Turner,,connie.turner@pinecrest.com,Account Manager,Sales,"Zachary Rice, Regional Sales Manager","Cleveland, OH",2009-02-10,2026-04-08,HRIS_PINECREST
+P-01453,,Jon,Compton,,jon.compton@pinecrest.com,Production Lead,Manufacturing Operations,Jon joined the Indianapolis floor under Mark Diaz's leadership in late Q2. His one-on-ones with Mark cover shift coordination and equipment maintenance priorities.,"Indianapolis, IN",2025-03-07,2026-04-11,HRIS_PINECREST
+P-01455,,James,Webster,,james.webster@pinecrest.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2016-08-22,2026-04-08,HRIS_PINECREST
+P-01456,,Elizabeth,Zimmerman,,elizabeth.zimmerman@pinecrest.com,Counsel,Legal,"Bobby Hall, General Counsel","Indianapolis, IN",2022-09-14,2026-04-29,HRIS_PINECREST
+P-01458,,David,Harris,,david.harris@pinecrest.com,Plant Engineer,Manufacturing Operations,David joined William Bowman's team when he transferred to the Findlay plant last spring. His one-on-ones with William cover equipment maintenance schedules and production optimization targets.,"Findlay, OH",2019-10-20,2026-05-01,HRIS_PINECREST
+P-01459,,Sarah,Davis,,sarah.davis@pinecrest.com,Production Lead,Manufacturing Operations,William Bowman,"Findlay, OH",2021-03-22,2026-04-04,HRIS_PINECREST
+P-01460,,Derrick,Nunez,,derrick.nunez@pinecrest.com,Plant Engineer,,William Bowman,"Findlay, OH",2019-01-01,2026-04-15,HRIS_PINECREST
+P-01461,,Chelsea,Gill,,chelsea.gill@pinecrest.com,Staff Accountant,Finance,,"Indianapolis, IN",2021-03-20,2026-04-11,HRIS_PINECREST
+P-01462,,Karen,Booth,,karen.booth@pinecrest.com,Logistics Coordinator,Supply Chain,Pat,"Indianapolis, IN",2014-01-28,2026-05-01,HRIS_PINECREST
+P-01463,,Alexis,Giles-Wilson,,alexis.giles-wilson@pinecrest.com,Sr. Applications Engineer,Customer Engineering,Alex,"Indianapolis, IN",2025-07-22,2026-04-05,HRIS_PINECREST
+P-01464,Mrs.,Dana,Munoz,MD,dana.munoz@pinecrest.com,Production Operator,Manufacturing Operations,"Jennifer Robinson, Plant Manager","Birmingham, AL",2024-09-12,2026-04-13,HRIS_PINECREST
+P-01465,,Patricia,James,,patricia.james@pinecrest.com,Plant Engineer,Manufacturing Operations,Chris,"Findlay, OH",2017-09-26,2026-04-13,HRIS_PINECREST
+P-01466,,Dennis,Hunt,,dennis.hunt@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2017-01-27,2026-04-19,HRIS_PINECREST
+P-01467,,William,Harrison,,william.harrison@pinecrest.com,Sr. Account Manager,Sales,Alexandra Le,"Detroit, MI",2023-04-28,2026-04-07,HRIS_PINECREST
+P-01468,,Charles,Green,,charles.green@pinecrest.com,Production Operator,,Jennifer Robinson,"Birmingham, AL",2025-01-21,2026-04-25,HRIS_PINECREST
+P-01469,,Roy,Porter,,roy.porter@pinecrest.com,HR Business Partner,HR,Sandra Montgomery,"Indianapolis, IN",2019-12-11,2026-04-30,HRIS_PINECREST
+P-01470,,Katherine,Jackson,,katherine.jackson@pinecrest.com,Production Operator,,Sherri Edwards,"Chattanooga, TN",2022-07-04,2026-04-23,HRIS_PINECREST
+P-01471,,Maria,Brown,,maria.brown@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2008-08-13,2026-04-03,HRIS_PINECREST
+P-01472,,Theresa,Barnett,,theresa.barnett@pinecrest.com,Production Supervisor,Manufacturing Operations,William Bowman,"Findlay, OH",2021-12-12,2026-04-14,HRIS_PINECREST
+P-01473,,Ryan,Hall,,ryan.hall@pinecrest.com,Logistics Coordinator,Supply Chain,Robert Wolfe,"Birmingham, AL",2020-11-26,2026-04-16,HRIS_PINECREST
+P-01474,,Jonathan,Brooks,,jonathan.brooks@pinecrest.com,Materials Engineer,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2019-04-10,2026-04-11,HRIS_PINECREST
+P-01475,,Lisa,Webb,,lisa.webb@pinecrest.com,Account Manager,Sales,Jesse Mckay,"Nashville, TN",2016-11-25,2026-04-07,HRIS_PINECREST
+P-01476,,Juan,Smith-Hill,,juan.smith-hill@pinecrest.com,Tooling Engineer,Manufacturing Engineering,Sarah Parsons,"Findlay, OH",2017-08-29,2026-04-27,HRIS_PINECREST
+P-01477,,Alicia,Li,,alicia.li@pinecrest.com,Account Manager,Sales,,"Detroit, MI",2020-04-19,2026-04-20,HRIS_PINECREST
+P-01479,,Corey,Fox,,corey.fox@pinecrest.com,Production Operator,Manufacturing Operations,,"Birmingham, AL",2022-11-16,2026-04-24,HRIS_PINECREST
+P-01480,,James,Watson,,james.watson@pinecrest.com,Customer Engineering Manager,Customer Engineering,Ryan Munoz,"Indianapolis, IN",2015-05-30,2026-04-03,HRIS_PINECREST
+P-01481,,Wanda,Perez,,wanda.perez@pinecrest.com,Plant Engineer,Manufacturing Operations,Plant Manager - Birmingham,"Birmingham, AL",2020-06-25,2026-04-07,HRIS_PINECREST
+P-01482,,Martha,Garrison,,martha.garrison@pinecrest.com,Production Supervisor,Manufacturing Operations,Martha coordinated the Q3 line reconfiguration when Sherri Edwards brought her into the planning phase early. Her weekly check-ins with Sherri kept the timeline on track despite supplier delays.,"Chattanooga, TN",2021-11-10,2026-04-13,HRIS_PINECREST
+P-01483,,Christopher,Porter,,christopher.porter@pinecrest.com,Sr. Applications Engineer,Customer Engineering,Ryan Munoz,"Indianapolis, IN",2015-12-02,2026-04-04,HRIS_PINECREST
+P-01484,,Kylie,Hodge,,kylie.hodge@pinecrest.com,Plant Engineer,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2009-09-27,2026-04-22,HRIS_PINECREST
+P-01485,,Amanda,Lewis,,amanda.lewis@pinecrest.com,Sr. Manufacturing Engineer,Manufacturing Engineering,Pat,"Birmingham, AL",2023-11-03,2026-04-27,HRIS_PINECREST
+P-01486,,Karen,Williams,,karen.williams@pinecrest.com,Sr. Account Manager,Sales,Jonathan White,"Charlotte, NC",2009-05-10,2026-04-17,HRIS_PINECREST
+P-01487,,Stephanie,Elliott,,stephanie.elliott@pinecrest.com,Production Operator,Manufacturing Operations,,"Indianapolis, IN",2008-08-07,2026-04-15,HRIS_PINECREST
+P-01488,,Emily,Ali,,emily.ali@pinecrest.com,Sr. Accountant,Finance,Kimberly Dudley,"Indianapolis, IN",2018-09-17,2026-04-15,HRIS_PINECREST
+P-01489,,Michelle,Sanders,,michelle.sanders@pinecrest.com,Production Operator,Manufacturing Operations,,"Findlay, OH",2009-05-27,2026-04-29,HRIS_PINECREST
+P-01490,,David,Davenport,,david.davenport@pinecrest.com,Applications Engineer,Customer Engineering,,"Indianapolis, IN",2015-02-06,2026-04-19,HRIS_PINECREST
+P-01491,,Evelyn,Campos,,evelyn.campos@pinecrest.com,Account Manager,Sales,Zachary Rice,"Cleveland, OH",2010-07-21,2026-04-20,HRIS_PINECREST
+P-01493,,Ryan,Peterson,,ryan.peterson@pinecrest.com,Production Lead,Manufacturing Operations,Plant Manager - Findlay,"Findlay, OH",2022-01-12,2026-05-01,HRIS_PINECREST
+P-01494,,Jennifer,Ayala,,jennifer.ayala@pinecrest.com,Plant Engineer,Manufacturing Operations,Jennifer joined William's operations team last spring after spending three years in quality assurance. She's settled in well and picked up the plant engineering role quickly.,"Findlay, OH",2008-07-16,2026-04-10,HRIS_PINECREST
+P-01495,,Willie,Henry,,willie.henry@pinecrest.com,Plant Engineer,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2014-06-29,2026-04-24,HRIS_PINECREST
+P-01496,,Jessica,Frazier,,jessica.frazier@pinecrest.com,Production Supervisor,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2020-01-21,2026-04-04,HRIS_PINECREST
+P-01497,,Luke,Yates,,luke.yates@pinecrest.com,Plant Engineer,,Luke's weekly check-ins with Jennifer cover equipment maintenance schedules and production bottlenecks. She's been pushing him to streamline the preventive maintenance protocol before Q3.,"Birmingham, AL",2021-01-04,2026-04-01,HRIS_PINECREST
+P-01498,,Christian,Dawson,,christian.dawson@pinecrest.com,Production Supervisor,,Sherri Edwards,"Chattanooga, TN",2019-07-26,2026-04-06,HRIS_PINECREST
+P-01499,,Emily,Rodriguez,,emily.rodriguez@pinecrest.com,Plant Engineer,,Jennifer Robinson,"Birmingham, AL",2008-02-04,2026-04-12,HRIS_PINECREST
+P-01500,,Ian,Nelson,,ian.nelson@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2010-06-02,2026-04-10,HRIS_PINECREST
+P-01501,,Jerry,Peters,,jerry.peters@pinecrest.com,Production Operator,,"William Bowman, Plant Manager","Findlay, OH",2015-06-12,2026-04-26,HRIS_PINECREST
+P-01502,,Hector,Davis,,hector.davis@pinecrest.com,Production Lead,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2018-11-29,2026-04-07,HRIS_PINECREST
+P-01503,,James,Carter,,james.carter@pinecrest.com,Principal Engineer,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2015-01-28,2026-04-15,HRIS_PINECREST
+P-01504,,Steven,Stein,,steven.stein@pinecrest.com,Production Operator,Manufacturing Operations,Manufacturing Operations Leadership,"Birmingham, AL",2025-11-06,2026-04-27,HRIS_PINECREST
+P-01505,,Carolyn,James,,carolyn.james@pinecrest.com,Production Supervisor,Manufacturing Operations,William Bowman,"Findlay, OH",2010-07-14,2026-04-17,HRIS_PINECREST
+P-01509,,Eric,Rush,,eric.rush@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2014-01-23,2026-04-01,HRIS_PINECREST
+P-01510,,Regina,Rivera,,regina.rivera@pinecrest.com,Logistics Coordinator,Supply Chain,Robert Wolfe,"Indianapolis, IN",2014-02-09,2026-04-13,HRIS_PINECREST
+P-01511,,Shannon,Mccann,,shannon.mccann@pinecrest.com,Sr. Account Manager,Sales,Jesse Mckay,"Nashville, TN",2010-06-26,2026-04-10,HRIS_PINECREST
+P-01512,,Travis,Harris,,travis.harris@pinecrest.com,Production Operator,Manufacturing Operations,William Bowman,"Findlay, OH",2013-09-25,2026-04-04,HRIS_PINECREST
+P-01513,,Tracy,Carter,,tracy.carter@pinecrest.com,Account Manager,Sales,Jesse Mckay,"Nashville, TN",2020-09-05,2026-04-01,HRIS_PINECREST
+P-01514,,Brian,Elliott,,brian.elliott@pinecrest.com,Production Supervisor,Manufacturing Operations,William Bowman,"Findlay, OH",2018-10-22,2026-04-08,HRIS_PINECREST
+P-01515,,Michael,Gonzales,,michael.gonzales@pinecrest.com,Buyer,Supply Chain,Robert Wolfe,"Indianapolis, IN",2013-04-25,2026-04-16,HRIS_PINECREST
+P-01516,,Sabrina,Flynn,,sabrina.flynn@pinecrest.com,Planner,Supply Chain,"Robert Wolfe, VP Supply Chain","Indianapolis, IN",2015-06-19,2026-04-01,HRIS_PINECREST
+P-01517,Mr.,David,Hopkins,DDS,david.hopkins@pinecrest.com,Production Operator,Manufacturing Operations,,"Findlay, OH",2022-05-26,2026-04-20,HRIS_PINECREST
+P-01518,,William,Mendoza,,william.mendoza@pinecrest.com,Production Lead,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2015-04-25,2026-04-30,HRIS_PINECREST
+P-01519,,Tami,Holt,,tami.holt@pinecrest.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2017-12-02,2026-04-24,HRIS_PINECREST
+P-01521,,Angela,Mack,,angela.mack@pinecrest.com,Principal Engineer,,Alyssa Gonzalez,"Indianapolis, IN",2019-12-31,2026-04-16,HRIS_PINECREST
+P-01522,,Matthew,Williams,,matthew.williams@pinecrest.com,HR Manager,HR,Director of HR,"Indianapolis, IN",2025-12-12,2026-04-24,HRIS_PINECREST
+P-01523,,Jennifer,Goodwin,,jennifer.goodwin@pinecrest.com,Production Lead,Manufacturing Operations,William Bowman,"Findlay, OH",2025-08-15,2026-04-29,HRIS_PINECREST
+P-01524,,Adam,Green,,adam.green@pinecrest.com,Production Operator,Manufacturing Operations,Plant Manager - Birmingham,"Birmingham, AL",2017-04-26,2026-04-23,HRIS_PINECREST
+P-01526,,Raymond,Chapman,,raymond.chapman@pinecrest.com,Logistics Coordinator,Supply Chain,Robert Wolfe,"Indianapolis, IN",2017-02-17,2026-04-24,HRIS_PINECREST
+P-01527,,Alexander,Garcia,,alexander.garcia@pinecrest.com,IT Support Analyst,IT,Michele Williams,"Indianapolis, IN",2015-08-04,2026-04-30,HRIS_PINECREST
+P-01528,,Jesse,Clark-Alvarez,,jesse.clark-alvarez@pinecrest.com,Production Operator,Manufacturing Operations,William Bowman,"Findlay, OH",2016-10-23,2026-04-25,HRIS_PINECREST
+P-01530,,Ashley,Sweeney,,ashley.sweeney@pinecrest.com,Sr. Account Manager,Sales,Jesse Mckay,"Nashville, TN",2019-10-28,2026-04-02,HRIS_PINECREST
+P-01531,,Carly,Riggs,,carly.riggs@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2012-06-13,2026-04-06,HRIS_PINECREST
+P-01532,,Christopher,Castro,,christopher.castro@pinecrest.com,Production Operator,,Sherri Edwards,"Chattanooga, TN",2025-06-28,2026-04-20,HRIS_PINECREST
+P-01533,,Jared,Lopez,,jared.lopez@pinecrest.com,Process Engineer,,Sarah Parsons,"Findlay, OH",2019-09-08,2026-04-19,HRIS_PINECREST
+P-01535,,Jasmine,Bush,,jasmine.bush@pinecrest.com,Production Lead,Manufacturing Operations,Plant Manager - Indianapolis,"Indianapolis, IN",2011-10-03,2026-04-02,HRIS_PINECREST
+P-01536,,Chelsea,Nguyen,,chelsea.nguyen@pinecrest.com,Applications Engineer,Customer Engineering,Ryan Munoz,"Indianapolis, IN",2016-05-07,2026-04-03,HRIS_PINECREST
+P-01538,,Lisa,Matthews,,lisa.matthews@pinecrest.com,Production Operator,Manufacturing Operations,,"Birmingham, AL",2014-05-07,2026-04-30,HRIS_PINECREST
+P-01540,,Lucas,Miller,,lucas.miller@pinecrest.com,Production Operator,Manufacturing Operations,Plant Manager - Indianapolis,"Indianapolis, IN",2010-06-11,2026-04-21,HRIS_PINECREST
+P-01541,,Eric,White,,eric.white@pinecrest.com,HR Manager,,Sandra Montgomery,"Indianapolis, IN",2020-08-26,2026-04-28,HRIS_PINECREST
+P-01542,,Jennifer,Taylor,,jennifer.taylor@pinecrest.com,Tooling Engineer,,Chris,"Chattanooga, TN",2015-01-01,2026-04-09,HRIS_PINECREST
+P-01543,,Mark,Steele,,mark.steele@pinecrest.com,Staff Accountant,Finance,Kimberly Dudley,"Indianapolis, IN",2019-10-10,2026-04-01,HRIS_PINECREST
+P-01544,Ms.,Katherine,Taylor,MD,katherine.taylor@pinecrest.com,Production Operator,,William Bowman,"Findlay, OH",2016-03-24,2026-04-15,HRIS_PINECREST
+P-01545,,Ian,Smith,,ian.smith@pinecrest.com,Account Manager,Sales,,"Nashville, TN",2010-06-29,2026-04-11,HRIS_PINECREST
+P-01546,,Jennifer,Larsen,,jennifer.larsen@pinecrest.com,Sr. HRBP,,Jennifer's onboarding wrapped up last month; she's settled in nicely under Sandra Montgomery's guidance. Her one-on-ones with Sandra cover recruiting strategy and employee relations initiatives across the facility.,"Indianapolis, IN",2016-12-01,2026-04-23,HRIS_PINECREST
+P-01547,,Andre,Juarez,,andre.juarez@pinecrest.com,Buyer,,Robert Wolfe,"Indianapolis, IN",2013-04-30,2026-04-05,HRIS_PINECREST
+P-01548,,Joshua,Jackson,,joshua.jackson@pinecrest.com,Production Operator,Manufacturing Operations,Chris,"Findlay, OH",2016-05-06,2026-04-08,HRIS_PINECREST
+P-01549,,Pamela,Dunn,,pamela.dunn@pinecrest.com,Materials Engineer,R&D / Product Engineering,,"Indianapolis, IN",2010-01-24,2026-04-23,HRIS_PINECREST
+P-01550,,Reginald,Morrow-Carson,,reginald.morrow-carson@pinecrest.com,Product Engineer,R&D / Product Engineering,,"Indianapolis, IN",2014-09-11,2026-04-13,HRIS_PINECREST
+P-01551,,Nathan,Payne,,nathan.payne@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2026-01-22,2026-04-14,HRIS_PINECREST
+P-01552,,Ronald,Potter,,ronald.potter@pinecrest.com,Account Manager,Sales,Regional Sales Manager,"Louisville, KY",2013-06-07,2026-04-13,HRIS_PINECREST
+P-01553,Mrs.,Hannah,Montoya,MD,hannah.montoya@pinecrest.com,Sr. Account Manager,Sales,Debra Davidson,"Louisville, KY",2026-02-19,2026-04-26,HRIS_PINECREST
+P-01554,,Cynthia,Cochran,,cynthia.cochran@pinecrest.com,Account Manager,Sales,Zachary Rice,"Cleveland, OH",2018-09-23,2026-04-19,HRIS_PINECREST
+P-01555,,Michael,Chen,,michael.chen@pinecrest.com,Production Supervisor,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2011-01-11,2026-04-11,HRIS_PINECREST
+P-01556,,Daniel,Clark,,daniel.clark@pinecrest.com,Production Supervisor,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2009-01-30,2026-04-19,HRIS_PINECREST
+P-01557,,Douglas,Ryan,,douglas.ryan@pinecrest.com,Sr. Account Manager,Sales,"Jonathan White, Regional Sales Manager","Charlotte, NC",2013-11-27,2026-04-20,HRIS_PINECREST
+P-01558,,Donna,Adams,,donna.adams@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2023-08-28,2026-04-13,HRIS_PINECREST
+P-01559,Miss,Anna,Estes,,anna.estes@pinecrest.com,Quality Technician,Quality,"Rebecca Henderson, Quality Manager","Birmingham, AL",2022-05-03,2026-04-11,HRIS_PINECREST
+P-01560,,Wendy,Camacho,,wendy.camacho@pinecrest.com,Procurement Manager,Supply Chain,Robert Wolfe,"Indianapolis, IN",2010-04-25,2026-04-03,HRIS_PINECREST
+P-01561,,Danielle,Dawson,,danielle.dawson@pinecrest.com,Account Manager,Sales,Jesse Mckay,"Nashville, TN",2023-02-12,2026-04-05,HRIS_PINECREST
+P-01562,,Megan,Burns,,megan.burns@pinecrest.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2018-07-15,2026-04-29,HRIS_PINECREST
+P-01564,,Anna,Robertson,,anna.robertson@pinecrest.com,Buyer,,VP Supply Chain,"Indianapolis, IN",2013-01-28,2026-04-23,HRIS_PINECREST
+P-01565,,Jackie,Clements,,jackie.clements@pinecrest.com,Logistics Coordinator,Supply Chain,Robert Wolfe,"Indianapolis, IN",2013-12-21,2026-04-19,HRIS_PINECREST
+P-01566,,Raymond,Oconnor,,raymond.oconnor@pinecrest.com,Sr. Manufacturing Engineer,Manufacturing Engineering,"Derek Zuniga, Engineering Manager","Indianapolis, IN",2021-05-03,2026-04-02,HRIS_PINECREST
+P-01567,,Matthew,Howard,,matthew.howard@pinecrest.com,Tooling Engineer,Manufacturing Engineering,Engineering Manager - Chattanooga,"Chattanooga, TN",2009-02-26,2026-04-24,HRIS_PINECREST
+P-01568,,Claudia,Jordan,,claudia.jordan@pinecrest.com,HR Business Partner,HR,Sandra Montgomery,"Indianapolis, IN",2011-11-12,2026-04-15,HRIS_PINECREST
+P-01569,,Ronald,Morgan,,ronald.morgan@pinecrest.com,Sr. Accountant,Finance,Kimberly Dudley,"Indianapolis, IN",2018-07-18,2026-04-19,HRIS_PINECREST
+P-01570,,Karina,Cooper-Williams,,karina.cooper-williams@pinecrest.com,Materials Engineer,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2020-06-15,2026-04-20,HRIS_PINECREST
+P-01571,,Richard,Stevens,,richard.stevens@pinecrest.com,Applications Engineer,Customer Engineering,,"Indianapolis, IN",2010-04-08,2026-04-05,HRIS_PINECREST
+P-01572,,Jessica,Smith,,jessica.smith@pinecrest.com,Planner,,VP Supply Chain,"Indianapolis, IN",2025-06-25,2026-04-04,HRIS_PINECREST
+P-01573,,Michael,Anderson,,michael.anderson@pinecrest.com,Sr. Quality Engineer,Quality,Ethan Adams,"Findlay, OH",2019-11-11,2026-04-20,HRIS_PINECREST
+P-01575,,Jacob,Mckee,,jacob.mckee@pinecrest.com,Production Operator,Manufacturing Operations,Jacob's been handling the line consistently since before Mark Diaz took over as plant manager last fall. Mark's already impressed with his attention to detail on the Indianapolis production floor.,"Indianapolis, IN",2011-01-08,2026-04-06,HRIS_PINECREST
+P-01576,,Eric,Lyons,,eric.lyons@pinecrest.com,Sr. Quality Engineer,Quality,Justin Baker,"Chattanooga, TN",2012-04-09,2026-04-16,HRIS_PINECREST
+P-01577,,Darrell,Frazier,,darrell.frazier@pinecrest.com,Production Lead,,,"Indianapolis, IN",2008-03-02,2026-04-12,HRIS_PINECREST
+P-01578,,Ruth,Mcneil,,ruth.mcneil@pinecrest.com,Planner,,VP Supply Chain,"Chattanooga, TN",2015-09-15,2026-05-01,HRIS_PINECREST
+P-01579,,Benjamin,Reyes,,benjamin.reyes@pinecrest.com,Buyer,,,"Indianapolis, IN",2021-05-02,2026-04-15,HRIS_PINECREST
+P-01580,,Erik,Ibarra,,erik.ibarra@pinecrest.com,R&D Engineer,,Alyssa Gonzalez,"Indianapolis, IN",2010-07-02,2026-04-03,HRIS_PINECREST
+P-01581,,Nicole,Anderson,,nicole.anderson@pinecrest.com,Production Operator,Manufacturing Operations,,"Indianapolis, IN",2026-02-12,2026-04-27,HRIS_PINECREST
+P-01583,,Michael,Heath,,michael.heath@pinecrest.com,Account Manager,Sales,Alexandra Le,"Detroit, MI",2009-07-31,2026-04-24,HRIS_PINECREST
+P-01584,,Paul,Lawrence,,paul.lawrence@pinecrest.com,HR Business Partner,HR,Snadra Montgomery,"Indianapolis, IN",2015-01-03,2026-04-29,HRIS_PINECREST
+P-01585,,Emily,Taylor,,emily.taylor@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2013-01-19,2026-04-15,HRIS_PINECREST
+P-01586,,Juan,Greene,,juan.greene@pinecrest.com,Plant Engineer,Manufacturing Operations,Juan Greene's been handling equipment maintenance schedules since Mark Diaz took over the plant manager role last spring. They've been collaborating on the new preventive maintenance rollout across the Indianapolis facility.,"Indianapolis, IN",2019-02-01,2026-04-11,HRIS_PINECREST
+P-01587,,Joseph,Hicks,,joseph.hicks@pinecrest.com,Production Lead,Manufacturing Operations,Mike,"Birmingham, AL",2021-08-24,2026-04-25,HRIS_PINECREST
+P-01588,,Anthony,Hurst,,anthony.hurst@pinecrest.com,Production Lead,Manufacturing Operations,William Bowman,"Findlay, OH",2025-06-02,2026-04-27,HRIS_PINECREST
+P-01589,,Brian,Porter,MD,brian.porter@pinecrest.com,Production Supervisor,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2017-08-22,2026-04-26,HRIS_PINECREST
+P-01590,,Victoria,Peck,,victoria.peck@pinecrest.com,Production Supervisor,,Jennifer Robinson,"Birmingham, AL",2010-05-29,2026-04-26,HRIS_PINECREST
+P-01591,,Laura,Diaz,,laura.diaz@pinecrest.com,Controller,Finance,Kimberly Dudley,"Indianapolis, IN",2020-06-17,2026-04-20,HRIS_PINECREST
+P-01593,,Katie,Fuller,,katie.fuller@pinecrest.com,Account Manager,Sales,Zachary Rice,"Cleveland, OH",2017-02-21,2026-04-05,HRIS_PINECREST
+P-01594,,Michael,Miller,,michael.miller@pinecrest.com,Account Manager,Sales,Regional Sales Manager,"Detroit, MI",2017-10-16,2026-04-28,HRIS_PINECREST
+P-01595,,Diamond,Collins,,diamond.collins@pinecrest.com,Production Operator,,Mark Diaz,"Indianapolis, IN",2017-04-30,2026-04-10,HRIS_PINECREST
+P-01596,,Robert,Herrera,,robert.herrera@pinecrest.com,Counsel,Legal,Bobbi Hall,"Indianapolis, IN",2015-02-17,2026-04-24,HRIS_PINECREST
+P-01597,,Sandra,Becker,,sandra.becker@pinecrest.com,Plant Engineer,Manufacturing Operations,,"Findlay, OH",2009-03-16,2026-04-18,HRIS_PINECREST
+P-01598,,Monica,Mathis,,monica.mathis@pinecrest.com,Quality Technician,,,"Chattanooga, TN",2009-01-20,2026-04-06,HRIS_PINECREST
+P-01599,,Jeffrey,Chavez,,jeffrey.chavez@pinecrest.com,Sr. Counsel,Legal,,"Indianapolis, IN",2019-02-09,2026-04-21,HRIS_PINECREST
+P-01600,,Patrick,Yang,,patrick.yang@pinecrest.com,Production Supervisor,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2010-03-07,2026-04-08,HRIS_PINECREST
+P-01601,,Meredith,Martin,,meredith.martin@pinecrest.com,Production Supervisor,Manufacturing Operations,"Mark Diaz, Plant Manager","Indianapolis, IN",2025-05-22,2026-04-28,HRIS_PINECREST
+P-01602,,Richard,Adams,,richard.adams@pinecrest.com,Account Manager,Sales,Alexandra Le,"Detroit, MI",2024-03-04,2026-04-10,HRIS_PINECREST
+P-01603,,Alyssa,Roman,,alyssa.roman@pinecrest.com,Sr. Software Engineer,IT,,"Indianapolis, IN",2012-12-17,2026-04-16,HRIS_PINECREST
+P-01605,,Ian,Porter,,ian.porter@pinecrest.com,Production Supervisor,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2018-05-06,2026-04-25,HRIS_PINECREST
+P-01606,,David,Garcia,,david.garcia@pinecrest.com,Sr. Account Manager,Sales,Alexandra Le,"Detroit, MI",2018-06-22,2026-04-13,HRIS_PINECREST
+P-01607,,Dana,Ruiz-Hernandez,,dana.ruiz-hernandez@pinecrest.com,Sr. Counsel,Legal,Bobby Hall,"Indianapolis, IN",2014-12-27,2026-04-11,HRIS_PINECREST
+P-01608,,Shannon,Tran,,shannon.tran@pinecrest.com,Engineering Manager,R&D / Product Engineering,"Alyssa Gonzalez, VP Engineering","Indianapolis, IN",2024-09-04,2026-04-05,HRIS_PINECREST
+P-01610,,Denise,Miller,,denise.miller@pinecrest.com,HR Coordinator,HR,Sandra Montgomery,"Indianapolis, IN",2014-10-20,2026-05-01,HRIS_PINECREST
+P-01611,,Stephanie,White-Jarvis,,stephanie.white-jarvis@pinecrest.com,Customer Engineering Manager,Customer Engineering,Director of Customer Engineering,"Indianapolis, IN",2022-09-04,2026-04-24,HRIS_PINECREST
+P-01612,,Andrea,Marshall,,andrea.marshall@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2013-02-24,2026-04-30,HRIS_PINECREST
+P-01613,,Erin,Tran,,erin.tran@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2008-02-23,2026-04-27,HRIS_PINECREST
+P-01614,,Justin,Torres,,justin.torres@pinecrest.com,Production Lead,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2019-05-13,2026-04-13,HRIS_PINECREST
+P-01615,,Kevin,Snyder-Gonzalez,,kevin.snyder-gonzalez@pinecrest.com,Production Operator,Manufacturing Operations,"William Bowman, Plant Manager","Findlay, OH",2022-02-05,2026-04-13,HRIS_PINECREST
+P-01616,,David,Reed,,david.reed@pinecrest.com,Production Operator,,Mark Diaz,"Indianapolis, IN",2023-04-27,2026-04-27,HRIS_PINECREST
+P-01617,,Tiffany,Smith-Sweeney,,tiffany.smith-sweeney@pinecrest.com,Sr. Counsel,Legal,Bobby Hall,"Indianapolis, IN",2019-12-29,2026-04-11,HRIS_PINECREST
+P-01618,,Ashley,Moreno,,ashley.moreno@pinecrest.com,HR Manager,HR,Director of HR,"Indianapolis, IN",2012-05-06,2026-04-15,HRIS_PINECREST
+P-01619,,Anthony,Shea,DDS,anthony.shea@pinecrest.com,Sr. Buyer,Supply Chain,,"Findlay, OH",2009-09-12,2026-04-30,HRIS_PINECREST
+P-01620,,William,Miller-Anderson,,william.miller-anderson@pinecrest.com,Planner,Supply Chain,Robert Wolef,"Indianapolis, IN",2009-09-29,2026-04-13,HRIS_PINECREST
+P-01621,,Angela,Bradley,,angela.bradley@pinecrest.com,Production Operator,Manufacturing Operations,Pat,"Birmingham, AL",2015-12-09,2026-04-27,HRIS_PINECREST
+P-01622,,Cynthia,Green,,cynthia.green@pinecrest.com,Sr. Product Engineer,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2013-09-30,2026-04-30,HRIS_PINECREST
+P-01623,,Mercedes,Moss,,mercedes.moss@pinecrest.com,Plant Engineer,,Jennifer Robinson,"Birmingham, AL",2013-10-20,2026-04-26,HRIS_PINECREST
+P-01624,,Benjamin,Harris,,benjamin.harris@pinecrest.com,Applications Engineer,Customer Engineering,Customer Engineering Leadership,"Indianapolis, IN",2022-03-26,2026-04-23,HRIS_PINECREST
+P-01625,,Brittney,Martin,,brittney.martin@pinecrest.com,Production Operator,Manufacturing Operations,William Bowman,"Findlay, OH",2016-07-03,2026-04-02,HRIS_PINECREST
+P-01626,,Joshua,Oconnell,,joshua.oconnell@pinecrest.com,Procurement Manager,Supply Chain,,"Indianapolis, IN",2011-10-15,2026-04-26,HRIS_PINECREST
+P-01627,,Derek,Wilson,,derek.wilson@pinecrest.com,Account Manager,Sales,Zachary Rice,"Cleveland, OH",2010-11-16,2026-04-15,HRIS_PINECREST
+P-01628,,Samantha,Terry,,samantha.terry@pinecrest.com,Sr. Account Manager,Sales,Jesse Mckay,"Nashville, TN",2008-09-25,2026-04-01,HRIS_PINECREST
+P-01629,,Erin,Davis,,erin.davis@pinecrest.com,Production Lead,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2012-07-12,2026-04-19,HRIS_PINECREST
+P-01630,,Jose,Byrd,,jose.byrd@pinecrest.com,Applications Engineer,,Ryan Munzo,"Indianapolis, IN",2012-09-30,2026-04-12,HRIS_PINECREST
+P-01631,,Amanda,Sullivan,MD,amanda.sullivan@pinecrest.com,Production Supervisor,Manufacturing Operations,Jordan,"Indianapolis, IN",2021-08-25,2026-04-13,HRIS_PINECREST
+P-01632,,Joel,Lara,,joel.lara@pinecrest.com,Product Engineer,R&D / Product Engineering,Pat,"Indianapolis, IN",2010-07-20,2026-04-11,HRIS_PINECREST
+P-01634,,Deanna,Hess,,deanna.hess@pinecrest.com,Sr. Applications Engineer,,Ryan Munoz,"Indianapolis, IN",2008-05-25,2026-04-08,HRIS_PINECREST
+P-01635,,Steven,Ramos,,steven.ramos@pinecrest.com,Staff Accountant,Finance,Kimberly Dudley,"Indianapolis, IN",2010-05-08,2026-04-08,HRIS_PINECREST
+P-01636,,Sandra,Rivera-Murray,,sandra.rivera-murray@pinecrest.com,Sr. Quality Engineer,Quality,Justin Baer,"Chattanooga, TN",2008-10-11,2026-04-10,HRIS_PINECREST
+P-01637,,Kenneth,Underwood,,kenneth.underwood@pinecrest.com,Sr. Account Manager,Sales,"Jonathan White, Regional Sales Manager","Charlotte, NC",2015-03-17,2026-04-05,HRIS_PINECREST
+P-01638,,Michael,Thompson,,michael.thompson@pinecrest.com,Production Supervisor,Manufacturing Operations,William Bowman,"Findlay, OH",2011-12-02,2026-04-22,HRIS_PINECREST
+P-01640,,Danielle,Phillips,,danielle.phillips@pinecrest.com,Logistics Coordinator,Supply Chain,Robert Wolfe,"Indianapolis, IN",2015-07-08,2026-04-29,HRIS_PINECREST
+P-01641,,Amy,Ramirez,,amy.ramirez@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2010-07-03,2026-04-25,HRIS_PINECREST
+P-01642,,Stephen,Fox,,stephen.fox@pinecrest.com,Applications Engineer,Customer Engineering,Ryan Munoz,"Indianapolis, IN",2019-07-05,2026-04-17,HRIS_PINECREST
+P-01643,,Rebecca,Mayo,,rebecca.mayo@pinecrest.com,Engineering Manager,R&D / Product Engineering,,"Indianapolis, IN",2022-04-08,2026-04-12,HRIS_PINECREST
+P-01644,,Jasmine,White,,jasmine.white@pinecrest.com,Buyer,Supply Chain,VP Supply Chain,"Indianapolis, IN",2013-10-26,2026-04-04,HRIS_PINECREST
+P-01647,,Matthew,Adams,,matthew.adams@pinecrest.com,Production Supervisor,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2022-11-23,2026-04-24,HRIS_PINECREST
+P-01648,,Amy,Davies,,amy.davies@pinecrest.com,Plant Engineer,Manufacturing Operations,Amy's been handling most of the preventive maintenance scheduling since William Bowman took over the plant manager role last spring. She's been invaluable in getting him up to speed on the Findlay facility's equipment.,"Findlay, OH",2012-01-02,2026-04-05,HRIS_PINECREST
+P-01649,,Rebecca,Kelly-Bruce,,rebecca.kelly-bruce@pinecrest.com,Procurement Manager,Supply Chain,Robert Wolfe,"Indianapolis, IN",2023-04-25,2026-04-18,HRIS_PINECREST
+P-01650,,Michael,Meza,,michael.meza@pinecrest.com,Production Lead,Manufacturing Operations,William Bomwan,"Findlay, OH",2018-04-14,2026-04-27,HRIS_PINECREST
+P-01651,,Eric,Henry,Jr.,eric.henry@pinecrest.com,Sr. Manufacturing Engineer,,Thomas Elils,"Chattanooga, TN",2012-03-30,2026-04-13,HRIS_PINECREST
+P-01652,,Joseph,Smith,,joseph.smith@pinecrest.com,Buyer,Supply Chain,,"Indianapolis, IN",2024-09-30,2026-04-05,HRIS_PINECREST
+P-01653,,Carlos,Love,,carlos.love@pinecrest.com,Quality Technician,Quality,Ethan Adams,"Findlay, OH",2024-10-06,2026-04-07,HRIS_PINECREST
+P-01654,,Erica,Johnson,,erica.johnson@pinecrest.com,Quality Inspector,,Carolyn Daniel,"Indianapolis, IN",2018-09-14,2026-04-26,HRIS_PINECREST
+P-01655,,Jacqueline,Mcmahon,,jacqueline.mcmahon@pinecrest.com,Account Manager,Sales,Debra Davidson,"Louisville, KY",2015-03-21,2026-04-10,HRIS_PINECREST
+P-01656,,Eric,Taylor,,eric.taylor@pinecrest.com,Sr. Buyer,Supply Chain,Robert Wolfe,"Indianapolis, IN",2010-11-15,2026-04-15,HRIS_PINECREST
+P-01657,,Rebecca,Yu,,rebecca.yu@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2019-11-05,2026-04-23,HRIS_PINECREST
+P-01658,,Wayne,Steele,,wayne.steele@pinecrest.com,Sr. Applications Engineer,,Customer Engineering Leadership,"Indianapolis, IN",2024-12-12,2026-04-26,HRIS_PINECREST
+P-01659,,Courtney,Chapman,,courtney.chapman@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2011-03-14,2026-04-08,HRIS_PINECREST
+P-01660,,Michael,Anderson,,michael.anderson@pinecrest.com,Logistics Coordinator,Supply Chain,Robert Wolfe,"Indianapolis, IN",2021-04-19,2026-04-10,HRIS_PINECREST
+P-01661,,Tiffany,Myers,,tiffany.myers@pinecrest.com,R&D Engineer,R&D / Product Engineering,VP Engineering,"Indianapolis, IN",2026-02-21,2026-04-21,HRIS_PINECREST
+P-01662,,Amanda,Guzman,,amanda.guzman@pinecrest.com,Production Supervisor,Manufacturing Operations,Manufacturing Operations Leadership,"Indianapolis, IN",2024-10-21,2026-04-02,HRIS_PINECREST
+P-01663,,Connie,Cunningham,,connie.cunningham@pinecrest.com,Plant Engineer,Manufacturing Operations,"William Bowman, Plant Manager","Findlay, OH",2025-02-03,2026-04-17,HRIS_PINECREST
+P-01664,,Patrick,Young,,patrick.young@pinecrest.com,Counsel,Legal,"Bobby Hall, General Counsel","Indianapolis, IN",2025-12-04,2026-04-12,HRIS_PINECREST
+P-01665,,Stephen,Davis,,stephen.davis@pinecrest.com,Sr. Manufacturing Engineer,,,"Findlay, OH",2020-12-08,2026-04-13,HRIS_PINECREST
+P-01666,,Stacie,Griffin,,stacie.griffin@pinecrest.com,Quality Engineer,Quality,,"Birmingham, AL",2012-11-02,2026-04-29,HRIS_PINECREST
+P-01667,,Barry,Scott,,barry.scott@pinecrest.com,Procurement Manager,Supply Chain,"Robert Wolfe, VP Supply Chain","Indianapolis, IN",2009-12-21,2026-04-24,HRIS_PINECREST
+P-01668,,James,Oconnor,,james.oconnor@pinecrest.com,Plant Engineer,Manufacturing Operations,William Bowman,"Findlay, OH",2025-09-07,2026-04-19,HRIS_PINECREST
+P-01669,,Katherine,Gray,,katherine.gray@pinecrest.com,Applications Engineer,Customer Engineering,,"Indianapolis, IN",2017-12-18,2026-04-19,HRIS_PINECREST
+P-01670,,John,Shields,,john.shields@pinecrest.com,Sr. Buyer,Supply Chain,Robert Wolfe,"Indianapolis, IN",2019-11-17,2026-04-27,HRIS_PINECREST
+P-01671,,Carla,Jones,,carla.jones@pinecrest.com,Production Lead,Manufacturing Operations,Sherri Ewdards,"Chattanooga, TN",2023-06-08,2026-04-28,HRIS_PINECREST
+P-01672,,Fernando,Lynn,,fernando.lynn@pinecrest.com,Procurement Manager,Supply Chain,"Robert Wolfe, VP Supply Chain","Indianapolis, IN",2009-05-09,2026-05-01,HRIS_PINECREST
+P-01673,,James,Dennis,,james.dennis@pinecrest.com,Applications Engineer,Customer Engineering,"Ryan Munoz, Director of Customer Engineering","Indianapolis, IN",2017-12-25,2026-04-25,HRIS_PINECREST
+P-01674,Mr.,Tommy,Martin,,tommy.martin@pinecrest.com,Plant Engineer,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2024-03-27,2026-04-04,HRIS_PINECREST
+P-01675,,Monica,Baker,,monica.baker@pinecrest.com,Production Operator,Manufacturing Operations,William Bowman,"Findlay, OH",2013-02-19,2026-04-15,HRIS_PINECREST
+P-01676,,Anthony,Armstrong,,anthony.armstrong@pinecrest.com,Account Manager,Sales,Anthony's weekly sync with Zachary usually runs through pipeline updates and the status of his three largest accounts in Ohio.,"Cleveland, OH",2023-04-29,2026-04-10,HRIS_PINECREST
+P-01677,,Isaac,Patterson,,isaac.patterson@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2013-05-17,2026-04-18,HRIS_PINECREST
+P-01678,,Lindsay,Gonzalez,,lindsay.gonzalez@pinecrest.com,Account Manager,Sales,Zachary Rice,"Cleveland, OH",2008-06-20,2026-04-05,HRIS_PINECREST
+P-01679,,Edgar,Miller,,edgar.miller@pinecrest.com,Plant Engineer,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2023-05-25,2026-04-27,HRIS_PINECREST
+P-01682,,Jeremy,Baker,,jeremy.baker@pinecrest.com,Plant Engineer,Manufacturing Operations,Jeremy Baker joined Sherri Edwards's team last quarter after transferring from Quality Assurance. He's settling in well to the plant engineer role and already contributing to the line efficiency improvements.,"Chattanooga, TN",2016-06-26,2026-04-26,HRIS_PINECREST
+P-01683,,Derrick,Brown,,derrick.brown@pinecrest.com,Systems Administrator,IT,Derrick was brought in to lead the infrastructure upgrade when Michele took over as CIO last year. He's been handling most of the server migration logistics under her direction.,"Indianapolis, IN",2021-09-22,2026-04-16,HRIS_PINECREST
+P-01684,,Angelica,Cooper,,angelica.cooper@pinecrest.com,Paralegal,,,"Indianapolis, IN",2017-11-17,2026-04-03,HRIS_PINECREST
+P-01685,,Leah,Spencer,,leah.spencer@pinecrest.com,Account Manager,Sales,Alexandra Le,"Detroit, MI",2023-05-05,2026-04-12,HRIS_PINECREST
+P-01686,,Jennifer,Nichols,,jennifer.nichols@pinecrest.com,Manufacturing Engineer,Manufacturing Engineering,Manufacturing Engineering Leadership,"Findlay, OH",2023-10-26,2026-04-12,HRIS_PINECREST
+P-01687,,Michelle,Shaw,,michelle.shaw@pinecrest.com,Product Engineer,R&D / Product Engineering,,"Indianapolis, IN",2024-06-06,2026-04-03,HRIS_PINECREST
+P-01688,,Megan,Oliver,,megan.oliver@pinecrest.com,Production Operator,Manufacturing Operations,Jordan,"Birmingham, AL",2010-03-12,2026-04-06,HRIS_PINECREST
+P-01689,,Carrie,Joyce,,carrie.joyce@pinecrest.com,Plant Engineer,Manufacturing Operations,"Mark Diaz, Plant Manager","Indianapolis, IN",2025-09-27,2026-04-14,HRIS_PINECREST
+P-01690,,Beth,Henderson,,beth.henderson@pinecrest.com,Production Operator,Manufacturing Operations,"Beth's been running the B-line consistently, and William touches base with her every Tuesday morning to go over throughput and any equipment concerns that came up during her shift.","Findlay, OH",2026-01-12,2026-04-15,HRIS_PINECREST
+P-01691,,Zachary,Burton,,zachary.burton@pinecrest.com,Production Supervisor,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2023-03-22,2026-04-07,HRIS_PINECREST
+P-01692,,Lisa,Mills,,lisa.mills@pinecrest.com,Principal Engineer,R&D / Product Engineering,,"Indianapolis, IN",2015-08-28,2026-04-16,HRIS_PINECREST
+P-01693,,Charles,Matthews,,charles.matthews@pinecrest.com,Production Operator,Manufacturing Operations,,"Indianapolis, IN",2021-11-02,2026-04-10,HRIS_PINECREST
+P-01694,,Tammy,Hart,,tammy.hart@pinecrest.com,Production Lead,,,"Chattanooga, TN",2009-11-04,2026-04-27,HRIS_PINECREST
+P-01695,,Joseph,Cooper,,joseph.cooper@pinecrest.com,Production Operator,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2015-07-01,2026-04-03,HRIS_PINECREST
+P-01697,,Charles,Franklin,,charles.franklin@pinecrest.com,Account Manager,Sales,Regional Sales Manager,"Cleveland, OH",2020-08-28,2026-04-14,HRIS_PINECREST
+P-01698,,Steve,Rivera,,steve.rivera@pinecrest.com,Materials Engineer,R&D / Product Engineering,R&D / Product Engineering Leadership,"Indianapolis, IN",2012-05-02,2026-04-05,HRIS_PINECREST
+P-01699,,Tammie,Prince,,tammie.prince@pinecrest.com,Quality Inspector,Quality,Justin Baker,"Chattanooga, TN",2008-05-14,2026-05-01,HRIS_PINECREST
+P-01700,,Elizabeth,Ramirez,,elizabeth.ramirez@pinecrest.com,Logistics Coordinator,Supply Chain,Supply Chain Leadership,"Birmingham, AL",2016-12-20,2026-04-03,HRIS_PINECREST
+P-01701,,Annette,Melton,,annette.melton@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2010-06-14,2026-04-01,HRIS_PINECREST
+P-01702,,Jessica,Petersen,,jessica.petersen@pinecrest.com,R&D Engineer,R&D / Product Engineering,R&D / Product Engineering Leadership,"Indianapolis, IN",2012-11-30,2026-04-07,HRIS_PINECREST
+P-01703,,Matthew,Lopez,,matthew.lopez@pinecrest.com,Sr. Counsel,Legal,General Counsel,"Indianapolis, IN",2011-11-09,2026-04-10,HRIS_PINECREST
+P-01704,,Natalie,Malone,,natalie.malone@pinecrest.com,Plant Engineer,Manufacturing Operations,Natalie joined Sherri Edwards' team in the Chattanooga plant back in March and has been ramping up on our production line safety protocols. Her weekly sync-ups with Sherri cover shift scheduling and equipment maintenance priorities.,"Chattanooga, TN",2023-10-28,2026-04-11,HRIS_PINECREST
+P-01705,,Kaylee,Moore,,kaylee.moore@pinecrest.com,Sr. Buyer,Supply Chain,Supply Chain Leadership,"Indianapolis, IN",2013-09-04,2026-04-18,HRIS_PINECREST
+P-01706,,Brandy,York,,brandy.york@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2024-01-17,2026-04-15,HRIS_PINECREST
+P-01707,,Corey,Whitaker,,corey.whitaker@pinecrest.com,Logistics Coordinator,Supply Chain,Robert Wolef,"Findlay, OH",2023-04-10,2026-04-18,HRIS_PINECREST
+P-01708,,Jesus,Hull,,jesus.hull@pinecrest.com,Applications Engineer,Customer Engineering,Ryan Munoz,"Indianapolis, IN",2020-11-09,2026-04-20,HRIS_PINECREST
+P-01709,,Rodney,Wagner,,rodney.wagner@pinecrest.com,Applications Engineer,Customer Engineering,,"Indianapolis, IN",2019-08-06,2026-04-04,HRIS_PINECREST
+P-01710,,Andre,Watson,,andre.watson@pinecrest.com,Manufacturing Engineer,Manufacturing Engineering,Alex,"Indianapolis, IN",2018-11-03,2026-04-30,HRIS_PINECREST
+P-01711,,Seth,Matthews,,seth.matthews@pinecrest.com,Quality Technician,Quality,,"Birmingham, AL",2014-05-20,2026-04-09,HRIS_PINECREST
+P-01712,,James,Martin,,james.martin@pinecrest.com,Applications Engineer,Customer Engineering,James joined Ryan Munoz's team last spring when Ryan took over as Director of Customer Engineering. He's been handling most of the Indianapolis-based customer integrations since then.,"Indianapolis, IN",2018-06-11,2026-04-18,HRIS_PINECREST
+P-01713,,Shannon,Holland,,shannon.holland@pinecrest.com,Process Engineer,Manufacturing Engineering,Derek Zuniga,"Indianapolis, IN",2020-05-13,2026-04-24,HRIS_PINECREST
+P-01714,,Jason,Smith,,jason.smith@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2022-03-28,2026-04-01,HRIS_PINECREST
+P-01715,,Alexa,Buck,,alexa.buck@pinecrest.com,Production Supervisor,Manufacturing Operations,Mark Diaz,"Indianapolis, IN",2019-10-24,2026-04-06,HRIS_PINECREST
+P-01716,,Alejandra,King,,alejandra.king@pinecrest.com,Engineering Manager,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2022-09-09,2026-04-16,HRIS_PINECREST
+P-01717,,Walter,Day,,walter.day@pinecrest.com,IT Support Analyst,,IT Leadership,"Indianapolis, IN",2015-09-25,2026-04-06,HRIS_PINECREST
+P-01718,,Gregory,King,,gregory.king@pinecrest.com,Logistics Coordinator,Supply Chain,Roebrt Wolfe,"Indianapolis, IN",2016-07-07,2026-04-07,HRIS_PINECREST
+P-01719,,Samantha,Sanders,,samantha.sanders@pinecrest.com,Sr. Applications Engineer,,Rian Munoz,"Indianapolis, IN",2009-11-12,2026-04-19,HRIS_PINECREST
+P-01721,,Lisa,Evans,,lisa.evans@pinecrest.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2009-12-21,2026-04-13,HRIS_PINECREST
+P-01722,,William,Davidson,,william.davidson@pinecrest.com,Sr. Buyer,Supply Chain,"Robert Wolfe, VP Supply Chain","Indianapolis, IN",2023-09-20,2026-04-06,HRIS_PINECREST
+P-01723,,Michael,Stafford,,michael.stafford@pinecrest.com,Production Operator,Manufacturing Operations,Jennifer Robinson,"Birmingham, AL",2013-06-14,2026-04-08,HRIS_PINECREST
+P-01724,,Ralph,Yoder,,ralph.yoder@pinecrest.com,Production Lead,Manufacturing Operations,,"Indianapolis, IN",2022-09-12,2026-04-02,HRIS_PINECREST
+P-01725,,Lindsay,Guerrero-Griffith,,lindsay.guerrero-griffith@pinecrest.com,Process Engineer,Manufacturing Engineering,Sarah Parsons,"Findlay, OH",2020-06-03,2026-04-07,HRIS_PINECREST
+P-01726,,Yolanda,Green,,yolanda.green@pinecrest.com,Account Manager,Sales,"Yolanda joins Jonathan White's Charlotte team as Account Manager, covering the tri-state region. She'll be sitting in on his weekly pipeline reviews starting next Monday.","Charlotte, NC",2015-08-21,2026-04-05,HRIS_PINECREST
+P-01727,,Andrew,Erickson,,andrew.erickson@pinecrest.com,Production Operator,Manufacturing Operations,William Bowman,"Findlay, OH",2018-06-09,2026-04-09,HRIS_PINECREST
+P-01728,,Nicholas,Walker,,nicholas.walker@pinecrest.com,Production Lead,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2017-10-03,2026-04-13,HRIS_PINECREST
+P-01729,,Susan,Powers,,susan.powers@pinecrest.com,Materials Engineer,R&D / Product Engineering,Alyssa Gonzalez,"Indianapolis, IN",2017-04-04,2026-04-28,HRIS_PINECREST
+P-01730,,Sara,Walter,,sara.walter@pinecrest.com,Production Supervisor,Manufacturing Operations,Plant Manager - Findlay,"Findlay, OH",2011-04-22,2026-04-18,HRIS_PINECREST
+P-01731,,Carl,Green,,carl.green@pinecrest.com,Production Supervisor,Manufacturing Operations,Carl transferred into Manufacturing Operations last year and now runs the production floor under Sherri Edwards' oversight. He meets with Sherri weekly to coordinate shift schedules and equipment maintenance across the Chattanooga facility.,"Chattanooga, TN",2022-10-01,2026-04-27,HRIS_PINECREST
+P-01732,,Catherine,Frazier,,catherine.frazier@pinecrest.com,Sr. Applications Engineer,Customer Engineering,Michael Snyder,"Indianapolis, IN",2014-02-14,2026-04-23,HRIS_PINECREST
+P-01733,,Henry,Garner,,henry.garner@pinecrest.com,Plant Engineer,,Plant Manager - Findlay,"Findlay, OH",2013-08-08,2026-04-16,HRIS_PINECREST
+P-01734,,Erin,Green,,erin.green@pinecrest.com,Account Manager,Sales,"Jonathan White, Regional Sales Manager","Charlotte, NC",2013-05-13,2026-04-07,HRIS_PINECREST
+T-01001,,Jeffrey,Henderson-Daniel,,jeffrey.henderson-daniel@acmecast.com,Production Lead,Manufacturing Operations,"Sherri Edwards, Plant Manager","Chattanooga, TN",2016-07-09,2026-04-28,HRIS_ACQUIRED_TN_2023
+T-01002,,Julia,Torres,,julia.torres@acmecast.com,Quality Inspector,Quality,Alex,"Chattanooga, TN",2022-07-06,2026-04-04,HRIS_ACQUIRED_TN_2023
+T-01003,,Julie,Ramos,,julie.ramos@acmecast.com,Production Operator,Manufacturing Operations,Plant Manager - Chattanooga,"Chattanooga, TN",2011-11-25,2026-04-14,HRIS_ACQUIRED_TN_2023
+T-01004,,Steven,Flynn,,steven.flynn@acmecast.com,Production Supervisor,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2011-02-04,2026-04-08,HRIS_ACQUIRED_TN_2023
+T-01005,,Allen,Rosales,,allen.rosales@acmecast.com,Plant Engineer,Manufacturing Operations,,"Chattanooga, TN",2011-04-26,2026-04-10,HRIS_ACQUIRED_TN_2023
+T-01007,,Jessica,Fox,,jessica.fox@acmecast.com,Sr. Quality Engineer,Quality,"Justin Baker, Quality Manager","Chattanooga, TN",2016-05-03,2026-04-30,HRIS_ACQUIRED_TN_2023
+T-01008,,Robert,Santana,,robert.santana@acmecast.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2020-05-13,2026-04-22,HRIS_ACQUIRED_TN_2023
+T-01009,,Jeremy,Reed,,jeremy.reed@acmecast.com,Plant Engineer,,Sherri Edwards,"Chattanooga, TN",2018-09-21,2026-05-01,HRIS_ACQUIRED_TN_2023
+T-01010,,Ronald,Davis,,ronald.davis@acmecast.com,Quality Engineer,Quality,Alex,"Chattanooga, TN",2009-10-05,2026-04-29,HRIS_ACQUIRED_TN_2023
+T-01011,,Denise,Stanley,,denise.stanley@acmecast.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2016-11-10,2026-04-14,HRIS_ACQUIRED_TN_2023
+T-01012,,Jason,Morgan,,jason.morgan@acmecast.com,Production Lead,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2018-11-28,2026-04-29,HRIS_ACQUIRED_TN_2023
+T-01013,,Jason,Rhodes,,jason.rhodes@acmecast.com,Production Operator,Manufacturing Operations,Jason completed his safety certification last month and has been shadowing equipment stations under Sherri Edwards' oversight. His progress reviews happen during her weekly ops meetings.,"Chattanooga, TN",2012-05-02,2026-04-17,HRIS_ACQUIRED_TN_2023
+T-01014,,Taylor,Hernandez,,taylor.hernandez@acmecast.com,Plant Engineer,Manufacturing Operations,Sherri Edwardz,"Chattanooga, TN",2015-12-25,2026-04-14,HRIS_ACQUIRED_TN_2023
+T-01015,,Richard,Marshall,,richard.marshall@acmecast.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2020-09-08,2026-04-06,HRIS_ACQUIRED_TN_2023
+T-01016,,Caleb,Hernandez-Morris,,caleb.hernandez-morris@acmecast.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2011-01-02,2026-04-27,HRIS_ACQUIRED_TN_2023
+T-01017,,Kelly,Lee,,kelly.lee@acmecast.com,Plant Engineer,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2018-02-04,2026-04-29,HRIS_ACQUIRED_TN_2023
+T-01018,,Jonathan,Duran,,jonathan.duran@acmecast.com,Plant Engineer,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2013-02-07,2026-04-22,HRIS_ACQUIRED_TN_2023
+T-01019,,Amy,Gordon,,amy.gordon@acmecast.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2013-04-11,2026-04-14,HRIS_ACQUIRED_TN_2023
+T-01020,,Jacqueline,Gutierrez,,jacqueline.gutierrez@acmecast.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2018-04-07,2026-04-13,HRIS_ACQUIRED_TN_2023
+T-01021,,Jennifer,Hernandez,,jennifer.hernandez@acmecast.com,Quality Inspector,Quality,,"Chattanooga, TN",2014-01-07,2026-04-02,HRIS_ACQUIRED_TN_2023
+T-01022,,Dawn,Underwood,,dawn.underwood@acmecast.com,Production Lead,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2025-08-20,2026-04-14,HRIS_ACQUIRED_TN_2023
+T-01023,,Kenneth,Sanchez,MD,kenneth.sanchez@acmecast.com,Sr. Quality Engineer,Quality,"Justin Baker, Quality Manager","Chattanooga, TN",2022-11-24,2026-04-27,HRIS_ACQUIRED_TN_2023
+T-01024,,Melanie,Pierce,,melanie.pierce@acmecast.com,Logistics Coordinator,Supply Chain,Robert Wolfe,"Chattanooga, TN",2025-05-22,2026-04-08,HRIS_ACQUIRED_TN_2023
+T-01025,,Audrey,Shepard,,audrey.shepard@acmecast.com,Plant Engineer,Manufacturing Operations,,"Chattanooga, TN",2010-08-02,2026-04-10,HRIS_ACQUIRED_TN_2023
+T-01026,,Michele,Smith,,michele.smith@acmecast.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2016-09-12,2026-04-03,HRIS_ACQUIRED_TN_2023
+T-01027,,Joseph,Smith,,joseph.smith@acmecast.com,Production Operator,Manufacturing Operations,Plant Manager - Chattanooga,"Chattanooga, TN",2019-11-11,2026-04-17,HRIS_ACQUIRED_TN_2023
+T-01028,,Melissa,Abbott,,melissa.abbott@acmecast.com,Production Lead,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2020-01-06,2026-04-23,HRIS_ACQUIRED_TN_2023
+T-01029,,Crystal,Hicks,,crystal.hicks@acmecast.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2008-10-20,2026-04-26,HRIS_ACQUIRED_TN_2023
+T-01030,,Paige,Sanchez,,paige.sanchez@acmecast.com,Buyer,Supply Chain,VP Supply Chain,"Chattanooga, TN",2008-02-12,2026-04-26,HRIS_ACQUIRED_TN_2023
+T-01031,,Stephanie,Meyer,,stephanie.meyer@acmecast.com,Production Operator,Manufacturing Operations,Stephanie's weekly touch-bases with Sherri usually cover shift schedules and equipment maintenance priorities. She's been flagging some safety concerns that Sherri wants addressed before month-end.,"Chattanooga, TN",2020-10-15,2026-04-03,HRIS_ACQUIRED_TN_2023
+T-01032,,Joshua,Washington,,joshua.washington@acmecast.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2024-08-26,2026-04-16,HRIS_ACQUIRED_TN_2023
+T-01033,,Chelsea,Travis,,chelsea.travis@acmecast.com,Production Lead,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2024-02-02,2026-04-06,HRIS_ACQUIRED_TN_2023
+T-01034,,Anna,Wheeler,,anna.wheeler@acmecast.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2019-03-13,2026-04-15,HRIS_ACQUIRED_TN_2023
+T-01035,,Brian,Harris-Terry,,brian.harris-terry@acmecast.com,Production Operator,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2011-06-20,2026-04-02,HRIS_ACQUIRED_TN_2023
+T-01036,,Stephen,Alvarez,,stephen.alvarez@acmecast.com,Production Supervisor,Manufacturing Operations,Sherri Edwards,"Chattanooga, TN",2009-06-10,2026-04-30,HRIS_ACQUIRED_TN_2023

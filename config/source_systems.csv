@@ -1,0 +1,5 @@
+source_system,source_type,reason
+HRIS_PINECREST,primary_hris,"COMPANY.md refers to Pinecrest's primary HRIS, and this is the only HRIS named after Pinecrest."
+HRIS_ACQUIRED_TN_2023,acquired_hris,"The name says this HRIS came from an acquisition. Its emails use a separate domain (acmecast.com)."
+HRIS_ACQUIRED_OH_2024,acquired_hris,"The name says this HRIS came from an acquisition. Its emails use a separate domain (summitmetal.com)."
+DIRECTORY_SYNC,supplementary,"The name suggests a directory, not an HRIS. CASE.md mentions a supplementary source but does not name it, so this is our interpretation."

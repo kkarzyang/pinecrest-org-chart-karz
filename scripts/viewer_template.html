@@ -1,0 +1,478 @@
+<!--
+Template for the Step 6 page.
+
+PURPOSE
+    Show the leaders, their teams, and how sure we are, with the evidence for each person.
+
+INPUT
+    The data that step6_build_viewer.py puts in this file.
+
+OUTPUT
+    output/org_viewer.html. Do not open this template directly, because it has no data.
+
+FLOW
+    LOAD the data
+    CONNECT each employee to their manager
+    SHOW how many people have a manager, how many connect to the CEO, and each confidence
+            level
+    SHOW a card for each leader. A leader is anyone who has direct reports:
+        1. leaders who connect to the CEO
+        2. leaders who do not. A dotted line shows a recorded manager or role that we
+           could not use.
+    SHOW the other recorded managers and roles that we could not use
+    COUNT everyone else who has no manager, by office
+    WHEN someone selects a card or person: SHOW their manager, reason, evidence, and team
+    WHEN someone searches, opens the list, or uses a filter: UPDATE the page
+-->
+<title>Pinecrest Org Structure</title>
+<style>
+/* Layout: the main message, then the leaders, then the details. Opened details move to the top. */
+:root {
+  color-scheme: light;
+  --bg: #eef2f5; --surface: #fbfcfd; --ink: #14202b; --muted: #536170; --rule: #cfd8e0; --line: #8d9aa7;
+  --high: #2a78d6; --medium: #eda100; --low: #d03b3b; --none: #b3bec8; --accent: #14202b; --on-accent: #ffffff;
+  --display: "Avenir Next Condensed", "Arial Narrow", "Roboto Condensed", sans-serif;
+  --body: "Avenir Next", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --bg: #10161b; --surface: #182027; --ink: #e8eef3; --muted: #a3b0bc; --rule: #33404b; --line: #75838f;
+    --high: #3987e5; --medium: #c98500; --low: #d55181; --none: #5d6b77; --accent: #e8eef3; --on-accent: #10161b;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #10161b; --surface: #182027; --ink: #e8eef3; --muted: #a3b0bc; --rule: #33404b; --line: #75838f;
+  --high: #3987e5; --medium: #c98500; --low: #d55181; --none: #5d6b77; --accent: #e8eef3; --on-accent: #10161b;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 14px/1.45 var(--body); }
+.app { max-width: 1680px; margin: 0 auto; padding: 18px max(20px, env(safe-area-inset-right, 0px)) 32px max(20px, env(safe-area-inset-left, 0px)); display: grid; gap: 16px; }
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
+h1 { font: 600 28px/1.1 var(--display); }
+h2 { font: 600 20px/1.2 var(--display); text-wrap: balance; }
+h3 { font-size: 13px; font-weight: 600; }
+ul { list-style: none; }
+button, input, select { font: inherit; color: inherit; }
+button { cursor: pointer; text-align: left; }
+:focus-visible { outline: 2px solid var(--high); outline-offset: 2px; }
+.muted { color: var(--muted); }
+.num { font-variant-numeric: tabular-nums; }
+
+header { display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; }
+header .tools { display: flex; flex-wrap: wrap; gap: 8px; margin-left: auto; }
+.control { background: var(--surface); border: 1px solid var(--rule); border-radius: 4px; padding: 6px 10px; min-height: 36px; max-width: 100%; }
+.control:hover { border-color: var(--line); }
+#search { width: 220px; }
+.views { display: flex; }
+.views .control { border-radius: 0; }
+.views .control:first-child { border-radius: 4px 0 0 4px; }
+.views .control:last-child { border-radius: 0 4px 4px 0; border-left: 0; }
+.views [aria-pressed="true"] { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+
+/* Confidence */
+.overview { display: grid; gap: 10px; }
+.overview p { max-width: 90ch; }
+.bar { display: flex; gap: 2px; height: 8px; width: 100%; }
+.bar i { display: block; height: 100%; min-width: 2px; }
+.bar i:first-child { border-radius: 2px 0 0 2px; }
+.bar i:last-child { border-radius: 0 2px 2px 0; }
+.overview .bar { height: 16px; }
+.high { --c: var(--high); } .medium { --c: var(--medium); } .low, .guess { --c: var(--low); } .unknown, .top { --c: var(--none); }
+.fill { background: var(--c); }
+.guess.fill { background: repeating-linear-gradient(135deg, var(--c) 0 3px, var(--surface) 3px 6px); }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+.legend li { display: flex; align-items: center; gap: 7px; }
+.swatch { display: inline-block; width: 14px; height: 10px; border-radius: 2px; flex: none; }
+.guess.swatch { outline: 1px solid var(--c); outline-offset: -1px; }
+
+main { display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; align-items: start; }
+main.open .panel { order: -1; }
+.chart { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; min-width: 0; }
+.group { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; min-width: 0; }
+.group > div:first-child { display: grid; gap: 2px; }
+.forest { display: flex; flex-wrap: wrap; gap: 26px 22px; align-items: flex-start; }
+.forest.centered { justify-content: center; }
+.group > .forest { overflow-x: auto; padding-bottom: 4px; }
+.card { min-width: 140px; }
+
+/* Leaders. The short line above a leader shows how sure we are about their own manager. */
+.tree { display: flex; flex-direction: column; align-items: center; min-width: 0; }
+.tree-row { display: flex; align-items: flex-end; gap: 10px; }
+.kids { display: flex; position: relative; margin-top: 14px; }
+.kids::before { content: ""; position: absolute; left: 50%; top: -14px; height: 14px; border-left: 2px solid var(--line); }
+.kids > li { position: relative; padding: 18px 5px 0; }
+.kids > li::before { content: ""; position: absolute; top: 0; left: 0; right: 0; border-top: 2px solid var(--line); }
+.kids > li:first-child::before { left: 50%; }
+.kids > li:last-child::before { right: 50%; }
+.kids > li::after { content: ""; position: absolute; left: calc(50% - 2px); top: 0; height: 18px; border-left: 4px solid var(--c, var(--line)); }
+.kids > li.low::after { border-left-style: dashed; }
+.kids > li.not-used::after { border-left: 2px dotted var(--line); }
+.ghost + .kids::before { border-left-style: dotted; }
+.ghost + .kids > li::before { border-top-style: dotted; }
+.kids { max-width: 100%; }
+.kids > li { min-width: 0; }
+.card { width: 178px; max-width: 100%; background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 10px 11px; display: grid; gap: 3px; align-content: start; }
+.card:hover { border-color: var(--line); }
+.card.selected { border-color: var(--ink); box-shadow: 0 0 0 1px var(--ink); }
+.card.ceo { border: 2px solid var(--ink); }
+.card.ghost { border: 2px dashed var(--line); background: none; }
+.card strong { font-size: 15px; line-height: 1.2; }
+.card small { color: var(--muted); font-size: 12px; line-height: 1.3; }
+.card .count { font-size: 13px; font-weight: 600; margin-top: 4px; }
+.flags { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.flag { font-size: 11px; font-weight: 600; border: 1px solid currentColor; border-radius: 3px; padding: 0 5px; line-height: 1.6; }
+.flag.alert { color: var(--low); }
+.places { display: flex; flex-wrap: wrap; gap: 8px; }
+
+/* Details */
+.panel { overflow: auto; background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; padding: 16px; display: grid; gap: 16px; align-content: start; }
+.panel section { display: grid; gap: 7px; min-width: 0; }
+.panel p, .panel blockquote { overflow-wrap: anywhere; }
+blockquote { margin: 0; padding-left: 10px; border-left: 2px solid var(--rule); }
+.row { display: flex; gap: 9px; align-items: baseline; width: 100%; background: none; border: 0; border-top: 1px solid var(--rule); padding: 8px 2px; }
+.row:hover { background: var(--bg); }
+.row span { flex: 1; min-width: 0; }
+.row small { display: block; color: var(--muted); }
+.level { display: inline-flex; gap: 7px; align-items: center; font-weight: 600; }
+.box { border: 1px solid var(--rule); border-radius: 4px; padding: 10px; display: grid; gap: 4px; background: none; width: 100%; }
+button.box:hover { border-color: var(--line); }
+.back { justify-self: start; }
+
+/* List */
+.filters { display: flex; flex-wrap: wrap; gap: 8px 10px; align-items: center; margin-bottom: 10px; }
+.table { overflow: auto; max-height: 75vh; background: var(--surface); border: 1px solid var(--rule); border-radius: 6px; }
+table { border-collapse: collapse; width: 100%; font-size: 13px; }
+th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+th { position: sticky; top: 0; background: var(--surface); z-index: 1; }
+td:last-child { min-width: 260px; }
+td button { background: none; border: 0; padding: 0; text-decoration: underline; text-underline-offset: 2px; }
+
+#tip { position: fixed; z-index: 5; pointer-events: none; background: var(--accent); color: var(--on-accent); border-radius: 4px; padding: 5px 8px; font-size: 12px; max-width: 260px; }
+
+@media (max-width: 760px) {
+  header .tools, #search { width: 100%; margin-left: 0; }
+  .forest, .tree, .tree-row { width: 100%; }
+  .tree-row { flex-direction: column; align-items: stretch; }
+  .tree { align-items: stretch; }
+  .card { width: 100%; min-width: 0; }
+  .kids { flex-direction: column; margin: 0 0 0 14px; border-left: 2px solid var(--line); }
+  .ghost + .kids { border-left-style: dotted; }
+  .kids::before, .kids > li::before { display: none; }
+  .kids > li { padding: 10px 0 0 18px; }
+  .kids > li::after { left: 0; top: 30px; width: 18px; height: 0; border-left: 0; border-top: 4px solid var(--c, var(--line)); }
+  .kids > li.low::after { border-top-style: dashed; }
+  .kids > li.not-used::after { border-left: 0; border-top: 2px dotted var(--line); }
+}
+</style>
+
+<div class="app">
+  <header>
+    <h1>Pinecrest Org Structure</h1>
+    <div class="tools">
+      <input class="control" type="search" id="search" list="names" placeholder="Find a person" aria-label="Find a person" autocomplete="off">
+      <datalist id="names"></datalist>
+      <div class="views" role="group" aria-label="View">
+        <button class="control" id="show-chart" aria-pressed="true">Chart</button>
+        <button class="control" id="show-list" aria-pressed="false">List</button>
+      </div>
+    </div>
+  </header>
+  <section class="overview" id="overview"></section>
+  <main id="main">
+    <div style="min-width:0">
+      <div class="chart" id="chart"></div>
+      <div id="list" hidden>
+        <div class="filters" id="filters"></div>
+        <div class="table"><table>
+          <thead><tr><th>Employee</th><th>Office</th><th>Manager</th><th>Confidence</th><th>Reason</th></tr></thead>
+          <tbody id="rows"></tbody>
+        </table></div>
+      </div>
+    </div>
+    <aside class="panel" id="panel" aria-live="polite" tabindex="-1"></aside>
+  </main>
+</div>
+<div id="tip" hidden></div>
+
+<script type="application/json" id="data">__ORG_DATA__</script>
+<script>
+(() => {
+"use strict";
+const data = JSON.parse(document.getElementById("data").textContent);
+const $ = id => document.getElementById(id);
+
+// ---- Helpers ----
+function h(tag, props = {}, ...children) {
+  const e = document.createElement(tag);
+  for (const [key, value] of Object.entries(props)) {
+    if (value === undefined || value === false) continue;
+    if (key === "class") e.className = value;
+    else if (key.startsWith("on")) e.addEventListener(key.slice(2), value);
+    else e.setAttribute(key, value === true ? "" : value);
+  }
+  e.append(...children.flat(Infinity).filter(c => c !== null && c !== undefined && c !== false));
+  return e;
+}
+const plural = (n, one, many = one + "s") => `${n} ${n === 1 ? one : many}`;
+const city = p => p.location.split(",")[0];
+const byName = (a, b) => a.name.localeCompare(b.name);
+
+// ---- People ----
+const people = data.people;
+const byId = new Map(people.map(p => [p.id, p]));
+const ceo = people.find(p => p.top);
+const team = new Map();
+for (const p of people) if (p.manager) team.set(p.manager, [...(team.get(p.manager) || []), p]);
+const reports = p => team.get(p.id) || [];
+const isLeader = p => reports(p).length > 0;
+const below = p => reports(p).reduce((sum, r) => sum + 1 + below(r), 0);
+
+// A low result can come from evidence about the person, or from the team pattern.
+const LEVELS = ["high", "medium", "low", "guess", "unknown"];
+const levelOf = p => p.top ? "top" : p.pattern ? "guess" : p.confidence;
+const LEVEL = {
+  high: ["High", "The HR record gives the manager's full name, and we found no risk or conflict."],
+  medium: ["Medium", "The evidence is clear, but there is a risk, such as outdated plant records."],
+  low: ["Low", "There is only a clue, or the evidence conflicts."],
+  guess: ["Low: team guess", "We used the manager of similar employees. This is not evidence about this person."],
+  unknown: ["No manager", "We could not choose a current manager."],
+  top: ["CEO", "We assume the CEO is the top of the organization."],
+};
+const swatch = level => h("i", { class: `swatch fill ${level}`, "aria-hidden": "true" });
+const levelLabel = p => h("span", { class: "level" }, swatch(levelOf(p)), LEVEL[levelOf(p)][0]);
+
+function bar(list, includeUnknown = false) {
+  const levels = LEVELS.filter(l => includeUnknown || l !== "unknown");
+  return h("span", { class: "bar", "aria-hidden": "true" }, levels.map(level => {
+    const n = list.filter(p => levelOf(p) === level).length;
+    return n ? h("i", { class: `fill ${level}`, style: `flex:${n}`, "data-tip": `${LEVEL[level][0]}: ${n}` }) : null;
+  }));
+}
+
+// Recorded managers or roles that could not be used, and the people who point to them.
+const ghosts = new Map(Object.entries(data.unusable).map(([key, g]) =>
+  [key, { ...g, key, people: people.filter(p => p.unusable.includes(key)) }]));
+const ghostLeaders = g => g.people.filter(isLeader).sort((a, b) => below(b) - below(a));
+
+const leaders = people.filter(isLeader);
+const unlinked = leaders.filter(p => !p.manager && !p.top).sort((a, b) => below(b) - below(a));
+const same = data.sameRole.map(s => {
+  const pair = s.keys.map(k => ghosts.get(k));
+  return { ...s, ghosts: pair };
+});
+const sameKeys = new Set(same.flatMap(s => s.keys));
+const conflicts = people.filter(p => p.conflict);
+const loop = people.filter(p => p.inLoop);
+const loose = people.filter(p => !p.manager && !p.top && !isLeader(p) && !p.unusable.length);
+const connected = ceo ? below(ceo) + 1 : 0;
+
+// ---- The main message ----
+const withManager = people.filter(p => p.manager).length;
+$("overview").append(
+  h("h2", {}, `${withManager} of ${people.length} people have a manager, but only ${connected} connect to the CEO`),
+  bar(people.filter(p => !p.top), true),
+  h("ul", { class: "legend" }, LEVELS.map(level => h("li", { "data-tip": LEVEL[level][1] }, swatch(level), LEVEL[level][0],
+    h("b", { class: "num" }, people.filter(p => levelOf(p) === level).length)))),
+);
+
+// ---- The chart ----
+const cards = new Map();  // The key of a person or recorded manager, and their card.
+function card(key, props, ...children) {
+  const e = h("button", { ...props, class: `card ${props.class || ""}` }, children);
+  cards.set(key, e);
+  return e;
+}
+function personCard(p) {
+  const direct = reports(p), guesses = direct.filter(r => r.pattern).length;
+  return card(p.id, { class: p.top ? "ceo" : "", onclick: () => openPerson(p) },
+    h("strong", {}, p.name), h("small", {}, `${p.title} · ${city(p)}`),
+    h("span", { class: "count num" }, plural(direct.length, "direct report")), bar(direct),
+    guesses ? h("small", {}, `Includes ${plural(guesses, "team guess", "team guesses")}`) : null,
+    p.conflict ? h("span", { class: "flags" },
+      p.conflict && h("span", { class: "flag alert" }, "! Evidence conflicts")) : null);
+}
+function ghostCard(g) {
+  const others = g.people.length - ghostLeaders(g).length;
+  return card(g.key, { class: "ghost", onclick: () => openGhost(g) },
+    h("strong", {}, g.name), g.title && h("small", {}, g.title),
+    h("small", {}, g.kind === "inactive" ? "Appears inactive" : g.kind === "role" ? "No one has this role" : "No employee record"),
+    h("span", { class: "count num" }, others ? plural(g.people.length, "person points here", "people point here")
+      : plural(ghostLeaders(g).length, "leader points here", "leaders point here")));
+}
+function tree(top, kids, notUsed = false) {
+  const e = h("div", { class: "tree" }, top);
+  if (kids.length) e.append(h("ul", { class: "kids" }, kids.map(p =>
+    h("li", { class: notUsed ? "not-used" : levelOf(p) }, branch(p)))));
+  return e;
+}
+const branch = p => tree(personCard(p), reports(p).filter(isLeader).sort((a, b) => below(b) - below(a)));
+function group(title, text, ...children) {
+  return h("section", { class: "group" }, h("div", {}, h("h2", {}, title), text && h("p", { class: "muted" }, text)), children);
+}
+
+const shown = new Set();
+// Leaders with no recorded manager sit in the same row as leaders with the same title,
+// but without a line, because no record links them to that manager.
+const noRecord = unlinked.filter(p => !p.unusable.length);
+const ghostTrees = [...ghosts.values()].filter(g => ghostLeaders(g).length && !sameKeys.has(g.key)).map(g => {
+  const kids = ghostLeaders(g).filter(p => !shown.has(p.id));
+  kids.forEach(p => shown.add(p.id));
+  const titles = new Set(kids.map(p => p.title));
+  const peers = noRecord.filter(p => !shown.has(p.id) && titles.has(p.title));
+  peers.forEach(p => shown.add(p.id));
+  const e = tree(ghostCard(g), kids, true);
+  return peers.length ? h("div", { class: "tree-row" }, e, peers.map(p => branch(p))) : e;
+});
+const otherGhosts = [...ghosts.values()].filter(g => !ghostLeaders(g).length && !sameKeys.has(g.key));
+
+if (ceo) $("chart").append(group(`Connected to the CEO: ${connected} people`,
+  "",
+  h("div", { class: "forest" }, branch(ceo))));
+if (unlinked.length) $("chart").append(group(`Not connected to the CEO: ${unlinked.reduce((sum, p) => sum + 1 + below(p), 0)} people`,
+  "",
+  h("div", { class: "forest centered" }, ghostTrees, unlinked.filter(p => !shown.has(p.id)).map(p => branch(p)))));
+// Leaders are already counted in the group above, with their teams.
+const pointing = new Set([...same.flatMap(s => s.ghosts), ...otherGhosts].flatMap(g => g.people).filter(p => !isLeader(p)));
+if (same.length || otherGhosts.length) $("chart").append(group(`Employees with unknown managers (by patterns & non-active manager): ${pointing.size} people`,
+  "",
+  h("div", { class: "forest" },
+    same.map(s => s.ghosts.map(ghostCard)),
+    otherGhosts.map(ghostCard))));
+const places = [...new Set(loose.map(p => p.location))]
+  .map(location => ({ location, list: loose.filter(p => p.location === location) }))
+  .sort((a, b) => b.list.length - a.list.length);
+if (loose.length) $("chart").append(group(`Employees with unknown managers (by locations): ${loose.length} people`,
+  "",
+  h("div", { class: "places" }, places.map(({ location, list }) =>
+    h("button", { class: "control num", onclick: () => openList(`Employees with unknown managers in ${location}`, list) }, `${location}: ${list.length}`)))));
+
+// ---- Details ----
+let history = [];
+function render(view, remember = true) {
+  if (remember) history.push(view);
+  $("main").classList.toggle("open", history.length > 1);
+  const back = history.length > 1 && h("button", { class: "control back", onclick: () => {
+    history.pop(); select(null); render(history[history.length - 1], false);
+  } }, "Back");
+  $("panel").replaceChildren(...[back, ...view()].flat(Infinity).filter(Boolean));
+  $("panel").scrollTop = 0;
+}
+function select(key) {
+  for (const [id, e] of cards) e.classList.toggle("selected", id === key);
+}
+const personRow = p => h("button", { class: "row", onclick: () => openPerson(p) },
+  swatch(levelOf(p)), h("span", {}, p.name, h("small", {}, `${p.title}, ${city(p)}`)));
+
+function openHome() {
+  history = [];
+  render(() => [
+    h("section", {}, h("h2", {}, "How to read this"), LEVELS.map(level =>
+      h("p", {}, h("span", { class: "level" }, swatch(level), LEVEL[level][0]), h("br"), h("span", { class: "muted" }, LEVEL[level][1])))),
+    (conflicts.length || loop.length) && h("section", {}, h("h2", {}, "Also check"),
+      conflicts.length && h("button", { class: "row", onclick: () => openList("Evidence conflicts", conflicts, "We chose one manager, but some evidence points to someone else.") },
+        h("span", {}, "Evidence conflicts"), h("b", { class: "num" }, conflicts.length)),
+      loop.length && h("button", { class: "row", onclick: () => openList("These records form a loop", loop, "The recorded reporting lines cannot all be right, so we left the managers blank.") },
+        h("span", {}, "Records form a loop"), h("b", { class: "num" }, loop.length))),
+  ]);
+}
+function openList(title, list, text) {
+  select(null);
+  render(() => [h("section", {}, h("h2", {}, title), text && h("p", { class: "muted" }, text), h("p", { class: "num" }, plural(list.length, "person", "people"))),
+    h("section", {}, [...list].sort(byName).map(p => personRow(p)))]);
+}
+function openGhost(g) {
+  const pair = same.find(s => s.keys.includes(g.key));
+  render(() => {
+    select(g.key);
+    return [h("section", {}, h("h2", {}, g.name), g.title && h("p", {}, g.title), h("p", { class: "muted" }, `${g.why}. These are not reporting lines.`),
+      pair && h("p", {}, h("b", {}, "Possibly the same role as "), pair.ghosts.find(x => x !== g).name, ". ", pair.reason)),
+    h("section", {}, h("h3", {}, plural(g.people.length, "employee points here", "employees point here")), [...g.people].sort(byName).map(p => personRow(p)))];
+  });
+}
+function managerBox(p) {
+  const m = byId.get(p.manager);
+  if (m) return h("button", { class: "box", onclick: () => openPerson(m) }, h("b", {}, m.name), h("span", { class: "muted" }, `${m.title}, ${city(m)}`), levelLabel(p));
+  return h("div", { class: "box" }, levelLabel(p));
+}
+function openPerson(p) {
+  render(() => {
+    select(p.id);
+    const direct = reports(p);
+    return [
+      h("section", {}, h("h2", {}, p.name), h("p", { class: "muted" }, [p.title, p.department || "Department not recorded", p.location].join(" · ")),
+        p.conflict || p.inLoop ? h("span", { class: "flags" },
+          p.conflict && h("span", { class: "flag alert" }, "! Evidence conflicts"),
+          p.inLoop && h("span", { class: "flag alert" }, "! In a loop")) : null),
+      h("section", {}, h("h3", {}, "Manager"), managerBox(p), h("p", {}, p.reasoning)),
+      h("section", {}, h("h3", {}, "Manager field in the HR record"), p.hrText.trim() ? h("blockquote", {}, p.hrText) : h("p", { class: "muted" }, "Blank")),
+      p.sources.length && h("section", {}, h("h3", {}, "What the LLM found"), p.sources.map(s =>
+        h("div", {}, h("b", {}, s.source), h("span", { class: "muted" }, ` (${s.relationship.replace("_", " ")})`), s.quotes.map(q => h("blockquote", {}, q))))),
+      direct.length && h("section", {}, h("h3", {}, plural(direct.length, "direct report")), bar(direct),
+        LEVELS.map(level => [level, direct.filter(r => levelOf(r) === level).sort(byName)]).filter(([, list]) => list.length)
+          .map(([level, list]) => [h("p", { style: "margin-top:8px" }, h("b", {}, `${LEVEL[level][0]}: ${list.length}`)), list.map(r => personRow(r))])),
+    ];
+  });
+  $("panel").scrollIntoView({ block: "start" });
+}
+
+// ---- List and search ----
+const options = (label, values) => [h("option", { value: "" }, label), values.map(v => h("option", { value: v }, v))];
+const unique = key => [...new Set(people.map(p => p[key]).filter(Boolean))].sort();
+const office = h("select", { class: "control", "aria-label": "Office", onchange: drawList }, options("All offices", unique("location")));
+const department = h("select", { class: "control", "aria-label": "Department", onchange: drawList }, options("All departments", unique("department")));
+const confidence = h("select", { class: "control", "aria-label": "Confidence", onchange: drawList },
+  h("option", { value: "" }, "All confidence levels"), LEVELS.map(level => h("option", { value: level }, LEVEL[level][0])));
+const shownCount = h("span", { class: "muted num", "aria-live": "polite" });
+$("filters").append(office, department, confidence, shownCount);
+
+function drawList() {
+  const list = people.filter(p => (!office.value || p.location === office.value)
+    && (!department.value || p.department === department.value)
+    && (!confidence.value || levelOf(p) === confidence.value)).sort(byName);
+  shownCount.textContent = plural(list.length, "person", "people");
+  $("rows").replaceChildren(...list.map(p => {
+    const m = byId.get(p.manager);
+    return h("tr", {}, h("td", {}, h("button", { onclick: () => openPerson(p) }, p.name), h("div", { class: "muted" }, p.title)),
+      h("td", {}, p.location), h("td", {}, m ? m.name : "None"), h("td", {}, levelLabel(p)), h("td", {}, p.reasoning));
+  }));
+}
+function showView(view) {
+  $("chart").hidden = view !== "chart";
+  $("list").hidden = view !== "list";
+  $("show-chart").setAttribute("aria-pressed", String(view === "chart"));
+  $("show-list").setAttribute("aria-pressed", String(view === "list"));
+  if (view === "list") drawList();
+}
+$("show-chart").addEventListener("click", () => showView("chart"));
+$("show-list").addEventListener("click", () => showView("list"));
+
+const searchText = p => `${p.name} (${p.id})`;
+$("names").append(...[...people].sort(byName).map(p => h("option", { value: searchText(p) })));
+function find(exact) {
+  const text = $("search").value.trim().toLowerCase();
+  if (!text) return;
+  const p = people.find(x => searchText(x).toLowerCase() === text)
+    || (!exact && [...people].sort(byName).find(x => searchText(x).toLowerCase().includes(text)));
+  if (p) openPerson(p);
+  else if (!exact) render(() => [h("section", {}, h("h2", {}, "No one found"), h("p", { class: "muted" }, "Check the spelling, or try an employee ID."))]);
+}
+$("search").addEventListener("input", () => find(true));
+$("search").addEventListener("keydown", event => { if (event.key === "Enter") find(false); });
+
+// ---- Tooltips ----
+document.addEventListener("pointermove", event => {
+  const target = event.target.closest && event.target.closest("[data-tip]");
+  $("tip").hidden = !target;
+  if (!target) return;
+  $("tip").textContent = target.dataset.tip;
+  const box = $("tip").getBoundingClientRect();
+  $("tip").style.left = `${Math.min(event.clientX + 12, innerWidth - box.width - 8)}px`;
+  $("tip").style.top = `${Math.max(8, event.clientY - box.height - 10)}px`;
+});
+
+openHome();
+})();
+</script>
